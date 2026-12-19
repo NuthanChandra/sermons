@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Sermons</title>
+<script>
+document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+</script>
+<style>
+:root { --acc-base: #1e4d3b; }
+{{css}}
+</style>
+</head>
+<body>
+<main class="ix">
+  <h1>Sermons</h1>
+  <p>{{count}}. Each one opens with Prepare, Cards and Glance.</p>
+  <ol>{{items}}</ol>
+</main>
+</body>
+</html>

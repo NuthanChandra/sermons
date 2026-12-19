@@ -1,0 +1,4 @@
+# The pages are built by build.py and published by the Pages workflow, so they never belong in git.
+site/
+__pycache__/
+.DS_Store

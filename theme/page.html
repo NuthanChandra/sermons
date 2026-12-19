@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-sermon="{{id}}" data-theme="light" data-mode="prepare" data-kn="on" data-filter="all">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>{{title}}</title>
+<script>
+// Apply saved choices before first paint so the page never flashes the wrong mode or colours.
+(function () {
+  var root = document.documentElement, saved = {};
+  try { saved = JSON.parse(localStorage.getItem('sermon:' + root.dataset.sermon)) || {}; } catch (e) {}
+  root.dataset.theme = saved.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  if (saved.mode) root.dataset.mode = saved.mode;
+  if (saved.kn === false) root.dataset.kn = 'off';
+  if (saved.filter) root.dataset.filter = saved.filter;
+  if (saved.scale) root.style.setProperty('--scale', saved.scale);
+})();
+</script>
+<style>
+:root { --acc-base: {{accent}}; }
+{{css}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+</svg>
+
+<header class="bar" id="bar">
+  <div class="bar-in">
+    <a class="home" href="../" title="All sermons" aria-label="All sermons"><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></a>
+    <div class="modes" role="tablist" aria-label="Mode">
+      <button type="button" role="tab" data-mode="prepare" title="Learn the sermon: question, explain, reveal">Prepare</button>
+      <button type="button" role="tab" data-mode="cards" title="Preach one point at a time">Cards</button>
+      <button type="button" role="tab" data-mode="glance" title="The whole outline, tap a line for its text">Glance</button>
+    </div>
+    <button type="button" class="aa-btn" id="b-aa" aria-expanded="false" aria-controls="aa" title="Text, Kannada and colours">Aa</button>
+  </div>
+  <div class="aa" id="aa" hidden>
+    <div class="aa-row"><span>Text size</span>
+      <span class="stp"><button type="button" id="b-smaller" aria-label="Smaller text">A−</button><output id="o-scale">100%</output><button type="button" id="b-larger" aria-label="Larger text">A+</button></span></div>
+    <div class="aa-row"><span>Kannada under words</span><button type="button" class="sw" id="b-kn" role="switch" aria-checked="true" aria-label="Kannada under words"></button></div>
+    <div class="aa-row"><span>Dark colours</span><button type="button" class="sw" id="b-theme" role="switch" aria-checked="false" aria-label="Dark colours"></button></div>
+    <div class="aa-row"><span>Preaching timer</span><button type="button" class="btn" id="b-reset">Reset</button></div>
+  </div>
+</header>
+
+<main>
+  <section class="mode m-prepare" id="m-prepare" aria-label="Prepare">{{prepare}}</section>
+
+  <section class="mode m-cards" id="m-cards" aria-label="Cards">
+    <div class="deck-top">
+      <div class="prog" id="prog" aria-hidden="true"></div>
+      <div class="deck-meta">
+        <span class="sec-lbl" id="sec-lbl"></span>
+        <span class="dots" id="dots" aria-hidden="true"></span>
+        <button type="button" class="timer" id="timer" title="Start or pause the timer"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span id="t-el">0:00</span><span class="pace" id="t-pace"></span></button>
+      </div>
+    </div>
+    <div class="deck" id="deck">{{cards}}</div>
+    <div class="deck-foot">
+      <p class="next" id="next"></p>
+      <div class="nav">
+        <button type="button" class="nav-b" id="b-prev" aria-label="Previous point"><svg class="ic" aria-hidden="true"><use href="#i-prev"/></svg></button>
+        <button type="button" class="nav-b nav-n" id="b-next" aria-label="Next point">Next<svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="mode m-glance" id="m-glance" aria-label="Glance">{{glance}}</section>
+</main>
+
+<div hidden>{{templates}}</div>
+<script id="data" type="application/json">{{data}}</script>
+<script>
+{{js}}
+</script>
+</body>
+</html>
