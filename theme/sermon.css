@@ -80,11 +80,15 @@ code { font-family: var(--font-ui); font-size: 0.9em; }
    first line, so the English stays level with the words around it. */
 .gl { display: inline-flex; flex-direction: column; align-items: center; max-width: 100%; vertical-align: baseline; }
 .gl > span:first-child { text-align: center; }
+/* Kannada letters look smaller than English at the same size, so the gloss stays
+   close to the English size and never drops below a size that reads on a phone.
+   It keeps its full width: glosses in a list sit only a space apart, so letting
+   one reach under its neighbours would run it into the next gloss. */
 .gl-kn {
-  margin-top: -0.3em;
+  margin-top: -0.2em;
   margin-bottom: 0.1em;
   font-family: var(--font-serif);
-  font-size: 0.6em;
+  font-size: max(0.8em, calc(0.875rem * var(--scale)));
   font-weight: 500;
   font-style: normal;
   color: var(--muted);
