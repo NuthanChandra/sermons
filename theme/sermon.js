@@ -72,6 +72,7 @@
   }
   document.addEventListener('visibilitychange', syncWake);
 
+  var MODES = $$('.modes button').map(function (b) { return b.dataset.mode; });
   function setMode(mode, keepScroll) {
     root.dataset.mode = mode;
     state.mode = mode;
@@ -93,17 +94,72 @@
     for (var i = cur; i >= 0 && !target; i--) target = $('[data-i="' + i + '"]', scope);
     markCurrent();
     if (!target || cur === 0) { window.scrollTo(0, 0); return; }
-    requestAnimationFrame(function () { target.scrollIntoView({ block: 'start' }); });
+    // A Glance point lands below its section heading, which stays pinned under the bar.
+    var head = target.closest('li') && $('.g-head', target.closest('.g-sec'));
+    target.style.scrollMarginTop = head ? head.getBoundingClientRect().height + 10 + 'px' : '';
+    target.scrollIntoView({ block: 'start' }); // reading its position lays out the newly shown mode first
   }
 
   function markCurrent() {
     $$('.p-cur').forEach(function (el) { el.classList.remove('p-cur'); });
-    $$('.m-glance li.cur').forEach(function (el) { el.classList.remove('cur'); });
+    $$('#m-glance .cur').forEach(function (el) { el.classList.remove('cur'); });
     var p = $('#m-prepare [data-i="' + cur + '"]');
     if (p) p.classList.add('p-cur');
-    var g = $('#m-glance li .g-row[data-i="' + cur + '"]');
-    if (g) g.parentNode.classList.add('cur');
+    // A point lights up its whole line; a section heading lights up itself.
+    var g = $('#m-glance .g-row[data-i="' + cur + '"]');
+    if (g) (g.closest('li') || g).classList.add('cur');
   }
+
+  // ---- swipe left or right anywhere to move to the next or previous mode,
+  // in the order of the tabs. Content follows the finger, so swiping left brings in the tab on the right.
+  var swiped = false;
+  var swipe = null;
+  function scrollsSideways(el) {
+    for (; el && el !== document.body; el = el.parentElement) {
+      if (el.scrollWidth > el.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(el).overflowX)) return true;
+    }
+    return false;
+  }
+  document.addEventListener('touchstart', function (e) {
+    swipe = null;
+    if (e.touches.length !== 1) return;
+    var t = e.touches[0];
+    var edge = 24; // leave the screen edges to the browser's own back and forward swipes
+    if (t.clientX < edge || t.clientX > window.innerWidth - edge) return;
+    if (window.visualViewport && window.visualViewport.scale > 1.01) return; // zoomed in: the finger pans the page
+    if (e.target.closest('#aa, input, textarea, select') || scrollsSideways(e.target)) return;
+    swipe = { x: t.clientX, y: t.clientY };
+  }, { passive: true });
+  document.addEventListener('touchmove', function (e) {
+    if (swipe && e.touches.length !== 1) swipe = null;
+  }, { passive: true });
+  document.addEventListener('touchcancel', function () { swipe = null; }, { passive: true });
+  document.addEventListener('touchend', function (e) {
+    if (!swipe) return;
+    var t = e.changedTouches[0];
+    var dx = t.clientX - swipe.x, dy = t.clientY - swipe.y;
+    swipe = null;
+    if (Math.abs(dx) < Math.max(60, window.innerWidth * 0.18) || Math.abs(dx) < 2 * Math.abs(dy)) return;
+    if (String(window.getSelection && window.getSelection()) !== '') return; // dragging a text selection
+    var to = MODES[MODES.indexOf(root.dataset.mode) + (dx < 0 ? 1 : -1)];
+    if (!to) return;
+    swiped = true;
+    setTimeout(function () { swiped = false; }, 400);
+    setMode(to);
+    var view = $('.m-' + to);
+    view.classList.remove('slide-next', 'slide-prev');
+    void view.offsetWidth; // restart the animation when swiping quickly
+    view.classList.add(dx < 0 ? 'slide-next' : 'slide-prev');
+  }, { passive: true });
+  $$('.mode').forEach(function (view) {
+    view.addEventListener('animationend', function (e) {
+      if (e.target === view) view.classList.remove('slide-next', 'slide-prev');
+    });
+  });
+  // The tap that ends a swipe must not also open a line or turn a card.
+  document.addEventListener('click', function (e) {
+    if (swiped) { swiped = false; e.stopPropagation(); e.preventDefault(); }
+  }, true);
 
   // ---- Prepare: question, think, reveal, rate
   function counts() {
@@ -224,9 +280,8 @@
 
   // Tap the card: left third goes back, the rest goes forward.
   // Not while its full text is open, so reading and scrolling never turns the page.
-  var swiped = false;
+  // Swiping sideways moves to the next mode, not the next card.
   deck.addEventListener('click', function (e) {
-    if (swiped) { swiped = false; return; }
     var ft = e.target.closest('.ft-btn');
     if (ft) { toggleText($('.ft', ft.closest('.cd-body')), ft.dataset.ft, ft); return; }
     if (e.target.closest('[data-act="start"]')) { startTimer(true); go(1); return; }
@@ -236,22 +291,6 @@
     var rect = deck.getBoundingClientRect();
     go(e.clientX - rect.left < rect.width / 3 ? -1 : 1);
   });
-  var touch = null;
-  deck.addEventListener('touchstart', function (e) {
-    var t = e.changedTouches[0];
-    touch = { x: t.clientX, y: t.clientY };
-  }, { passive: true });
-  deck.addEventListener('touchend', function (e) {
-    if (!touch) return;
-    var t = e.changedTouches[0];
-    var dx = t.clientX - touch.x, dy = t.clientY - touch.y;
-    touch = null;
-    if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) {
-      swiped = true;
-      setTimeout(function () { swiped = false; }, 400);
-      go(dx < 0 ? 1 : -1);
-    }
-  }, { passive: true });
   document.addEventListener('keydown', function (e) {
     if (root.dataset.mode !== 'cards' || e.altKey || e.metaKey || e.ctrlKey) return;
     if (e.target.closest && e.target.closest('input, textarea')) return;

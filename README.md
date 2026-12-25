@@ -59,6 +59,9 @@ Nothing is committed or pushed unless you ask.
 | Glance | Preaching, on the spot | The whole outline with the section you are in pinned at the top. Tap any line to open its full text. |
 
 All three share your place, so switching mode keeps you on the same point.
+Whatever you last tapped in one mode is the point the others open at and highlight.
+Swipe left anywhere to move to the mode on the right (Prepare, then Cards, then Glance), and swipe right to come back.
+In Cards a swipe changes mode, not card: tap or use **Next** to turn cards.
 The screen stays on in Cards and Glance.
 **Aa** holds text size, Kannada under words on or off, dark colours, and the timer reset.
 Everything is remembered on that device only.
