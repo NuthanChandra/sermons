@@ -15,31 +15,34 @@ length = 45
 ---
 
 ## The Central Question
+*ಕೇಂದ್ರ ಪ್ರಶ್ನೆ*
 
-> **If Jesus came tonight, would He find you ready, or only looking ready?**
+> **If Jesus came tonight, would He find you `ready / ಸಿದ್ಧ`, or only `looking ready / ಸಿದ್ಧರಂತೆ ಕಾಣುವುದು`?**
 
 ## The Refrain
+*ಪಲ್ಲವಿ*
 
-> **He came once to pay for His bride. He is coming again to take her home.**
+> **He came once to `pay for His bride / ಮದಲಗಿತ್ತಿಗೆ ಬೆಲೆ ಕೊಡಲು`. He is coming again to `take her home / ಮನೆಗೆ ಕರೆದೊಯ್ಯಲು`.**
 
 Note: Use this line at the start, at the climax, and as the very last sentence.
 
 ## Sermon Map - "Readiness Is..."
+*ಪ್ರಸಂಗದ ನಕ್ಷೆ - "ಸಿದ್ಧತೆ ಅಂದರೆ..."*
 
 Cue: Hidden · Tested · Personal · Final - then the Bridegroom who came at Christmas
 
-1. **Readiness Is Hidden** (the ten who looked the same) - you can look ready without being ready.
-2. **Readiness Is Tested** (the bridegroom delays) - the delay reveals what is in your flask.
-3. **Readiness Is Personal** (the midnight cry) - nobody can be ready for you.
-4. **Readiness Is Final** (the shut door) - there is a "too late," but tonight is not too late.
+1. **`Readiness Is Hidden / ಸಿದ್ಧತೆ ಕಣ್ಣಿಗೆ ಕಾಣುವುದಿಲ್ಲ`** (the ten who looked the same) - `you can look ready / ಸಿದ್ಧರಂತೆ ಕಾಣಬಹುದು` `without being ready / ಸಿದ್ಧರಾಗದೆ`.
+2. **`Readiness Is Tested / ಸಿದ್ಧತೆಗೆ ಪರೀಕ್ಷೆ ಬರುತ್ತದೆ`** (the bridegroom delays) - `the delay / ತಡವಾಗುವುದು` reveals what is in your flask.
+3. **`Readiness Is Personal / ಸಿದ್ಧತೆ ಪ್ರತಿಯೊಬ್ಬರದ್ದು`** (the midnight cry) - `nobody can be ready for you / ನಿಮಗಾಗಿ ಬೇರೆ ಯಾರೂ ಸಿದ್ಧರಾಗಲಾರರು`.
+4. **`Readiness Is Final / ಸಿದ್ಧತೆಗೆ ಕೊನೆಯ ಗಡುವು ಇದೆ`** (the shut door) - there is a "too late," but `tonight is not too late / ಇವತ್ತು ರಾತ್ರಿ ಇನ್ನೂ ತಡವಾಗಿಲ್ಲ`.
 
 Note: Say the ladder out loud at each transition so people can follow along: hidden, tested, personal, final.
 
-✝️ **The Bridegroom Who Came at Christmas** - why the oil shop is open today.
+✝️ **`The Bridegroom Who Came at Christmas / ಕ್ರಿಸ್ಮಸ್‌ನಲ್ಲಿ ಬಂದ ಮದಲಿಂಗ`** - why the `oil shop / ಎಣ್ಣೆ ಅಂಗಡಿ` is open today.
 
 ---
 
-# 🔑 Introduction - "What Happened on December 26?"
+# 🔑 Introduction - "`What Happened on December 26? / ಡಿಸೆಂಬರ್ 26ರಂದು ಏನಾಯಿತು?`"
 *About 6 minutes*
 
 Tag: Truce
@@ -47,6 +50,7 @@ Ask: Everyone celebrates Christmas. So what is the real test of it?
 Cue: What changes on December 26 - and are we ready for Him to come again?
 
 ## 💬 Story: The Christmas Truce of 1914
+*ಕಥೆ: 1914ರ ಕ್ರಿಸ್ಮಸ್ ಯುದ್ಧವಿರಾಮ*
 
 Cue: Enemies sang "Silent Night" together, and on December 26 went back to war
 
@@ -66,7 +70,7 @@ Some of the Germans have put up little Christmas trees.
 
 Then the British hear singing drifting across the mud.
 *"Stille Nacht, heilige Nacht."*
-Silent night, holy night.
+`Silent night, holy night / ಶಾಂತ ರಾತ್ರಿ, ಪರಿಶುದ್ಧ ರಾತ್ರಿ`.
 
 The British sing back.
 Carol answers carol.
@@ -82,7 +86,7 @@ The soldiers did it themselves.
 
 Now let me ask you a question.
 
-> **What do you think happened on December 26?**
+> **What do you think `happened / ಏನಾಯಿತು` on December 26?**
 
 Note: Wait a few seconds. Let people guess before you answer.
 
@@ -91,34 +95,36 @@ The war went on for almost four more years.
 Millions more died.
 The next Christmas, commanders worked hard to make sure it did not happen again.
 
-They sang about the Prince of Peace.
+They sang about the `Prince of Peace / ಸಮಾಧಾನದ ಪ್ರಭು`.
 They celebrated His birth.
-And then they went straight back to war.
+And then they `went straight back to war / ನೇರವಾಗಿ ಮತ್ತೆ ಯುದ್ಧಕ್ಕೆ ಹೋದರು`.
 
-Christmas came, and nothing changed.
+Christmas came, and `nothing changed / ಏನೂ ಬದಲಾಗಲಿಲ್ಲ`.
 
-> **You can sing "Silent Night" and still be at war with God.**
+> **You can sing "Silent Night" and still be `at war with God / ದೇವರ ವಿರುದ್ಧ ಯುದ್ಧದಲ್ಲಿ`.**
 
 ## The First Christmas Had the Same Problem
+*ಮೊದಲ ಕ್ರಿಸ್ಮಸ್‌ನಲ್ಲೂ ಇದೇ ಸಮಸ್ಯೆ ಇತ್ತು*
 
 Ask: Is that only a 1914 problem? What happened at the first Christmas?
 Cue: Most missed Him - not because they never heard, but because they weren't watching
 
-When Jesus came the first time, the Son of God was born in a small town six miles from the capital city.
-Most people missed it.
+When Jesus came the first time, the `Son of God / ದೇವರ ಮಗ` was born in a small town six miles from the capital city.
+Most people `missed it / ಗಮನಿಸಲೇ ಇಲ್ಲ`.
 
-There was no guest room available for Him (Luke 2:7).
+There was `no guest room available / ಛತ್ರದಲ್ಲಿ ಸ್ಥಳವಿರಲಿಲ್ಲ` for Him (Luke 2:7).
 A king heard about Him and tried to kill Him (Matthew 2:16).
-The religious experts knew exactly where He would be born, and we will come back to them, because what they did next is one of the saddest details of the Christmas story.
+The `religious experts / ಧರ್ಮಪಂಡಿತರು` knew exactly where He would be born, and we will come back to them, because what they did next is one of the saddest details of the Christmas story.
 
 In the weeks and months after His birth, only a handful of people were ready: some shepherds, an old man called Simeon, an old widow called Anna, and later some foreigners from the east.
 
 So here is the uncomfortable truth.
 When Jesus came the first time, most people were not ready.
 Not because they had never heard.
-Because they were not watching.
+Because they were `not watching / ಎಚ್ಚರವಾಗಿರಲಿಲ್ಲ`.
 
 ## Christmas Is Only Half the Promise
+*ಕ್ರಿಸ್ಮಸ್ ವಾಗ್ದಾನದ ಅರ್ಧ ಭಾಗ ಮಾತ್ರ*
 
 Ask: If He came once, what is still ahead of us?
 Cue: He came, and He is coming again - Christmas is only the first half
@@ -126,7 +132,7 @@ Cue: He came, and He is coming again - Christmas is only the first half
 We often talk about Christmas as if it is the whole story.
 "Jesus came."
 That is true.
-But that is only the first half of the promise.
+But that is only the `first half of the promise / ವಾಗ್ದಾನದ ಮೊದಲ ಅರ್ಧ`.
 
 Here is something many people don't know.
 The Bible never tells us the date Jesus was born.
@@ -134,7 +140,7 @@ December 25 is the day the church chose, centuries later, to celebrate His birth
 
 So think about this:
 
-> **We don't know the day He was born, but we know He came. We don't know the day He will return, but we know He is coming.**
+> **We don't know `the day He was born / ಆತನು ಹುಟ್ಟಿದ ದಿನ`, but we know He came. We don't know `the day He will return / ಆತನು ಹಿಂತಿರುಗುವ ದಿನ`, but we know He is coming.**
 
 The date of the first coming doesn't matter, because the fact is certain.
 The date of the second coming doesn't matter either, for the same reason.
@@ -142,39 +148,42 @@ The date of the second coming doesn't matter either, for the same reason.
 Hebrews 9:28 puts both halves in one sentence:
 
 > "Christ was sacrificed once to take away the sins of many; and he will appear **a second time**, not to bear sin, but to bring salvation to those who are **waiting for him**."
+ಹಾಗೆಯೇ ಕ್ರಿಸ್ತನು ಬಹು ಜನರ ಪಾಪಗಳನ್ನು ಹೊತ್ತುಕೊಳ್ಳುವದಕ್ಕೋಸ್ಕರ ಒಂದೇ ಸಾರಿ ಸಮರ್ಪಿತನಾದನು. ತನ್ನನ್ನು ನಿರೀಕ್ಷಿಸಿಕೊಂಡಿರುವವರಿಗೆ ರಕ್ಷಣೆಯನ್ನುಂಟು ಮಾಡುವದಕ್ಕೋಸ್ಕರ ಪಾಪವಿಲ್ಲದವನಾಗಿ ಎರಡನೆಯ ಸಾರಿ ಕಾಣಿಸಿಕೊಳ್ಳುವನು.
 
 When Jesus went back to heaven, the angels told the disciples:
 
 > "This same Jesus, who has been taken from you into heaven, **will come back** in the same way you have seen him go into heaven." (Acts 1:11)
+ನಿಮ್ಮಿಂದ ಪರಲೋಕಕ್ಕೆ ಎತ್ತಲ್ಪಟ್ಟ ಈ ಯೇಸುವು ಯಾವ ರೀತಿಯಿಂದ ಪರಲೋಕದೊಳಗೆ ಹೋಗಿರುವದನ್ನು ನೀವು ಕಂಡಿರೋ ಅದೇ ರೀತಿಯಲ್ಲಿ ಬರುವನು.
 
-The first coming is done.
+The `first coming / ಮೊದಲ ಬರೋಣ` is done.
 The baby has been born.
 The cross has been carried.
 The tomb is empty.
 
-The second coming is still ahead of us.
+The `second coming / ಎರಡನೆಯ ಬರೋಣ` is still ahead of us.
 
 So this Christmas, I don't want us only to look back at a manger.
 I want us to look up at a sky.
 
-> **He came once to pay for His bride. He is coming again to take her home.**
+> **He came once to `pay for His bride / ಮದಲಗಿತ್ತಿಗೆ ಬೆಲೆ ಕೊಡಲು`. He is coming again to `take her home / ಮನೆಗೆ ಕರೆದೊಯ್ಯಲು`.**
 
 The question for this Christmas is not, "Do you believe Jesus came?"
-It is, **"Are you ready for Him to come again?"**
+It is, **"`Are you ready for Him to come again? / ಆತನು ಮತ್ತೆ ಬರುವುದಕ್ಕೆ ನೀವು ಸಿದ್ಧರಾಗಿದ್ದೀರಾ?`"**
 
 Jesus told a story to answer that question.
 He told it on the Mount of Olives, only days before He went to the cross.
 He had just said:
 
 > "So you also must be ready, because the Son of Man will come at an hour when you do not expect him." (Matthew 24:44)
+ಆದಕಾರಣ ನೀವು ಸಹ ಸಿದ್ಧವಾಗಿರ್ರಿ; ಯಾಕಂದರೆ ನೀವು ನೆನಸದ ಗಳಿಗೆಯಲ್ಲಿ ಮನುಷ್ಯಕುಮಾರನು ಬರುತ್ತಾನೆ.
 
-And then He told the story of ten young women waiting for a wedding.
+And then He told the story of `ten young women / ಹತ್ತು ಮಂದಿ ಕನ್ಯೆಯರು` waiting for a wedding.
 
 Note: Read Matthew 25:1–13.
 
 ---
 
-# 🔑 Setting the Scene - How a Wedding Worked
+# 🔑 Setting the Scene - `How a Wedding Worked / ಆಗಿನ ಮದುವೆ ಹೇಗೆ ನಡೆಯುತ್ತಿತ್ತು`
 *About 2 minutes*
 
 Tag: Wedding
@@ -184,28 +193,28 @@ Cue: Price paid, groom goes away, unknown hour, the cry, the procession, the shu
 To feel this story the way Jesus' listeners felt it, we need to know how a wedding worked in their world.
 
 A Jewish wedding happened in two stages.
-First came the **betrothal**, a binding agreement, often a year before the wedding.
-The bridegroom paid a bride price, and then he went away to prepare a home.
+First came the **`betrothal / ನಿಶ್ಚಿತಾರ್ಥ`**, a binding agreement, often a year before the wedding.
+The `bridegroom / ಮದಲಿಂಗ` paid a `bride price / ವಧುವಿನ ಬೆಲೆ`, and then he went away to `prepare a home / ಮನೆಯನ್ನು ಸಿದ್ಧಮಾಡಲು`.
 
 Then came the **wedding day itself**.
-The bridegroom would come to fetch his bride and bring her back to his home for the wedding feast.
+The bridegroom would come to fetch his `bride / ಮದಲಗಿತ್ತಿ` and bring her back to his home for the `wedding feast / ಮದುವೆಯ ಔತಣ`.
 Everyone knew the wedding was coming.
-But nobody knew the exact hour he would arrive.
+But nobody knew the `exact hour / ಸರಿಯಾದ ಗಳಿಗೆ` he would arrive.
 It was often at night.
 
 The bride's friends would wait for him.
-When someone shouted, "He's coming!", they lit their lamps and joined the procession through the dark streets.
-You could not join the procession without a burning lamp.
+When someone shouted, "He's coming!", they lit their lamps and joined the `procession / ಮೆರವಣಿಗೆ` through the dark streets.
+You could not join the procession without a `burning lamp / ಉರಿಯುವ ದೀಪ`.
 
-When everyone was inside, **the door was shut**.
+When everyone was inside, **`the door was shut / ಬಾಗಿಲು ಮುಚ್ಚಲಾಯಿತು`**.
 
 Keep those details in your mind: the price paid, the going away to prepare, the unknown hour, the cry, the procession, the shut door.
 Every one of them matters tonight.
 
 ---
 
-# 🔑 Movement 1 - Readiness Is Hidden
-*Ten Who Looked the Same · about 6 minutes*
+# 🔑 Movement 1 - `Readiness Is Hidden / ಸಿದ್ಧತೆ ಕಣ್ಣಿಗೆ ಕಾಣುವುದಿಲ್ಲ`
+*`Ten Who Looked the Same / ಒಂದೇ ತರಹ ಕಾಣುತ್ತಿದ್ದ ಹತ್ತು ಮಂದಿ` · about 6 minutes*
 
 Tag: Hidden
 Ask: Ten people wait for the bridegroom. At 8 o'clock, can you tell who is ready?
@@ -214,18 +223,19 @@ Cue: No - readiness is hidden, and the difference is in the jar
 **Text:** Matthew 25:1–4
 
 ## 📌 What do we see?
+*ನಾವು ಏನು ನೋಡುತ್ತೇವೆ?*
 
 Ask: What do the ten have in common, and what is the one difference?
 Cue: All ten invited, waiting, with lamps - only five with oil
 
-Look carefully at what the ten have **in common**.
+Look carefully at what the ten have **`in common / ಎಲ್ಲರಿಗೂ ಒಂದೇ`**.
 
-* All ten were **invited**.
-* All ten were **virgins**, people of good reputation.
+* All ten were **`invited / ಕರೆಯಲ್ಪಟ್ಟವರು`**.
+* All ten were **`virgins / ಕನ್ಯೆಯರು`**, people of good reputation.
 * All ten were **in the right place**, waiting for the bridegroom.
-* All ten had **lamps**.
+* All ten had **`lamps / ದೀಪಗಳು`**.
 * All ten were **expecting** him.
-* All ten, as we will see, **fell asleep**.
+* All ten, as we will see, **`fell asleep / ನಿದ್ರೆ ಹೋದರು`**.
 
 If you had walked past that group at 8 o'clock in the evening, you could not have told them apart.
 Same dresses.
@@ -233,18 +243,20 @@ Same lamps.
 Same excitement.
 Same place.
 
-Ten people who looked the same.
+Ten people who `looked the same / ಒಂದೇ ತರಹ ಕಾಣುತ್ತಿದ್ದ`.
 
 The difference was one thing nobody could see from the outside:
 
 > "The foolish ones took their lamps but did not take any oil with them. The wise ones, however, took oil in jars along with their lamps." (Matthew 25:3–4)
+ಬುದ್ಧಿಹೀನರು ತಮ್ಮ ದೀಪಗಳನ್ನು ತಕ್ಕೊಂಡು ತಮ್ಮೊಂದಿಗೆ ಎಣ್ಣೆಯನ್ನು ತಕ್ಕೊಳ್ಳಲಿಲ್ಲ, ಬುದ್ಧಿವಂತೆಯರು ತಮ್ಮ ದೀಪಗಳೊಂದಿಗೆ ಪಾತ್ರೆಯಲ್ಲಿ ಎಣ್ಣೆಯನ್ನೂ ತಕ್ಕೊಂಡರು.
 
-A small jar.
+A small `jar / ಪಾತ್ರೆ`.
 Hidden.
 It made no difference at 8 o'clock.
-It made all the difference at midnight.
+It made all the difference at `midnight / ಮಧ್ಯರಾತ್ರಿ`.
 
 ## 📌 The lamp and the oil
+*ದೀಪ ಮತ್ತು ಎಣ್ಣೆ*
 
 Ask: If the difference is the oil, what is the oil?
 Cue: The lamp is what people see; the oil is a living relationship with Jesus
@@ -252,16 +264,17 @@ Cue: The lamp is what people see; the oil is a living relationship with Jesus
 Jesus does not tell us exactly what the oil stands for.
 But the end of the story tells us what was missing.
 The bridegroom does not say, "You were in the wrong place," or "You didn't have a lamp."
-He says, **"I don't know you."**
+He says, **"`I don't know you / ನಿಮ್ಮನ್ನು ಅರಿಯೆನು`."**
 
 So think of it this way:
 
-* The **lamp** is what people can see: coming to church, singing the songs, a Christian name, a baptism certificate, knowing the right words.
-* The **oil** is what only God can see: a real, living relationship with Jesus, the life that His Spirit puts inside a person.
+* The **`lamp / ದೀಪ`** is what people can see: coming to church, singing the songs, a Christian name, a baptism certificate, knowing the right words.
+* The **`oil / ಎಣ್ಣೆ`** is what only God can see: a real, `living relationship / ಜೀವಂತ ಸಂಬಂಧ` with Jesus, the life that `His Spirit / ಆತನ ಆತ್ಮ` puts inside a person.
 
-A lamp without oil is a religion without life.
+A lamp without oil is a `religion without life / ಜೀವವಿಲ್ಲದ ಧರ್ಮ`.
 
 ## 💬 Story: Six Miles from Bethlehem
+*ಕಥೆ: ಬೇತ್ಲೆಹೇಮಿನಿಂದ ಆರು ಮೈಲಿ*
 
 Cue: The experts knew the address and would not walk two hours
 
@@ -269,45 +282,49 @@ Note: Say "six miles" slowly. It is the detail people will remember.
 
 Now let's go back to those religious experts from the Christmas story.
 
-Some time after Jesus is born, wise men arrive in Jerusalem from the east.
+Some time after Jesus is born, `wise men / ಜ್ಞಾನಿಗಳು` arrive in Jerusalem from the east.
 They have travelled a long way, probably for weeks or months, following a star.
-They ask, "Where is the one who has been born king of the Jews?"
+They ask, "Where is the one who has been born `king of the Jews / ಯೆಹೂದ್ಯರ ಅರಸ`?"
 
 King Herod is disturbed, and Matthew says, "all Jerusalem with him" (Matthew 2:3).
-So Herod calls the chief priests and the teachers of the law.
-"Where is the Messiah to be born?"
+So Herod calls the `chief priests / ಪ್ರಧಾನಯಾಜಕರು` and the teachers of the law.
+"Where is the `Messiah / ಕ್ರಿಸ್ತ` to be born?"
 
 They know the answer.
 "In Bethlehem in Judea, for this is what the prophet has written" (Matthew 2:5).
 They quote the prophet Micah (Micah 5:2).
 
 Now here is the detail that should stop us.
-Bethlehem was about six miles from Jerusalem.
+Bethlehem was about `six miles / ಆರು ಮೈಲಿ` from Jerusalem.
 A two-hour walk.
 
 Foreigners travelled a long way to see Jesus.
-The experts who knew the address would not walk two hours.
+The experts who knew the address `would not walk two hours / ಎರಡು ಗಂಟೆ ನಡೆಯಲೂ ಮನಸ್ಸು ಮಾಡಲಿಲ್ಲ`.
 
-As far as the Bible records, not one of them went.
+As far as the Bible records, `not one of them went / ಅವರಲ್ಲಿ ಒಬ್ಬರೂ ಹೋಗಲಿಲ್ಲ`.
 
-They had the Scriptures.
+They had the `Scriptures / ಶಾಸ್ತ್ರ`.
 They had the knowledge.
-They had the lamp.
-They had no oil.
+They had the `lamp / ದೀಪ`.
+They had `no oil / ಎಣ್ಣೆ ಇರಲಿಲ್ಲ`.
 
 ## 📌 Main Truth
+*ಮುಖ್ಯ ಸತ್ಯ*
 
-> **You can look ready without being ready. Looking ready and being ready look exactly the same until midnight.**
+> **`You can look ready / ಸಿದ್ಧರಂತೆ ಕಾಣಬಹುದು` `without being ready / ಸಿದ್ಧರಾಗದೆ`. Looking ready and being ready look exactly the same `until midnight / ಮಧ್ಯರಾತ್ರಿಯ ವರೆಗೆ`.**
 
 ## 📌 Scripture
+*ದೇವರ ವಾಕ್ಯ*
 
 Cue: A form of godliness, denying its power
 
-Paul warned about people who keep the outward shape of faith with nothing inside:
+Paul warned about people who keep the `outward shape of faith / ನಂಬಿಕೆಯ ಹೊರಗಿನ ರೂಪ` with nothing inside:
 
 > "having a form of godliness but denying its power." (2 Timothy 3:5)
+ಭಕ್ತಿಯ ವೇಷವಿದ್ದು ಅದರ ಬಲವನ್ನು ಅಲ್ಲಗಳೆಯುವವರೂ ಆಗಿರುವರು.
 
 ## 🏠 Everyday Example
+*ದಿನನಿತ್ಯದ ಉದಾಹರಣೆ*
 
 Cue: Two men in the same pew - the difference shows on Monday
 
@@ -326,39 +343,42 @@ Nobody sees either of them on Monday.
 On Sunday, you cannot tell them apart.
 At midnight, you will.
 
-**Ready living starts where nobody is watching:** in your prayer life, your honesty and your private habits.
+**`Ready living / ಸಿದ್ಧರಾಗಿ ಬದುಕುವುದು` starts `where nobody is watching / ಯಾರೂ ನೋಡದಿರುವಲ್ಲಿ`:** in your prayer life, your honesty and your private habits.
 
 ## 💬 Memorable Statement
+*ನೆನಪಿಡುವ ಮಾತು*
 
-> **The lamp is what people see. The oil is what God sees.**
+> **The lamp is `what people see / ಜನರು ನೋಡುವುದು`. The oil is `what God sees / ದೇವರು ನೋಡುವುದು`.**
 
 ## ⚡ Application Questions
+*ನಮ್ಮನ್ನೇ ಕೇಳಿಕೊಳ್ಳುವ ಪ್ರಶ್ನೆಗಳು*
 
 Cue: What is in my flask? Do I know about Jesus, or know Him?
 
-* If someone opened my "flask" tonight, what would they find?
+* If someone opened my "`flask / ಪಾತ್ರೆ`" tonight, what would they find?
 * Do I know **about** Jesus, the way the chief priests knew about Bethlehem, or do I **know** Jesus?
 * Is my faith mostly something I carry for others to see, or something God has put inside me?
 
 ## ↪️ Transition
+*ಮುಂದಿನ ಭಾಗಕ್ಕೆ*
 
 Cue: Hidden things don't stay hidden - the delay tests them
 
 Note: Say the ladder: hidden, tested.
 
-Readiness is hidden.
-But hidden things don't stay hidden forever.
+`Readiness is hidden / ಸಿದ್ಧತೆ ಕಣ್ಣಿಗೆ ಕಾಣುವುದಿಲ್ಲ`.
+But hidden things `don't stay hidden forever / ಯಾವಾಗಲೂ ಮುಚ್ಚಿರುವುದಿಲ್ಲ`.
 
 The oil problem did not show at 8 o'clock.
 It did not show at 10 o'clock.
-It only showed because the bridegroom took longer than anyone expected.
+It only showed because the bridegroom `took longer than anyone expected / ಯಾರೂ ನಿರೀಕ್ಷಿಸದಷ್ಟು ತಡಮಾಡಿದನು`.
 
-Readiness is hidden, and then **readiness is tested**.
+`Readiness is hidden / ಸಿದ್ಧತೆ ಕಣ್ಣಿಗೆ ಕಾಣುವುದಿಲ್ಲ`, and then **`readiness is tested / ಸಿದ್ಧತೆಗೆ ಪರೀಕ್ಷೆ ಬರುತ್ತದೆ`**.
 
 ---
 
-# 🔑 Movement 2 - Readiness Is Tested
-*When the Bridegroom Seems Late · about 7 minutes*
+# 🔑 Movement 2 - `Readiness Is Tested / ಸಿದ್ಧತೆಗೆ ಪರೀಕ್ಷೆ ಬರುತ್ತದೆ`
+*`When the Bridegroom Seems Late / ಮದಲಿಂಗನು ತಡಮಾಡಿದಂತೆ ಕಾಣುವಾಗ` · about 7 minutes*
 
 Tag: Tested
 Ask: The hidden difference has to come out somehow. What brings it out?
@@ -367,20 +387,22 @@ Cue: The delay - the bridegroom takes longer than anyone expected
 **Text:** Matthew 25:5
 
 > "The bridegroom was a long time in coming, and they all became drowsy and fell asleep."
+ಮದಲಿಂಗನು ತಡಮಾಡಿದಾಗ ಅವರೆಲ್ಲರೂ ತೂಕಡಿಸಿ ನಿದ್ರಿಸಿದರು.
 
 ## 📌 What do we see?
+*ನಾವು ಏನು ನೋಡುತ್ತೇವೆ?*
 
 Ask: All ten fell asleep. So what is the real problem in the delay?
 Cue: Not the sleep - the empty jars, and a plan only for a quick bridegroom
 
-Jesus builds a **delay** into His own story.
+Jesus builds a **`delay / ತಡ`** into His own story.
 He knew His followers would wait a long time.
 It has now been almost two thousand years.
 
-Notice also: **all ten** fell asleep, the wise as well as the foolish.
-Sleeping is not the sin in this story.
+Notice also: **all ten** fell asleep, `the wise / ಬುದ್ಧಿವಂತೆಯರು` as well as `the foolish / ಬುದ್ಧಿಹೀನರು`.
+`Sleeping is not the sin / ನಿದ್ರೆ ಮಾಡಿದ್ದು ಪಾಪವಲ್ಲ` in this story.
 The wise could sleep in peace, because their jars were already full.
-The foolish slept with empty jars and did not know it.
+The foolish slept with `empty jars / ಖಾಲಿ ಪಾತ್ರೆಗಳು` and did not know it.
 
 The foolish ones had a plan.
 It was a good plan for a bridegroom who comes quickly.
@@ -389,11 +411,13 @@ It was a terrible plan for a bridegroom who delays.
 A delay tends to push people into one of two mistakes.
 
 ## 📌 Mistake 1: Setting a date
+*ತಪ್ಪು 1: ತಾರೀಖು ನಿಗದಿ ಮಾಡುವುದು*
 
 Ask: A delay pushes people one of two ways. What is the first mistake?
 Cue: Setting a date - pinning faith to a calculation
 
 ## 💬 Story: The Great Disappointment
+*ಕಥೆ: ದೊಡ್ಡ ನಿರಾಶೆ*
 
 Cue: October 22, 1844 - a faith built on a date broke when the date failed
 
@@ -404,7 +428,7 @@ He became convinced that he had worked out when Jesus would return.
 He started preaching it.
 Thousands, then many thousands, believed him.
 
-Eventually his followers settled on one exact date: **October 22, 1844**.
+Eventually his followers settled on `one exact date / ನಿಖರ ತಾರೀಖು`: **October 22, 1844**.
 
 As the day came closer, some of them left their crops unharvested in the fields.
 Some sold their property.
@@ -420,29 +444,32 @@ Morning turned to afternoon.
 Afternoon turned to evening.
 Evening turned to midnight.
 
-Nothing happened.
+`Nothing happened / ಏನೂ ಆಗಲಿಲ್ಲ`.
 
 One of them, a farmer named Hiram Edson, later wrote about that night:
 
 > "Our fondest hopes and expectations were blasted... We wept, and wept, till the day dawn."
 
-They called it **the Great Disappointment**.
+They called it **`the Great Disappointment / ದೊಡ್ಡ ನಿರಾಶೆ`**.
 And for many people, the disappointment did not stay a disappointment.
-It turned into unbelief.
-Many walked away from faith altogether.
+It turned into `unbelief / ಅಪನಂಬಿಕೆ`.
+Many `walked away from faith / ನಂಬಿಕೆಯನ್ನೇ ಬಿಟ್ಟುಬಿಟ್ಟರು` altogether.
 
 Why?
-Because their faith was built on a date, and the date failed.
+Because their faith was `built on a date / ತಾರೀಖಿನ ಮೇಲೆ ಕಟ್ಟಿದ್ದು`, and the date failed.
 
 Jesus had already warned:
 
 > "But about that day or hour no one knows, not even the angels in heaven, nor the Son, but only the Father." (Matthew 24:36)
+ಆದರೆ ಆ ದಿನವಾಗಲೀ ಗಳಿಗೆಯಾಗಲೀ ನನ್ನ ತಂದೆಗೆ ಮಾತ್ರವೇ ಹೊರತು ಮತ್ತಾರಿಗೂ ಪರಲೋಕದ ದೂತರಿಗೂ ತಿಳಿಯದು.
 
 And at the end of this parable:
 
 > "Therefore keep watch, because you do not know the day or the hour." (Matthew 25:13)
+ಆದದರಿಂದ ಎಚ್ಚರವಾಗಿರ್ರಿ; ಯಾಕಂದರೆ ಮನುಷ್ಯಕುಮಾರನು ಬರುವ ದಿನವನ್ನಾಗಲೀ ಗಳಿಗೆಯನ್ನಾಗಲೀ ನೀವು ಅರಿಯದವರಾಗಿದ್ದೀರಿ ಅಂದನು.
 
 ## 📌 Mistake 2: Stopping the watch
+*ತಪ್ಪು 2: ಎಚ್ಚರವಾಗಿರುವುದನ್ನು ನಿಲ್ಲಿಸುವುದು*
 
 Ask: And the opposite mistake, the one more common in a church like ours?
 Cue: Stopping the watch - living as if He will not come in our lifetime
@@ -452,20 +479,22 @@ The second mistake is the opposite, and it is much more common in a church like 
 Peter warned that people would say:
 
 > "Where is this 'coming' he promised?" (2 Peter 3:4)
+ಆತನ ಪ್ರತ್ಯಕ್ಷತೆಯ ವಿಷಯವಾದ ವಾಗ್ದಾನವು ಏನಾಯಿತು?
 
 Most of us would never say that out loud.
 We believe in the second coming.
 It is in our creed.
 
-But we **live** as if it will not happen in our lifetime.
+But we **live** as if it will not happen `in our lifetime / ನಮ್ಮ ಜೀವಮಾನದಲ್ಲಿ`.
 We plan our money, our careers and our weekends as if this world is permanent.
-We delay repentance because "there is still time."
-We think, "I'll get serious about God later."
+We delay `repentance / ಪಶ್ಚಾತ್ತಾಪ` because "`there is still time / ಇನ್ನೂ ಸಮಯ ಇದೆ`."
+We think, "`I'll get serious about God later / ಆಮೇಲೆ ದೇವರ ವಿಷಯದಲ್ಲಿ ಗಂಭೀರವಾಗುತ್ತೇನೆ`."
 
-That is the foolish virgins' plan.
+That is the `foolish virgins' / ಬುದ್ಧಿಹೀನ ಕನ್ಯೆಯರ` plan.
 "He won't be long, and if he is, I'll sort it out when he comes."
 
 ## 💬 Story: Anna, Who Waited for Decades
+*ಕಥೆ: ದಶಕಗಳ ಕಾಲ ಕಾದಿದ್ದ ಅನ್ನಳು*
 
 Cue: Decades of waiting, no dates - a full flask kept full, and she was ready
 
@@ -477,31 +506,35 @@ By now she was eighty-four years old.
 "She never left the temple but worshiped night and day, fasting and praying" (Luke 2:37).
 
 Think about that.
-Decades of waiting.
-No dates.
+`Decades of waiting / ದಶಕಗಳ ಕಾಯುವಿಕೆ`.
+`No dates / ತಾರೀಖುಗಳಿಲ್ಲ`.
 No calculations.
-Just a full flask, kept full, year after year.
+Just a `full flask / ತುಂಬಿದ ಪಾತ್ರೆ`, kept full, year after year.
 
-And when the Messiah came, she was ready.
-She recognised Him at once and began telling everyone "who were looking forward to the redemption of Jerusalem" (Luke 2:38).
+And when the Messiah came, `she was ready / ಅವಳು ಸಿದ್ಧಳಾಗಿದ್ದಳು`.
+She recognised Him at once and began telling everyone "who were looking forward to the `redemption of Jerusalem / ಯೆರೂಸಲೇಮಿನ ವಿಮೋಚನೆ`" (Luke 2:38).
 
 There was an old man in the temple that day too.
 We will meet him at the end.
 
 ## 📌 Main Truth
+*ಮುಖ್ಯ ಸತ್ಯ*
 
-> **The delay is not God's forgetfulness. It is God's patience, and it reveals what is in your flask.**
+> **The delay is not `God's forgetfulness / ದೇವರ ಮರೆವು`. It is `God's patience / ದೇವರ ದೀರ್ಘಶಾಂತಿ`, and it `reveals / ತೋರಿಸುತ್ತದೆ` `what is in your flask / ಪಾತ್ರೆಯಲ್ಲಿ ಏನಿದೆ`.**
 
 ## 📌 Scripture
+*ದೇವರ ವಾಕ್ಯ*
 
 Cue: Not slow but patient - every day He has not come is mercy
 
 > "The Lord is not slow in keeping his promise, as some understand slowness. Instead he is patient with you, not wanting anyone to perish, but everyone to come to repentance." (2 Peter 3:9)
+ಕರ್ತನು ತನ್ನ ವಾಗ್ದಾನದ ವಿಷಯವಾಗಿ ತಡಮಾಡುತ್ತಾನೆಂಬದಾಗಿ ಕೆಲವರು ಎಣಿಸುವ ಪ್ರಕಾರ ಆತನು ತಡಮಾಡುವಾತನಲ್ಲ. ಆದರೆ ಯಾವನಾದರೂ ನಾಶವಾಗುವದರಲ್ಲಿ ಆತನು ಇಷ್ಟಪಡದೆ ಎಲ್ಲರೂ ಪಶ್ಚಾತ್ತಾಪಪಡಬೇಕೆಂದು ಅಪೇಕ್ಷಿಸುವವನಾಗಿದ್ದು ನಮ್ಮ ಕಡೆಗೆ ದೀರ್ಘಶಾಂತಿಯುಳ್ಳವನಾಗಿದ್ದಾನೆ.
 
-Every day that Jesus has not come back is a day of mercy.
-It is one more day for someone in this room to get oil.
+Every day that Jesus has not come back is a day of `mercy / ಕರುಣೆ`.
+It is one more day for someone in this room `to get oil / ಎಣ್ಣೆ ಪಡೆಯಲು`.
 
 ## 🏠 Everyday Example
+*ದಿನನಿತ್ಯದ ಉದಾಹರಣೆ*
 
 Cue: Serious after a health scare, then drifting - faithfulness on ordinary days
 
@@ -514,44 +547,47 @@ Then the test results came back clear.
 Life went back to normal.
 The Bible went back on the shelf.
 Nothing dramatic happened.
-They just slowly drifted, because nothing felt urgent anymore.
+They just `slowly drifted / ನಿಧಾನವಾಗಿ ದೂರಾದರು`, because nothing felt urgent anymore.
 
 Now think of someone who keeps praying when nothing is urgent.
 They read a chapter on ordinary Tuesdays.
 They keep forgiving the same difficult relative, year after year.
 They keep giving when nobody thanks them.
 
-**Ready living is faithfulness on ordinary days,** not only in emergencies.
+**`Ready living / ಸಿದ್ಧರಾಗಿ ಬದುಕುವುದು` is `faithfulness on ordinary days / ಸಾಮಾನ್ಯ ದಿನಗಳಲ್ಲಿ ನಂಬಿಗಸ್ತಿಕೆ`,** not only in `emergencies / ಕಷ್ಟದ ಸಮಯ`.
 
 ## 💬 Memorable Statement
+*ನೆನಪಿಡುವ ಮಾತು*
 
-> **A delay breaks a faith built on a date. It deepens a faith built on the Bridegroom.**
+> **A delay `breaks / ಮುರಿಯುತ್ತದೆ` a `faith built on a date / ತಾರೀಖಿನ ಮೇಲಿನ ನಂಬಿಕೆ`. It `deepens / ಆಳವಾಗಿಸುತ್ತದೆ` a `faith built on the Bridegroom / ಮದಲಿಂಗನ ಮೇಲಿನ ನಂಬಿಕೆ`.**
 
 ## ⚡ Application Questions
+*ನಮ್ಮನ್ನೇ ಕೇಳಿಕೊಳ್ಳುವ ಪ್ರಶ್ನೆಗಳು*
 
 Cue: More time to repent, or more time to sin? What am I putting off?
 
-* Am I using the delay as more time to repent, or more time to sin?
+* Am I using the delay as `more time to repent / ಪಶ್ಚಾತ್ತಾಪಕ್ಕೆ ಇನ್ನಷ್ಟು ಸಮಯ`, or `more time to sin / ಪಾಪಕ್ಕೆ ಇನ್ನಷ್ಟು ಸಮಯ`?
 * Am I living as if Jesus might come in my lifetime, or as if He definitely won't?
 * What have I been postponing with God, telling myself "later"?
 
 ## ↪️ Transition
+*ಮುಂದಿನ ಭಾಗಕ್ಕೆ*
 
 Cue: Then, at the worst moment, the cry - and readiness turns out to be personal
 
 Note: Say the ladder: hidden, tested, personal.
 
-Readiness is hidden.
-Readiness is tested.
+`Readiness is hidden / ಸಿದ್ಧತೆ ಕಣ್ಣಿಗೆ ಕಾಣುವುದಿಲ್ಲ`.
+`Readiness is tested / ಸಿದ್ಧತೆಗೆ ಪರೀಕ್ಷೆ ಬರುತ್ತದೆ`.
 
 The waiting went on and on.
 Everyone was asleep.
-And then, at the worst possible moment, someone shouted, and in that moment each person found out that **readiness is personal**.
+And then, at the worst possible moment, someone shouted, and in that moment each person found out that **`readiness is personal / ಸಿದ್ಧತೆ ಪ್ರತಿಯೊಬ್ಬರದ್ದು`**.
 
 ---
 
-# 🔑 Movement 3 - Readiness Is Personal
-*The Midnight Cry · about 7 minutes*
+# 🔑 Movement 3 - `Readiness Is Personal / ಸಿದ್ಧತೆ ಪ್ರತಿಯೊಬ್ಬರದ್ದು`
+*`The Midnight Cry / ಮಧ್ಯರಾತ್ರಿಯ ಕೂಗು` · about 7 minutes*
 
 Tag: Personal
 Ask: The delay has exposed the empty jars. What happens when the cry goes out?
@@ -560,44 +596,49 @@ Cue: Each one finds out alone - nobody can be ready for you
 **Text:** Matthew 25:6–9
 
 > "At midnight the cry rang out: 'Here's the bridegroom! Come out to meet him!'"
+ಮಧ್ಯರಾತ್ರಿಯಲ್ಲಿ - ಇಗೋ, ಮದಲಿಂಗನು ಬರುತ್ತಾನೆ; ಅವನನ್ನು ಎದುರುಗೊಳ್ಳುವದಕ್ಕಾಗಿ ಹೊರಡಿರಿ ಎಂಬ ಕೂಗಾಯಿತು.
 
 ## 📌 What do we see?
+*ನಾವು ಏನು ನೋಡುತ್ತೇವೆ?*
 
 Ask: Why won't the wise just share their oil?
 Cue: Midnight, like a thief - and some things cannot be transferred
 
-**Midnight.**
+**`Midnight / ಮಧ್ಯರಾತ್ರಿ`.**
 Not at a convenient time.
 Not at 7 p.m., when everyone was dressed and awake.
 At midnight, when everyone was asleep.
 
 That is how Jesus says His return will be.
-Paul and Peter both say the day of the Lord will come "like a thief" (1 Thessalonians 5:2; 2 Peter 3:10).
+Paul and Peter both say the `day of the Lord / ಕರ್ತನ ದಿನ` will come "`like a thief / ಕಳ್ಳನು ಬರುವಂತೆ`" (1 Thessalonians 5:2; 2 Peter 3:10).
 A thief does not send a calendar invitation.
 
 All ten wake up.
-All ten trim their lamps.
+All ten `trim their lamps / ದೀಪ ಸರಿಪಡಿಸುತ್ತಾರೆ`.
 And five of them suddenly see their flames shrinking.
 
 > "Give us some of your oil; our lamps are going out." (Matthew 25:8)
+ಬುದ್ಧಿಹೀನರು ಬುದ್ಧಿವಂತೆಯರಿಗೆ - ನಿಮ್ಮ ಎಣ್ಣೆಯಲ್ಲಿ ನಮಗೆ ಕೊಡಿರಿ; ಯಾಕಂದರೆ ನಮ್ಮ ದೀಪಗಳು ಆರಿಹೋಗಿವೆ ಅಂದರು.
 
 Then comes the hardest line in the story:
 
 > "'No,' they replied, 'there may not be enough for both us and you. Instead, go to those who sell oil and buy some for yourselves.'" (Matthew 25:9)
+ಆದರೆ ಬುದ್ಧಿವಂತೆಯರು ಪ್ರತ್ಯುತ್ತರವಾಗಿ - ಹಾಗಲ್ಲ, ಅದು ನಮಗೂ ನಿಮಗೂ ಸಾಲದೆ ಹೋದೀತು; ಆದದರಿಂದ ನೀವು ಮಾರುವವರ ಬಳಿಗೆ ಹೋಗಿ ನಿಮಗೋಸ್ಕರ ಕೊಂಡುಕೊಳ್ಳಿರಿ ಅಂದರು.
 
 That sounds unkind.
 Why wouldn't the wise share?
 
-Because Jesus is teaching us that **some things cannot be transferred**.
+Because Jesus is teaching us that **`some things cannot be transferred / ಕೆಲವು ವಿಷಯಗಳನ್ನು ಇನ್ನೊಬ್ಬರಿಗೆ ಕೊಡಲಾಗದು`**.
 
 ## 📌 Readiness cannot be borrowed
+*ಸಿದ್ಧತೆಯನ್ನು ಸಾಲ ಪಡೆಯಲಾಗದು*
 
 Ask: If it can't be shared, can it be borrowed from someone close to us?
 Cue: Not your mother's prayers, your spouse's faith or your pastor's walk
 
 You can borrow your friend's car.
 You can borrow your neighbour's ladder.
-You cannot borrow someone else's relationship with God.
+You cannot borrow someone else's `relationship with God / ದೇವರೊಂದಿಗಿನ ಸಂಬಂಧ`.
 
 * You cannot borrow your **mother's** prayers.
 * You cannot borrow your **husband's** or **wife's** faith.
@@ -607,49 +648,53 @@ You cannot borrow someone else's relationship with God.
 God said this through Ezekiel, long before Jesus told this story:
 
 > "Even if these three men - Noah, Daniel and Job - were in it, they could save only themselves by their righteousness." (Ezekiel 14:14)
+ನೋಹ ದಾನಿಯೇಲ ಯೋಬ ಎಂಬ ಈ ಮೂವರು ಅದರಲ್ಲಿದ್ದರೂ ತಮ್ಮ ನೀತಿಯಿಂದ ತಮ್ಮ ಪ್ರಾಣಗಳನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತಿದ್ದರು ಎಂದು ದೇವರಾದ ಕರ್ತನು ಹೇಳುತ್ತಾನೆ.
 
 Three of the most righteous men in the Bible, and they could not carry even their own children in on their faith (Ezekiel 14:20).
 
-> **You can inherit your parents' surname. You cannot inherit their Saviour.**
+> **You can inherit your `parents' surname / ತಂದೆತಾಯಿಯ ಮನೆತನದ ಹೆಸರು`. You `cannot inherit / ಆಸ್ತಿಯಂತೆ ಪಡೆಯಲಾಗದು` `their Saviour / ಅವರ ರಕ್ಷಕನನ್ನು`.**
 
 ## 📌 Readiness cannot be bought at midnight
+*ಮಧ್ಯರಾತ್ರಿಯಲ್ಲಿ ಸಿದ್ಧತೆಯನ್ನು ಕೊಂಡುಕೊಳ್ಳಲಾಗದು*
 
 Ask: Then can they get their own oil at the last minute?
 Cue: They ran and tried hard - but midnight is the wrong time to start
 
-The foolish ones are sent to buy oil.
+The foolish ones are sent to `buy oil / ಎಣ್ಣೆ ಕೊಳ್ಳಲು`.
 At midnight.
-When every shop is shut.
+When `every shop is shut / ಎಲ್ಲಾ ಅಂಗಡಿ ಮುಚ್ಚಿರುತ್ತವೆ`.
 
 And while they were gone, the bridegroom arrived.
 
 They were not lazy at midnight.
 They ran.
 They tried hard.
-But midnight is the wrong time to start getting ready.
+But midnight is `the wrong time to start / ಶುರುಮಾಡಲು ತಪ್ಪಾದ ಸಮಯ` getting ready.
 
 ## 💬 Story: The Days of Noah
+*ಕಥೆ: ನೋಹನ ದಿನಗಳು*
 
 Cue: Eating, drinking, marrying - ordinary life crowded out getting ready
 
 Jesus gave His own picture of this, just a few verses earlier:
 
 > "For in the days before the flood, people were eating and drinking, marrying and giving in marriage, up to the day Noah entered the ark; and they knew nothing about what would happen until the flood came and took them all away. That is how it will be at the coming of the Son of Man." (Matthew 24:38–39)
+ನೋಹನು ನಾವೆಯಲ್ಲಿ ಸೇರಿದ ದಿವಸದ ವರೆಗೆ ಪ್ರಳಯವು ಬರುವದಕ್ಕಿಂತ ಮುಂಚಿನ ಆ ದಿವಸಗಳಲ್ಲಿ ಜನರು ತಿನ್ನುತ್ತಾ ಕುಡಿಯುತ್ತಾ ಮದುವೆ ಮಾಡಿಕೊಳ್ಳುತ್ತಾ ಮದುವೆ ಮಾಡಿಕೊಡುತ್ತಾ ಇದ್ದರು. ಪ್ರಳಯವು ಬಂದು ಅವರನ್ನು ಬಡುಕೊಂಡು ಹೋಗುವವರೆಗೂ ಅವರಿಗೆ ತಿಳಿದಿರಲಿಲ್ಲ; ಹಾಗೆಯೇ ಮನುಷ್ಯಕುಮಾರನ ಬರೋಣವೂ ಇರುವದು.
 
 Notice what they were doing.
 Eating.
 Drinking.
 Getting married.
 
-None of those things are sins.
-That is ordinary life.
+None of those things are `sins / ಪಾಪಗಳು`.
+That is `ordinary life / ಸಾಮಾನ್ಯ ಜೀವನ`.
 Cooking dinner.
 Going to work.
 Planning a wedding.
 Paying the bills.
 
 The danger was not that their lives were wicked every single minute.
-The danger was that ordinary life filled their attention so completely that they never got ready.
+The danger was that ordinary life filled their attention so completely that they `never got ready / ಸಿದ್ಧರಾಗಲೇ ಇಲ್ಲ`.
 
 Midnight will come in the middle of an ordinary week.
 Someone will be in a meeting.
@@ -657,55 +702,60 @@ Someone will be cooking.
 Someone will be scrolling on their phone.
 
 ## 📌 Main Truth
+*ಮುಖ್ಯ ಸತ್ಯ*
 
-> **Nobody can be ready for you, and midnight is too late to start. Readiness is built now, personally, with Christ.**
+> **`Nobody can be ready for you / ನಿಮಗಾಗಿ ಬೇರೆ ಯಾರೂ ಸಿದ್ಧರಾಗಲಾರರು`, and midnight is `too late to start / ಶುರುಮಾಡಲು ತಡ`. `Readiness is built now / ಸಿದ್ಧತೆಯನ್ನು ಈಗಲೇ ಕಟ್ಟಬೇಕು`, personally, with Christ.**
 
 ## 🏠 Everyday Example
+*ದಿನನಿತ್ಯದ ಉದಾಹರಣೆ*
 
 Cue: The family that borrows the mother's oil
 
-Think of a family where the mother is "the spiritual one."
+Think of a family where the mother is "`the spiritual one / ಆತ್ಮಿಕವಾದವಳು`."
 She prays for everyone.
 She makes sure the children come to church.
 The husband thinks, "She covers us. That's her department."
 The grown-up son thinks, "My mother's prayers will see me through."
 
 They are grateful for her faith.
-But they are borrowing her oil.
+But they are `borrowing her oil / ಅವಳ ಎಣ್ಣೆಯ ಸಾಲ`.
 
-Ready living means opening **your own** Bible, praying **your own** prayers and saying **your own** "yes" to Jesus.
+`Ready living / ಸಿದ್ಧರಾಗಿ ಬದುಕುವುದು` means opening **`your own / ನಿಮ್ಮ ಸ್ವಂತ`** Bible, praying **your own** prayers and saying **your own** "yes" to Jesus.
 If you are a parent, it means helping your children meet Jesus for themselves, not just bringing them to church.
 
 ## 💬 Memorable Statement
+*ನೆನಪಿಡುವ ಮಾತು*
 
-> **The time to buy oil is before the cry, not after it.**
+> **The time to buy oil is `before the cry / ಕೂಗಿನ ಮುಂಚೆ`, `not after it / ಆಮೇಲೆ ಅಲ್ಲ`.**
 
 ## ⚡ Application Questions
+*ನಮ್ಮನ್ನೇ ಕೇಳಿಕೊಳ್ಳುವ ಪ್ರಶ್ನೆಗಳು*
 
 Cue: Whose oil am I relying on? What would I change if He came this week?
 
 * Whose oil have I been relying on: a parent's, a spouse's, my church's?
-* If I knew Jesus would return this week, what would I do differently? Why not do it now?
+* If I knew Jesus would return this week, what would I do differently? `Why not do it now? / ಈಗಲೇ ಯಾಕೆ ಮಾಡಬಾರದು?`
 * Has ordinary life slowly crowded out my readiness, the way it did in Noah's day?
 
 ## ↪️ Transition
+*ಮುಂದಿನ ಭಾಗಕ್ಕೆ*
 
 Cue: While they were away, the procession went in - readiness is final
 
 Note: Say the ladder: hidden, tested, personal, final.
 
-Readiness is hidden.
-Readiness is tested.
-Readiness is personal.
+`Readiness is hidden / ಸಿದ್ಧತೆ ಕಣ್ಣಿಗೆ ಕಾಣುವುದಿಲ್ಲ`.
+`Readiness is tested / ಸಿದ್ಧತೆಗೆ ಪರೀಕ್ಷೆ ಬರುತ್ತದೆ`.
+`Readiness is personal / ಸಿದ್ಧತೆ ಪ್ರತಿಯೊಬ್ಬರದ್ದು`.
 
 The foolish ones ran through the dark streets looking for oil.
 And while they were away, the procession went in.
-Then came the sound that ends the story, the sound that tells us **readiness is final**.
+Then came the sound that ends the story, the sound that tells us **`readiness is final / ಸಿದ್ಧತೆಗೆ ಕೊನೆಯ ಗಡುವು ಇದೆ`**.
 
 ---
 
-# 🔑 Movement 4 - Readiness Is Final
-*The Shut Door · about 7 minutes*
+# 🔑 Movement 4 - `Readiness Is Final / ಸಿದ್ಧತೆಗೆ ಕೊನೆಯ ಗಡುವು ಇದೆ`
+*`The Shut Door / ಮುಚ್ಚಿದ ಬಾಗಿಲು` · about 7 minutes*
 
 Tag: Final
 Ask: The foolish ones are out buying oil. What happens while they are gone?
@@ -714,38 +764,43 @@ Cue: The bridegroom comes, they go in, and the door is shut
 **Text:** Matthew 25:10–13
 
 > "The virgins who were ready went in with him to the wedding banquet. **And the door was shut.**"
+ಆಗ ಸಿದ್ಧವಾಗಿದ್ದವರು ಮದುವೆಗೆ ಆತನೊಂದಿಗೆ ಒಳಕ್ಕೆ ಹೋದರು; ತರುವಾಯ ಬಾಗಲು ಮುಚ್ಚಲಾಯಿತು.
 
 Note: Read "And the door was shut" slowly, then pause in silence.
 
 ## 📌 What do we see?
+*ನಾವು ಏನು ನೋಡುತ್ತೇವೆ?*
 
 Ask: They call him "Lord, Lord." Isn't that enough?
 Cue: Right title, right words, inside the wedding party - and still "I don't know you"
 
-Five words: "And the door was shut."
+Five words: "`And the door was shut. / ತರುವಾಯ ಬಾಗಿಲು ಮುಚ್ಚಲಾಯಿತು.`"
 
 Later, the others arrive, out of breath, lamps finally burning.
 They knock.
 
 > "'Lord, Lord,' they said, 'open the door for us!' But he replied, 'Truly I tell you, **I don't know you**.'" (Matthew 25:11–12)
+ಇದಾದ ಮೇಲೆ ಆ ಬೇರೆ ಕನ್ಯೆಯರು ಸಹ ಬಂದು - ಕರ್ತನೇ, ಕರ್ತನೇ, ನಮಗೆ ಬಾಗಲನ್ನು ತೆರೆ ಅಂದರು. ಆದರೆ ಅವನು ಪ್ರತ್ಯುತ್ತರವಾಗಿ - ನಿಮ್ಮನ್ನು ಅರಿಯೆನು ಎಂದು ನಿಮಗೆ ನಿಜವಾಗಿ ಹೇಳುತ್ತೇನೆ ಅಂದನು.
 
-Notice that they call him **"Lord, Lord."**
+Notice that they call him **"`Lord, Lord / ಕರ್ತನೇ, ಕರ್ತನೇ`."**
 They use the right title.
 They know the right words.
 They are not outsiders.
-They were part of the wedding party.
+They were part of the `wedding party / ಮದುವೆಯ ದಿಬ್ಬಣ`.
 
 These are not atheists outside the church.
-These are people who were waiting with the church.
+These are people who were `waiting with the church / ಸಭೆಯ ಜೊತೆ ಕಾಯುತ್ತಿದ್ದವರು`.
 
 Jesus said the same thing in the Sermon on the Mount:
 
 > "Not everyone who says to me, 'Lord, Lord,' will enter the kingdom of heaven, but only the one who does the will of my Father who is in heaven... Then I will tell them plainly, 'I never knew you.'" (Matthew 7:21, 23)
+ಕರ್ತನೇ, ಕರ್ತನೇ ಎಂದು ನನಗೆ ಹೇಳುವ ಪ್ರತಿಯೊಬ್ಬನು ಪರಲೋಕರಾಜ್ಯದಲ್ಲಿ ಪ್ರವೇಶಿಸುವದಿಲ್ಲ; ಆದರೆ ಪರಲೋಕದಲ್ಲಿರುವ ನನ್ನ ತಂದೆಯ ಚಿತ್ತದಂತೆ ಮಾಡುವವನೇ ಅದರಲ್ಲಿ ಪ್ರವೇಶಿಸುವನು... ಆಗ ನಾನು ಅವರಿಗೆ - ನಾನು ನಿಮ್ಮನ್ನು ಎಂದಿಗೂ ಅರಿಯೆನು; ದುಷ್ಟತನ ಮಾಡುವ ನೀವು ನನ್ನಿಂದ ತೊಲಗಿ ಹೋಗಿರಿ ಎಂದು ಹೇಳಿಬಿಡುವೆನು.
 
-This is the warning of Christmas.
-It is possible to sing every carol, attend every service, wear the name "Christian," and still hear, "I don't know you."
+This is the `warning of Christmas / ಕ್ರಿಸ್ಮಸ್‌ನ ಎಚ್ಚರಿಕೆ`.
+It is possible to sing every carol, attend every service, wear the name "Christian," and still hear, "`I don't know you / ನಿಮ್ಮನ್ನು ಅರಿಯೆನು`."
 
 ## 💬 Story: "That Mountain Will Never Hurt Me"
+*ಕಥೆ: "ಆ ಬೆಟ್ಟ ನನಗೆ ಎಂದಿಗೂ ಹಾನಿ ಮಾಡುವುದಿಲ್ಲ"*
 
 Cue: Harry Truman heard every warning and was sure it would not happen to him
 
@@ -763,18 +818,18 @@ He had run a lodge there for about fifty years.
 He loved that place.
 He lived there with his cats.
 
-Harry refused to leave.
+Harry `refused to leave / ಹೊರಡಲು ಒಪ್ಪಲಿಲ್ಲ`.
 
 Reporters flew in by helicopter to interview him.
 He became famous on television.
 He told them the mountain would not hurt him.
-He reportedly said, **"That mountain will never hurt me."**
+He reportedly said, **"`That mountain will never hurt me / ಆ ಬೆಟ್ಟ ನನಗೆ ಎಂದಿಗೂ ಹಾನಿ ಮಾಡುವುದಿಲ್ಲ`."**
 Officials pleaded with him.
 They offered to fly him out by helicopter.
 Friends tried to persuade him in the final days.
 Schoolchildren wrote him letters asking him to go.
 
-He did not go.
+`He did not go / ಅವನು ಹೋಗಲಿಲ್ಲ`.
 
 He even admitted that the earthquakes frightened him.
 He started sleeping in the basement.
@@ -785,14 +840,15 @@ The eruption flattened the forest for miles.
 Harry's lodge was buried under an enormous mass of debris.
 His body was never found.
 
-Harry Truman was not ignorant.
-He had heard every warning.
+Harry Truman was `not ignorant / ತಿಳಿಯದವನಲ್ಲ`.
+He had heard `every warning / ಪ್ರತಿಯೊಂದು ಎಚ್ಚರಿಕೆ`.
 He saw the earthquakes.
 He felt the ground shaking under his own bed.
 
-He was simply sure it would not happen to him.
+He was simply `sure it would not happen to him / ತನಗೆ ಹಾಗೆ ಆಗುವುದಿಲ್ಲ ಎಂದು ಖಚಿತವಾಗಿದ್ದನು`.
 
 ## 📌 The same door
+*ಅದೇ ಬಾಗಿಲು*
 
 Ask: Is the shut door only bad news?
 Cue: The same door that kept Noah safe kept everyone else out
@@ -801,35 +857,40 @@ Go back to Noah.
 When the ark was finished and the animals were inside, Genesis says:
 
 > "Then the LORD shut him in." (Genesis 7:16)
+ಆಗ ಕರ್ತನು ಅವನನ್ನು ಒಳಗೆ ಸೇರಿಸಿ (ಬಾಗಲನ್ನು) ಮುಚ್ಚಿದನು.
 
-The same door that kept Noah safe kept everyone else out.
-For years Noah had been "a preacher of righteousness" (2 Peter 2:5).
+The same door that `kept Noah safe / ನೋಹನನ್ನು ಕಾಪಾಡಿತು` `kept everyone else out / ಉಳಿದವರೆಲ್ಲರನ್ನು ಹೊರಗೆ ಇಟ್ಟಿತು`.
+For years Noah had been "`a preacher of righteousness / ನೀತಿಯನ್ನು ಸಾರುವವನು`" (2 Peter 2:5).
 For years the door stood open.
-Then God shut it.
+Then `God shut it / ದೇವರು ಮುಚ್ಚಿದನು`.
 
 The door in Matthew 25 works the same way.
-For those who are ready, the shut door means **safety, celebration, home**.
-For those who are not, it means **too late**.
+For those who are ready, the shut door means **`safety, celebration, home / ಸುರಕ್ಷತೆ, ಸಂಭ್ರಮ, ಮನೆ`**.
+For those who are not, it means **`too late / ತುಂಬಾ ತಡ`**.
 
 ## 📌 Main Truth
+*ಮುಖ್ಯ ಸತ್ಯ*
 
-> **There is a "too late." But tonight is not too late.**
+> **`There is a "too late." / ತಡವಾಗುವ ಸಮಯ ಒಂದಿದೆ.` But `tonight is not too late / ಇವತ್ತು ರಾತ್ರಿ ಇನ್ನೂ ತಡವಾಗಿಲ್ಲ`.**
 
 ## 📌 Scripture
+*ದೇವರ ವಾಕ್ಯ*
 
 Cue: Now is the day of salvation - tonight the door is still open
 
 > "I tell you, now is the time of God's favor, now is the day of salvation." (2 Corinthians 6:2)
+ಇಗೋ, ಈಗಲೇ ಆ ಅಂಗೀಕಾರದ ಸಮಯ; ಇಗೋ, ಈಗಲೇ ಆ ರಕ್ಷಣೆಯ ದಿನ.
 
-Tonight, the door is still open.
+Tonight, `the door is still open / ಬಾಗಿಲು ಇನ್ನೂ ತೆರೆದಿದೆ`.
 Tonight, the warning is still sounding.
 The question is whether we will be like Harry, comfortable and certain it won't happen to us, or whether we will listen.
 
 ## 🏠 Everyday Example
+*ದಿನನಿತ್ಯದ ಉದಾಹರಣೆ*
 
 Cue: Promises to God with a date attached - "after..."
 
-Think of a man who keeps making promises to God with a date attached.
+Think of a man who keeps making promises to God `with a date attached / ಒಂದು ತಾರೀಖು ಸೇರಿಸಿ`.
 "After my daughter's wedding, I'll stop drinking."
 "After this promotion, I'll make things right with my brother."
 "After this busy season, I'll get baptised."
@@ -839,16 +900,18 @@ He is not rejecting God.
 He is just sure there will be time later.
 That is exactly what Harry thought.
 
-Ready living means **doing this week the thing you keep promising God for "later."**
+`Ready living / ಸಿದ್ಧರಾಗಿ ಬದುಕುವುದು` means **`doing this week / ಈ ವಾರವೇ ಮಾಡುವುದು` the thing you keep promising God for "later."**
 Make the phone call.
-Confess the sin.
+`Confess the sin / ಪಾಪವನ್ನು ಅರಿಕೆಮಾಡಿ`.
 Take the step.
 
 ## 💬 Memorable Statement
+*ನೆನಪಿಡುವ ಮಾತು*
 
-> **The same door that welcomes the ready will shut out the rest.**
+> **The same door that `welcomes the ready / ಸಿದ್ಧರಾದವರನ್ನು ಸ್ವಾಗತಿಸುವ` will `shut out the rest / ಉಳಿದವರನ್ನು ಹೊರಗಿಡುತ್ತದೆ`.**
 
 ## ⚡ Application Questions
+*ನಮ್ಮನ್ನೇ ಕೇಳಿಕೊಳ್ಳುವ ಪ್ರಶ್ನೆಗಳು*
 
 Cue: Am I "in" because I'm around the church, or because He knows me?
 
@@ -857,60 +920,67 @@ Cue: Am I "in" because I'm around the church, or because He knows me?
 * If the door shut tonight, which side of it would I be on?
 
 ## ↪️ Transition
+*ಮುಂದಿನ ಭಾಗಕ್ಕೆ*
 
 Cue: So where do we get oil? It is not midnight yet
 
-So where do you get oil?
-The foolish virgins were told, "Go to those who sell oil."
+So `where do you get oil / ಎಣ್ಣೆ ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ`?
+The foolish virgins were told, "Go to `those who sell oil / ಎಣ್ಣೆ ಮಾರುವವರು`."
 At midnight, every shop was shut.
-But tonight, it is not midnight.
+But tonight, `it is not midnight / ಇನ್ನೂ ಮಧ್ಯರಾತ್ರಿ ಆಗಿಲ್ಲ`.
 And the answer to where we get oil goes back to Christmas.
 
 ---
 
-# ✝️ Christ-Centred Climax - The Bridegroom Who Came at Christmas
+# ✝️ Christ-Centred Climax - `The Bridegroom Who Came at Christmas / ಕ್ರಿಸ್ಮಸ್‌ನಲ್ಲಿ ಬಂದ ಮದಲಿಂಗ`
 *About 5 minutes*
 
 Tag: Bridegroom
 Ask: So where do we get oil, and who is the bridegroom?
 Cue: Jesus - born to pay the bride price, and coming back for His bride
 
-Who is the bridegroom in this story?
+`Who is the bridegroom / ಮದಲಿಂಗನು ಯಾರು` in this story?
 
 Jesus called **Himself** the bridegroom:
 
 > "How can the guests of the bridegroom fast while he is with them?... But the time will come when the bridegroom will be taken from them." (Mark 2:19–20)
+ಮದಲಿಂಗನು ಅವರ ಸಂಗಡ ಇರುವಾಗ ಮದಲಗಿತ್ತಿಯ ಮನೇಮಕ್ಕಳು ಉಪವಾಸ ಮಾಡುವರೋ?... ಆದರೆ ಮದಲಿಂಗನು ಅವರ ಬಳಿಯಿಂದ ತೆಗೆಯಲ್ಪಡುವ ದಿವಸಗಳು ಬರುತ್ತವೆ; ಆಗ ಅವರು ಆ ದಿವಸಗಳಲ್ಲಿ ಉಪವಾಸ ಮಾಡುವರು.
 
-*Taken from them.*
+*`Taken from them / ತೆಗೆಯಲ್ಪಡುವನು`.*
 He was already pointing to the cross.
 
 Now remember how a wedding worked.
 
-**First, the bridegroom paid the bride price.**
+**First, the bridegroom `paid the bride price / ವಧುವಿನ ಬೆಲೆಯನ್ನು ಕೊಟ್ಟನು`.**
 That is Christmas and the cross.
 The Son of God came as a baby in Bethlehem to pay for His bride.
 Not with money.
 
 > "For you know that it was not with perishable things such as silver or gold that you were redeemed... but with the precious blood of Christ, a lamb without blemish or defect." (1 Peter 1:18–19)
+ನಿಮ್ಮ ತಂದೆಗಳಿಂದ ಕಲಿತುಕೊಂಡ ಸಂಪ್ರದಾಯದ ವ್ಯರ್ಥವಾದ ನಡವಳಿಕೆಯಿಂದ ನಿಮಗೆ ಬಿಡುಗಡೆಯಾದದ್ದು ನಶಿಸಿ ಹೋಗುವ ಬೆಳ್ಳಿ ಬಂಗಾರದಿಂದಲ್ಲ; ಆದರೆ ಪೂರ್ಣಾಂಗವಾದ ನಿಷ್ಕಳಂಕ ಕುರಿಮರಿಯ ರಕ್ತದಿಂದಲೋ ಎಂಬಂತೆ ಕ್ರಿಸ್ತನ ಅಮೂಲ್ಯವಾದ ರಕ್ತದಿಂದಲೇ ಎಂದು ನೀವು ಬಲ್ಲಿರಲ್ಲವೇ.
 
 > "Christ loved the church and gave himself up for her." (Ephesians 5:25)
+ಕ್ರಿಸ್ತನು ಸಹ ಸಭೆಯನ್ನು ಪ್ರೀತಿಸಿ ಅದಕ್ಕಾಗಿ ತನ್ನನ್ನು ತಾನೇ ಒಪ್ಪಿಸಿಕೊಟ್ಟನು.
 
-**Second, the bridegroom went away to prepare a place.**
+**Second, the bridegroom went away to `prepare a place / ಸ್ಥಳವನ್ನು ಸಿದ್ಧಮಾಡಲು`.**
 That is where Jesus is now.
 
 > "My Father's house has many rooms... I am going there to prepare a place for you. And if I go and prepare a place for you, **I will come back and take you to be with me** that you also may be where I am." (John 14:2–3)
+ನನ್ನ ತಂದೆಯ ಮನೆಯಲ್ಲಿ ಬಹಳ ಭವನಗಳಿವೆ;... ನಾನು ನಿಮಗೆ ಸ್ಥಳವನ್ನು ಸಿದ್ಧಮಾಡುವದಕ್ಕೆ ಹೋಗುತ್ತೇನಲ್ಲಾ. ನಾನು ಹೋಗಿ ನಿಮಗೋಸ್ಕರ ಸ್ಥಳವನ್ನು ಸಿದ್ಧಮಾಡಿ ತಿರಿಗಿ ಬಂದು ನಿಮ್ಮನ್ನು ನನ್ನ ಬಳಿಗೆ ಸೇರಿಸಿಕೊಳ್ಳುವೆನು; ಆಗ ನಾನಿರುವಲ್ಲಿ ನೀವು ಸಹ ಇರುವಿರಿ.
 
-**Third, the bridegroom comes back for his bride.**
-That is the second coming.
-The cry at midnight.
-"Here's the bridegroom!"
+**Third, the bridegroom `comes back for his bride / ತನ್ನ ಮದಲಗಿತ್ತಿಗಾಗಿ ಹಿಂತಿರುಗಿ ಬರುತ್ತಾನೆ`.**
+That is the `second coming / ಎರಡನೆಯ ಬರೋಣ`.
+`The cry at midnight / ಮಧ್ಯರಾತ್ರಿಯ ಕೂಗು`.
+"`Here's the bridegroom! / ಇಗೋ, ಮದಲಿಂಗನು ಬರುತ್ತಾನೆ!`"
 And the wedding feast that never ends.
 
 > "Blessed are those who are invited to the wedding supper of the Lamb!" (Revelation 19:9)
+ಕುರಿಮರಿಯಾದಾತನ ವಿವಾಹದ ಔತಣಕ್ಕೆ ಕರೆಯಲ್ಪಟ್ಟವರು ಧನ್ಯರು.
 
-> **He came once to pay for His bride. He is coming again to take her home.**
+> **He came once to `pay for His bride / ಮದಲಗಿತ್ತಿಗೆ ಬೆಲೆ ಕೊಡಲು`. He is coming again to `take her home / ಮನೆಗೆ ಕರೆದೊಯ್ಯಲು`.**
 
 ## The oil shop is open
+*ಎಣ್ಣೆ ಅಂಗಡಿ ತೆರೆದಿದೆ*
 
 Ask: At midnight every shop was shut. What about tonight?
 Cue: Tonight the shop is open, and it is free, because the Bridegroom paid
@@ -920,20 +990,23 @@ At midnight, the foolish virgins were told to go and buy oil, and every shop was
 But listen to what God says **today**:
 
 > "Come, all you who are thirsty, come to the waters; and you who have no money, come, buy and eat! Come, buy wine and milk **without money and without cost**." (Isaiah 55:1)
+ಹಾ, ಬಾಯಾರಿದ ಸಕಲಜನರೇ, ನೀವು ನೀರಿನ ಬಳಿಗೆ ಬನ್ನಿರಿ, ಕೊಂಡುಕೊಳ್ಳಿರಿ, ಉಣ್ಣಿರಿ; ಹೌದು, ಬನ್ನಿರಿ; ಹಣವಿಲ್ಲದೆ ಮತ್ತು ಕ್ರಯವಿಲ್ಲದೆ ದ್ರಾಕ್ಷಾರಸವನ್ನೂ ಹಾಲನ್ನೂ ಕೊಂಡುಕೊಳ್ಳಿರಿ.
 
-Tonight the shop is open.
-And the price has already been paid, at the cross, by the Bridegroom Himself.
+Tonight `the shop is open / ಅಂಗಡಿ ತೆರೆದಿದೆ`.
+And `the price has already been paid / ಬೆಲೆಯನ್ನು ಈಗಾಗಲೇ ಕೊಡಲಾಗಿದೆ`, at the cross, by the Bridegroom Himself.
 
 The oil is not something you produce by trying harder.
-It is the life of Christ, given by His Spirit, to everyone who comes to Him.
+It is the `life of Christ / ಕ್ರಿಸ್ತನ ಜೀವ`, `given by His Spirit / ಆತನ ಆತ್ಮನಿಂದ ಕೊಡಲ್ಪಟ್ಟದ್ದು`, to everyone who comes to Him.
 
 > "If anyone does not have the Spirit of Christ, they do not belong to Christ." (Romans 8:9)
+ಯಾವನಿಗಾದರೂ ಕ್ರಿಸ್ತನ ಆತ್ಮನು ಇಲ್ಲದಿದ್ದರೆ ಅವನು ಕ್ರಿಸ್ತನವನಲ್ಲ.
 
 You cannot borrow it.
 You cannot buy it at midnight.
-But you can receive it tonight, freely, because Jesus came at Christmas to pay for it.
+But you can `receive it tonight, freely / ಇವತ್ತು ರಾತ್ರಿ ಉಚಿತವಾಗಿ ಪಡೆಯಬಹುದು`, because Jesus came at Christmas to pay for it.
 
 ## Two old men
+*ಇಬ್ಬರು ಮುದುಕರು*
 
 Ask: What does readiness look like at the end of a life?
 Cue: Harry died sure he was safe; Simeon died in peace, holding his Saviour
@@ -945,23 +1018,24 @@ He heard every warning and said, "That mountain will never hurt me."
 He died buried under the mountain he trusted.
 
 **Simeon** was the old man in the temple that day with Anna.
-He was "waiting for the consolation of Israel" (Luke 2:25).
-God had promised him that he would not die before he saw the Messiah.
+He was "waiting for the `consolation of Israel / ಇಸ್ರಾಯೇಲ್ಯರ ಆದರಣೆ`" (Luke 2:25).
+God had promised him that he would not die before he `saw the Messiah / ಕ್ರಿಸ್ತನನ್ನು ನೋಡುವ ತನಕ`.
 We don't know how many years he waited.
 When he finally took the baby Jesus in his arms, he said:
 
 > "Sovereign Lord, as you have promised, you may now dismiss your servant **in peace**. For my eyes have seen your salvation." (Luke 2:29–30)
+ಕರ್ತನೇ, ಈಗ ನಿನ್ನ ಮಾತಿನ ಪ್ರಕಾರ ನಿನ್ನ ದಾಸನನ್ನು ಸಮಾಧಾನದಲ್ಲಿ ಹೋಗಮಾಡುತ್ತೀ; ಯಾಕಂದರೆ ನನ್ನ ಕಣ್ಣುಗಳು ನಿನ್ನ ರಕ್ಷಣೆಯನ್ನು ನೋಡಿದವು.
 
 Both men came to the end of their lives.
-One ended in disaster, still sure he was safe.
-The other ended in peace, holding his Saviour.
+One `ended in disaster / ದುರಂತದಲ್ಲಿ ಮುಗಿಯಿತು`, still sure he was safe.
+The other `ended in peace / ಸಮಾಧಾನದಲ್ಲಿ ಮುಗಿಯಿತು`, `holding his Saviour / ತನ್ನ ರಕ್ಷಕನನ್ನು ಹಿಡಿದುಕೊಂಡು`.
 
 The difference was not age, intelligence or religion.
-The difference was readiness.
+`The difference was readiness / ವ್ಯತ್ಯಾಸ ಇದ್ದದ್ದು ಸಿದ್ಧತೆಯಲ್ಲಿ`.
 
 ---
 
-# 🎯 Conclusion - The Test of Christmas Is December 26
+# 🎯 Conclusion - `The Test of Christmas Is December 26 / ಕ್ರಿಸ್ಮಸ್‌ನ ಪರೀಕ್ಷೆ ಡಿಸೆಂಬರ್ 26`
 *About 5 minutes*
 
 Tag: Dec 26
@@ -973,9 +1047,9 @@ Go back to the trenches in 1914.
 On Christmas Day, enemies sang together.
 On December 26, in many places, they picked up their rifles again.
 
-So here is the real test of this Christmas.
+So here is the `real test / ನಿಜ ಪರೀಕ್ಷೆ` of this Christmas.
 Not what you sing on December 25.
-**What will be different on December 26?**
+**`What will be different on December 26? / ಡಿಸೆಂಬರ್ 26ರಂದು ಏನು ಬದಲಾಗಿರುತ್ತದೆ?`**
 
 Christmas means Jesus has come.
 The first half of the promise is kept.
@@ -983,74 +1057,78 @@ The bride price is paid.
 
 And because God kept the first half of His promise, you can be sure He will keep the second.
 
-> **He came once to pay for His bride. He is coming again to take her home.**
+> **He came once to `pay for His bride / ಮದಲಗಿತ್ತಿಗೆ ಬೆಲೆ ಕೊಡಲು`. He is coming again to `take her home / ಮನೆಗೆ ಕರೆದೊಯ್ಯಲು`.**
 
 So remember the four things Jesus taught us tonight:
 
-* **Readiness is hidden.** It starts where nobody is watching.
-* **Readiness is tested.** It shows on ordinary days, not only in emergencies.
-* **Readiness is personal.** Nobody can be ready for you.
-* **Readiness is final.** Don't keep it for "later."
+* **`Readiness is hidden / ಸಿದ್ಧತೆ ಕಣ್ಣಿಗೆ ಕಾಣುವುದಿಲ್ಲ`.** It starts `where nobody is watching / ಯಾರೂ ನೋಡದಿರುವಲ್ಲಿ`.
+* **`Readiness is tested / ಸಿದ್ಧತೆಗೆ ಪರೀಕ್ಷೆ ಬರುತ್ತದೆ`.** `It shows on ordinary days / ಅದು ಸಾಮಾನ್ಯ ದಿನಗಳಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ`, not only in `emergencies / ಕಷ್ಟದ ಸಮಯ`.
+* **`Readiness is personal / ಸಿದ್ಧತೆ ಪ್ರತಿಯೊಬ್ಬರದ್ದು`.** `Nobody can be ready for you / ನಿಮಗಾಗಿ ಬೇರೆ ಯಾರೂ ಸಿದ್ಧರಾಗಲಾರರು`.
+* **`Readiness is final / ಸಿದ್ಧತೆಗೆ ಕೊನೆಯ ಗಡುವು ಇದೆ`.** `Don't keep it / ಮುಂದೂಡಬೇಡಿ` for "later."
 
 Peter asks the question that brings all of this home:
 
 > "What kind of people ought you to be? You ought to live **holy and godly lives** as you look forward to the day of God and speed its coming." (2 Peter 3:11–12)
+ಇವೆಲ್ಲವುಗಳು ಹೀಗೆ ಲಯವಾಗಿ ಹೋಗುವದರಿಂದ ನೀವು ಎಷ್ಟೋ ಪರಿಶುದ್ಧವಾದ ನಡವಳಿಕೆಯೂ ಭಕ್ತಿಯೂ ಉಳ್ಳವರಾಗಿರಬೇಕು. ದೇವರ ದಿನದ ಪ್ರತ್ಯಕ್ಷತೆಯನ್ನು ಎದುರು ನೋಡುತ್ತಾ ಆತುರಪಡುವ...
 
-Hope in His coming is not just a feeling.
-It changes how you live on December 26, and every day after it.
+`Hope in His coming / ಆತನ ಬರೋಣದ ನಿರೀಕ್ಷೆ` is not just a feeling.
+It `changes how you live / ಬದುಕನ್ನು ಬದಲಿಸುತ್ತದೆ` on December 26, and every day after it.
 
 Note: Come back to the central question:
 
-> **If Jesus came tonight, would He find you ready, or only looking ready?**
+> **If Jesus came tonight, would He find you `ready / ಸಿದ್ಧ`, or only `looking ready / ಸಿದ್ಧರಂತೆ ಕಾಣುವುದು`?**
 
 ## Invitation
+*ಆಹ್ವಾನ*
 
 Cue: Three groups: a lamp but no oil · running low · ready
 
 Note: Speak quietly to three groups of people.
 
-**If you have a lamp but no oil:**
+**If you have `a lamp but no oil / ದೀಪ ಇದೆ, ಆದರೆ ಎಣ್ಣೆ ಇಲ್ಲ`:**
 You have been around church for years.
 You know the songs and the words.
-But if you are honest, you don't really know Jesus, and He doesn't really know you.
-Tonight the shop is open.
+But if you are honest, you don't really know Jesus, and `He doesn't really know you / ಆತನು ನಿಮ್ಮನ್ನು ನಿಜವಾಗಿ ಅರಿತಿಲ್ಲ`.
+Tonight `the shop is open / ಅಂಗಡಿ ತೆರೆದಿದೆ`.
 Come to Him.
-The price is already paid.
+`The price is already paid / ಬೆಲೆ ಈಗಾಗಲೇ ಕೊಡಲಾಗಿದೆ`.
 
-**If your flask has been running low:**
-You know Jesus, but the delay has made you drowsy.
+**If your flask has been `running low / ಕಡಿಮೆಯಾಗುತ್ತಿದೆ`:**
+You know Jesus, but the delay has `made you drowsy / ತೂಕಡಿಸುವಂತೆ ಮಾಡಿದೆ`.
 Sin has crept back in.
 Prayer has dried up.
-Tonight, come back.
+Tonight, `come back / ಹಿಂತಿರುಗಿ ಬನ್ನಿ`.
 Refill.
-He is patient, "not wanting anyone to perish."
+He is patient, "`not wanting anyone to perish / ಯಾವನಾದರೂ ನಾಶವಾಗುವದರಲ್ಲಿ ಇಷ್ಟಪಡದೆ`."
 
-**If you are ready:**
-Keep watching.
-Keep your flask full.
+**`If you are ready / ನೀವು ಸಿದ್ಧರಾಗಿದ್ದರೆ`:**
+`Keep watching / ಎಚ್ಚರವಾಗಿರಿ`.
+`Keep your flask full / ಪಾತ್ರೆ ತುಂಬಿರಲಿ`.
 And don't be afraid of His coming.
-Jesus said, "When these things begin to take place, stand up and lift up your heads, because your redemption is drawing near" (Luke 21:28).
+Jesus said, "When these things begin to take place, stand up and `lift up your heads / ನಿಮ್ಮ ತಲೆಗಳನ್ನು ಎತ್ತಿರಿ`, because `your redemption is drawing near / ನಿಮ್ಮ ವಿಮೋಚನೆಯು ಸಮೀಪವಾಗಿದೆ`" (Luke 21:28).
 
 ## Closing Prayer
+*ಕೊನೆಯ ಪ್ರಾರ್ಥನೆ*
 
 Cue: Pray, say "Come, Lord Jesus" together, then the last sentence
 
-> "Lord Jesus, thank You for coming the first time, as a baby in Bethlehem, to pay for Your bride with Your own blood.
+> "Lord Jesus, thank You for coming the first time, as a baby in Bethlehem, to pay for Your bride `with Your own blood / ನಿನ್ನ ಸ್ವಂತ ರಕ್ತದಿಂದ`.
 > Thank You that You are coming again.
 > Forgive us for celebrating Christmas without being ready for You.
-> Where we have a lamp but no oil, give us Your Spirit and Your life.
+> Where we have a lamp but no oil, give us `Your Spirit and Your life / ನಿನ್ನ ಆತ್ಮವನ್ನೂ ನಿನ್ನ ಜೀವವನ್ನೂ`.
 > Where we have grown sleepy, wake us up.
-> Help us to live holy and godly lives while we wait.
-> And when the cry goes out, 'Here's the Bridegroom!', may we be found ready.
+> Help us to live `holy and godly lives / ಪರಿಶುದ್ಧ, ಭಕ್ತಿಯ ಜೀವನ` while we wait.
+> And when the cry goes out, 'Here's the Bridegroom!', may we be `found ready / ಸಿದ್ಧರಾಗಿರಲಿ`.
 > Amen."
 
 Note: End with the Bible's last prayer, and invite the congregation to say it together:
 
 > "He who testifies to these things says, 'Yes, I am coming soon.' Amen. **Come, Lord Jesus.**" (Revelation 22:20)
+ಇವುಗಳನ್ನು ಸಾಕ್ಷೀಕರಿಸುವಾತನು - ಖಂಡಿತವಾಗಿ ನಾನು ಬೇಗ ಬರುತ್ತೇನೆ ಎಂದು ಹೇಳುತ್ತಾನೆ. ಆಮೆನ್. ಹಾಗೆಯೇ ಆಗಲಿ; ಕರ್ತನಾದ ಯೇಸುವೇ, ಬಾ.
 
 Note: Last sentence:
 
-> **He came once to pay for His bride. He is coming again to take her home. Be ready.**
+> **He came once to `pay for His bride / ಮದಲಗಿತ್ತಿಗೆ ಬೆಲೆ ಕೊಡಲು`. He is coming again to `take her home / ಮನೆಗೆ ಕರೆದೊಯ್ಯಲು`. `Be ready / ಸಿದ್ಧರಾಗಿರಿ`.**
 
 ---
 
