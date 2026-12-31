@@ -50,6 +50,21 @@ What happens, in order:
 Run it again after editing a sermon and it refreshes the chain: it fills in new points and flags cues that no longer match, but never rewrites a cue or question you wrote yourself.
 Nothing is committed or pushed unless you ask.
 
+## Review a recording of a sermon you preached
+
+```text
+/review-recording ~/Downloads/sunday.mp3 hezekiah-reform
+```
+
+The skill in [.claude/skills/review-recording/](.claude/skills/review-recording/SKILL.md) measures the recording with `recording.py`:
+
+```bash
+python3 recording.py analyze sunday.mp3 hezekiah-reform --out "$TMPDIR/review"
+```
+
+It prints every silence of two seconds or more, with the long stops marked, next to the plan's section times, and writes a rough English transcript when whisper.cpp and its models are installed (`~/.cache/sermons/whisper/`).
+Claude then builds the timeline, finds what was never said, asks you what happened at the worst stops and turns your answers into changes to the cards.
+
 ## The three modes
 
 | Mode | When | What it does |

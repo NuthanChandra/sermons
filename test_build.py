@@ -11,6 +11,7 @@ import unittest
 from pathlib import Path
 
 import build
+import recording
 import sermon as reader
 
 FRONT = '+++\ntitle = "Test"\naccent = "#a0521c"\n+++\n'
@@ -618,6 +619,41 @@ class RealSermons(unittest.TestCase):
                 self.assertEqual(sermon.cards[0].kind, "cover")
                 for card in sermon.cards[1:]:
                     self.assertTrue(card.cue or build.truth_of(card), card.id)
+
+
+class Recording(unittest.TestCase):
+    """The silence finder behind recording.py, on made-up loudness."""
+
+    LOUD, QUIET = -22.0, -50.0
+
+    def values(self, *parts: tuple[float, float]) -> list[float]:
+        return [level for seconds, level in parts for _ in range(round(seconds / recording.HOP))]
+
+    def test_finds_a_pause_and_ignores_a_short_one(self):
+        v = self.values((5, self.LOUD), (1.5, self.QUIET), (5, self.LOUD), (3, self.QUIET), (5, self.LOUD))
+        gaps = recording.find_gaps(v)
+        self.assertEqual(len(gaps), 1)
+        self.assertAlmostEqual(gaps[0][0], 11.5, places=1)
+        self.assertAlmostEqual(gaps[0][1] - gaps[0][0], 3.0, places=1)
+
+    def test_a_cough_does_not_end_a_silence(self):
+        v = self.values((5, self.LOUD), (2, self.QUIET), (0.2, self.LOUD), (2, self.QUIET), (5, self.LOUD))
+        gaps = recording.find_gaps(v)
+        self.assertEqual(len(gaps), 1)
+        self.assertGreater(gaps[0][1] - gaps[0][0], 4.0)
+
+    def test_close_pauses_become_one_stop(self):
+        stops = recording.join_gaps([(10.0, 13.0), (14.0, 19.0), (40.0, 43.0)])
+        self.assertEqual(stops, [(10.0, 19.0, 2), (40.0, 43.0, 1)])
+
+    def test_plan_lists_sections_with_their_start(self):
+        sermon = sermon_from(
+            "# 🔑 Movement 1\n\nTag: One\nAsk: Why?\nCue: Because\nTime: 5 min\n\n"
+            "# 🔑 Movement 2\n\nTag: Two\nAsk: Then?\nCue: So\nTime: 7 min\n"
+        )
+        rows = recording.plan_rows(sermon)
+        self.assertEqual([round(r[1]) for r in rows], [0, 300])
+        self.assertEqual([round(r[2]) for r in rows], [5, 7])
 
 
 if __name__ == "__main__":
