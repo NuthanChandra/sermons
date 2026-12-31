@@ -1,6 +1,6 @@
 ---
 name: add-sermon
-description: Turn a written sermon into its phone page for preparing and preaching. Adds the front matter, drafts the necessity chain (a forcing question and a glanceable cue for every section and point), turns directions into notes, has a fresh reader check the chain, builds the page and shows it for review. Also refreshes a sermon whose text changed. Use when the user has a sermon in Markdown, pasted text or a draft and wants it ready to preach from, or says a sermon's page, cues or chain need updating.
+description: Turn a written sermon into its phone page for preparing and preaching. Adds the front matter, drafts the necessity chain (a forcing question and a glanceable cue for every section and point, and the key points each longer card is preached from), turns directions into notes, has a fresh reader check the chain, builds the page and shows it for review. Also refreshes a sermon whose text changed. Use when the user has a sermon in Markdown, pasted text or a draft and wants it ready to preach from, or says a sermon's page, cues, key points or chain need updating.
 argument-hint: <sermon file, folder name, or nothing to paste text>
 ---
 
@@ -13,7 +13,7 @@ Run every command below from that folder.
 
 `build.py` does everything mechanical: reading the sermon, linting it, printing the chain and building the page.
 Your part is the judgment, and the rules for it are in [chain.md](chain.md).
-Read that file before you write a single `Ask:` or `Cue:` line.
+Read that file before you write a single `Ask:`, `Cue:` or `Key:` line.
 
 Work through the steps in order.
 Do not skip the independent check in step 5 or the review in step 7: they are why this skill exists.
@@ -35,7 +35,7 @@ If the file already has front matter and `Ask:`/`Cue:` lines, this is a **refres
 
 1. Read chain.md.
 2. Read the whole sermon, including the preacher's notes. You cannot draft a chain from a skim.
-3. Run `python3 build.py chain hezekiah-reform` and `python3 build.py chain christmas-second-coming` to see two finished chains: how short the cues are, and how each question picks up the answer before it.
+3. Run `python3 build.py chain hezekiah-reform` and `python3 build.py chain christmas-second-coming` to see two finished chains: how short the cues are, how each question picks up the answer before it, and how the key points under a card (the `-` lines) carry its names, dates and turns.
 4. If the sermon is a raw outline with few headings, also look at `endurance/endurance.md`: it started as one, and shows which lines became headings.
 
 ## 3. Shape the file
@@ -46,7 +46,7 @@ Change the wording of the sermon itself only where chain.md says so.
 ## 4. Draft the chain
 
 Follow "The chain" in chain.md.
-Write every `Tag:`, `Ask:` and `Cue:` line, then place the delivery notes.
+Write every `Tag:`, `Ask:` and `Cue:` line, then the `Key:` lines for every card that needs them, then place the delivery notes.
 Then run:
 
 ```bash
@@ -58,6 +58,8 @@ Fix every warning.
 Read the printed chain from top to bottom as if you had never seen the sermon.
 Each `?` should follow from the `=` above it, and each `=` should answer its `?` in words the preacher could say.
 Rewrite any link that does not.
+Then read each card's `-` lines without the sermon open: could you tell that story or make that point from them alone, with its names, dates and numbers?
+Rewrite any list that could not carry its card.
 
 ## 5. Independent check of the chain
 
@@ -72,6 +74,7 @@ Start a fresh subagent with the Agent tool and give it only this, with the paths
 > - a Cue that the sermon text does not support, or that answers a different question from its Ask;
 > - a Cue a preacher could not take in at a glance;
 > - a story, example or transition whose Cue does not say why it is there;
+> - a Key point (the `-` lines under a card) that states something the text under its heading does not say, leaves out a name, date or number the text gives, only repeats the Cue, or carries Kannada that is not in that card's text; and a card whose Key points do not cover it from start to end;
 > - a direction to the preacher still written as words to say, or a delivery note in the preacher's notes that belongs on a card;
 > - any change to the sermon's own wording other than those chain.md allows.
 > Quote the line, say what is wrong in one sentence, and suggest a fix. Do not edit any file.
@@ -95,7 +98,7 @@ python3 -m unittest
 
 The build rewrites `site/` for every sermon, not only this one; that is expected, and `site/` is generated, so it is never edited by hand.
 Show the page at phone size if you can run a local preview (serve `site/` and open `/NAME/`).
-Check that the cover, a movement card in Cards, and Glance look right, in light and dark.
+Check that the cover, a movement card and a story card in Cards (its key points, then its text), and Glance look right, in light and dark.
 
 Then tell the user, briefly:
 - how many cards and questions the sermon has, and its length;
@@ -105,10 +108,10 @@ Then tell the user, briefly:
 - formatting slips you noticed and left, such as a stray bullet;
 - where the backup of the original is;
 - the checker's findings you rejected, and why;
-- that the cues and questions are drafts to rewrite in their own words.
+- that the cues, questions and key points are drafts to rewrite in their own words.
 
 Then ask whether it is ready, and stop until they answer.
-If they rewrite a cue or question, keep their words exactly. Only run the check again and mention a lint warning their wording causes.
+If they rewrite a cue, question or key point, keep their words exactly. Only run the check again and mention a lint warning their wording causes.
 
 ## 8. Finish
 

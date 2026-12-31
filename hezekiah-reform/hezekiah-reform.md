@@ -27,6 +27,13 @@ Everything will answer this question.
 Tag: Shut doors
 Ask: Before we admire Hezekiah's reform, what do we need to see first?
 Cue: The ruin - Ahaz shut the doors, and the temple showed the nation's heart
+Key: First his `father's reign / ತಂದೆಯ ಆಳ್ವಿಕೆ` - Ahaz, an `unfaithful king / ನಂಬಿಕೆತಪ್ಪಿದ ಅರಸ`
+Key: He `worshipped other gods / ಬೇರೆ ದೇವರುಗಳನ್ನು ಆರಾಧಿಸಿದ` like the `surrounding nations / ಸುತ್ತಲಿನ ಜನಾಂಗಗಳು`, `sacrificed his children / ತನ್ನ ಮಕ್ಕಳನ್ನು ಬಲಿಕೊಟ್ಟ`
+Key: He `closed the doors / ಬಾಗಿಲುಗಳನ್ನು ಮುಚ್ಚಿದ`, `removed and damaged / ತೆಗೆದು ಹಾಳುಮಾಡಿದ` the furnishings, `established altars / ಬಲಿಪೀಠಗಳನ್ನು ಕಟ್ಟಿಸಿದ`
+Key: 2 Chronicles 28:24 - furnishings cut in pieces, altars "every street corner"
+Key: More than `architectural damage / ಕಟ್ಟಡದ ಹಾನಿ` - Judah `turned away / ವಿಮುಖವಾಯಿತು` from its `covenant / ಒಡಂಬಡಿಕೆ` God
+Key: Ahaz `closed / ಮುಚ್ಚಿದ`, `abandoned worship / ಆರಾಧನೆಯನ್ನು ಬಿಟ್ಟ`. Hezekiah `opened / ತೆರೆದ`, `restored worship / ಆರಾಧನೆಯನ್ನು ಪುನಃಸ್ಥಾಪಿಸಿದ`
+Key: Then ask - what would Hezekiah do?
 
 **Purpose:** `See the ruin clearly / ಹಾಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ನೋಡಿ` before we admire the reform.
 **Text:** 2 Chronicles 28:22–27
@@ -81,6 +88,12 @@ Cue: With seeing the condition honestly, and acting on it now
 
 Ask: The doors Ahaz shut are still shut. What has to happen before anything can be repaired?
 Cue: Someone decides - Hezekiah opens the doors in the first month
+Key: Hezekiah is `twenty-five / ಇಪ್ಪತ್ತೈದು` when he takes his father's throne
+Key: Verse 2 - does `right in the sight of the Lord / ಕರ್ತನ ದೃಷ್ಟಿಯಲ್ಲಿ ಸರಿ`
+Key: Ezekiel 18:14 - a son sees his father's sins, chooses differently
+Key: Verse 3 - the doors Ahaz shut, he opens "and repaired them"
+Key: The `very first month / ಮೊಟ್ಟಮೊದಲ ತಿಂಗಳು` - how high a priority it was
+Key: Psalm 119:60 - "I will hasten and not delay"
 
 Hezekiah is `twenty-five / ಇಪ್ಪತ್ತೈದು` when he takes his father's throne. Verse 2 tells us what sort of king he will be. He does what is `right in the sight of the Lord / ಕರ್ತನ ದೃಷ್ಟಿಯಲ್ಲಿ ಸರಿ`.
 
@@ -111,6 +124,12 @@ The psalmist puts that resolve into words.
 
 Ask: The doors are open. But why were they shut in the first place?
 Cue: Name the sin - "this is what we have become"
+Key: Doors open - he gathers the `priests and Levites / ಯಾಜಕರು ಮತ್ತು ಲೇವಿಯರು`
+Key: Verses 6 and 7 - "Our parents were unfaithful", they forsook him
+Key: They `turned their backs on God / ದೇವರಿಗೆ ಬೆನ್ನು ತೋರಿಸಿದ್ದರು` - doors shut, lamps put out
+Key: No incense, no burnt offerings at the sanctuary
+Key: He names it openly. Verse 8 - why the Lord was angry
+Key: 1 John 1:9 - confess, and he "is faithful and just"
 
 Once the doors are open, Hezekiah gathers the `priests and Levites / ಯಾಜಕರು ಮತ್ತು ಲೇವಿಯರು`. In verses 6 and 7, he tells them how Judah came to this point.
 
@@ -131,6 +150,12 @@ John tells us what God does when we confess.
 
 Ask: Naming the sin without changing anything is only regret. What turns regret into a return?
 Cue: A covenant - a deliberate step toward God
+Key: He has said what went wrong - now where he stands
+Key: "I intend to make a covenant" - his fierce anger turns away
+Key: "My sons, do not be negligent now"
+Key: "The Lord has chosen you" - to stand before him and serve
+Key: He commits himself, calls priests and Levites back to their work
+Key: James 4:8 - invitation and promise: "Come near to God"
 
 Hezekiah has told them what went wrong. Now he tells them where he stands and asks them to serve again.
 
@@ -207,6 +232,12 @@ Peter asks every believer to use the gift they've received.
 
 Ask: They are about to cleanse God's house. What must they cleanse first?
 Cue: Themselves - consecrate, then carry the filth to the Kidron
+Key: Before anything is carried out, the Levites prepare themselves
+Key: Verse 15 - assembled, consecrated, "as the king had ordered"
+Key: They begin with themselves - set apart for `God's purposes / ದೇವರ ಉದ್ದೇಶಗಳು`
+Key: Priests bring the unclean things out of the sanctuary to the courtyard
+Key: Levites carry them all the way to the Kidron Valley
+Key: Hebrews 12:1 - a runner: "throw off everything that hinders"
 
 Before anything is carried out of the temple, the Levites have some preparing of their own to do.
 
@@ -227,6 +258,12 @@ Hebrews gives us the picture of a runner preparing for a race.
 
 Ask: Is throwing things out enough? How do we know the change is real?
 Cue: Sixteen days of work - even Ahaz's vessels made ready again
+Key: The work takes time - began first day of the first month
+Key: Eighth day - they reached the portico of the Lord
+Key: Eight more days on the temple itself - finished the sixteenth day
+Key: Report to Hezekiah - they can point to what has changed
+Key: Vessels Ahaz had `cast aside / ಬಿಸಾಡಿದ್ದ` - ready for worship
+Key: John the Baptist, Matthew 3:8 - the `fruit of repentance / ಪಶ್ಚಾತ್ತಾಪದ ಫಲ`
 
 The work takes time. Notice where they are on the eighth day and when they finally finish.
 
@@ -290,6 +327,12 @@ Cue: No - the goal is a people brought back to worship
 
 Ask: The temple is clean, but the people are not. What must happen before they can come near?
 Cue: Atonement - a sin offering "for all Israel"
+Key: Next morning - Hezekiah gathers the `officials / ಪ್ರಧಾನರು`, goes up to the temple
+Key: Animals for `burnt offerings / ದಹನಬಲಿಗಳು` and `sin offerings / ಪಾಪದ ಬಲಿಗಳು`
+Key: Verse 24 - priests slaughter them, blood on the altar
+Key: Temple cleansed - now the people themselves need `atonement / ಪ್ರಾಯಶ್ಚಿತ್ತ`
+Key: Hebrews - Jesus opened the way through His blood
+Key: Hebrews 10:22 - the invitation, "full assurance that faith brings"
 
 The next morning Hezekiah gathers the `officials / ಪ್ರಧಾನರು` and goes up to the temple. They bring animals for `burnt offerings / ದಹನಬಲಿಗಳು` and `sin offerings / ಪಾಪದ ಬಲಿಗಳು`. The priests make the sin offering in verse 24.
 
@@ -310,6 +353,10 @@ The writer of Hebrews tells us that Jesus opened the way through His blood. Then
 
 Ask: Atonement is made. Can they now worship however they like?
 Cue: Worship God's way - "the command of the Lord through his prophets"
+Key: Levites reinstated with the `instruments associated with David's time / ದಾವೀದನ ಕಾಲದ ವಾದ್ಯಗಳು`
+Key: Priests offer sacrifices, `trumpets sound / ತುತೂರಿಗಳು ಮೊಳಗುತ್ತವೆ`, the congregation worships
+Key: The Levites' music was an act of `obedience / ವಿಧೇಯತೆ`
+Key: John 4:23 - Father seeks worship "in the Spirit and in truth"
 
 Hezekiah reinstates the Levites with the `instruments associated with David's time / ದಾವೀದನ ಕಾಲದ ವಾದ್ಯಗಳು`.
 
@@ -332,6 +379,11 @@ Jesus tells us what kind of worship the Father seeks.
 
 Ask: The music is in order. But what is the music for?
 Cue: Hearts bowed - gladness and reverence together
+Key: Offerings finished - the king and everyone present knelt down
+Key: Hezekiah and his officials order the Levites to praise
+Key: With the words of David and of Asaph the seer
+Key: Singing with `gladness / ಸಂತೋಷ`, then bowing before the God they just praised
+Key: Psalm 95 - come with thanksgiving, bow down in worship
 
 Watch what the king and the people do when the offerings are finished.
 
@@ -410,6 +462,12 @@ Paul describes the giver God loves.
 
 Ask: The offerings overwhelm the few priests. What now?
 Cue: The Levites help carry the load - the more consecrated served more
+Key: Offerings keep coming - `too few priests / ಯಾಜಕರು ಸಾಲದು` to prepare them
+Key: Verse 34 - they could not skin all the burnt offerings
+Key: Levites helped until the work was finished, other priests consecrated
+Key: Levites "more conscientious" - they took their consecration seriously
+Key: So they were ready to work alongside the priests
+Key: Galatians 6:2 - Paul: carry each other's burdens, the law of Christ
 
 The offerings keep coming, and there are `too few priests / ಯಾಜಕರು ಸಾಲದು` to prepare them. Verse 34 tells us how they get through the work.
 
@@ -430,6 +488,10 @@ Paul makes carrying one another's burdens part of following Christ.
 
 Ask: It all happened so quickly. Who gets the credit?
 Cue: God had prepared the people (verse 36)
+Key: Offerings `abundant / ವಿಪುಲ` - service of the Lord's house `restored / ಸಿದ್ಧವಾಯಿತು`
+Key: Hezekiah and all the people rejoiced - "it was done so quickly"
+Key: The king decided. The Levites cleansed. The congregation gave
+Key: Philippians 2:13 - God works in you "to will and to act"
 
 The offerings are `abundant / ವಿಪುಲ`, and the service of the Lord's house is `restored / ಸಿದ್ಧವಾಯಿತು`. Listen to who gets the credit in verse 36.
 
@@ -512,6 +574,13 @@ Jesus `is / ಆಗಿದ್ದಾನೆ` the place where God and His people meet
 
 Ask: If the sacrifices had to be repeated year after year, what does that tell us?
 Cue: They could never take sin away - Christ offered Himself once for all
+Key: Old Covenant sacrifices `repeated / ಪದೇ ಪದೇ` - blood of bulls and goats
+Key: Hebrews 10 - law "only a shadow", year after year, never perfect
+Key: Jesus, `once for all / ಒಂದೇ ಸಾರಿ ಎಂದೆಂದಿಗೂ` - "by one sacrifice ... made perfect forever"
+Key: Hebrews 9 - entered the Most Holy Place by his own blood
+Key: "Eternal redemption" - consciences cleansed to serve the living God
+Key: So we have `forgiveness of sins / ಪಾಪಗಳ ಕ್ಷಮೆ` and `access to God / ದೇವರ ಬಳಿಗೆ ಪ್ರವೇಶ`
+Key: Hezekiah's - `for all Israel, that day / ಆ ದಿನ ಸಮಸ್ತ ಇಸ್ರಾಯೇಲಿಗೋಸ್ಕರ`. Christ's - `once, and sufficient / ಒಂದೇ ಸಾರಿ, ಮತ್ತು ಸಾಕು`
 
 **Text:** Hebrews 10:1–14; Hebrews 9:11–14
 
@@ -543,6 +612,12 @@ Christ's offering is `once, and sufficient / ಒಂದೇ ಸಾರಿ, ಮತ�
 
 Ask: If Christ's one sacrifice is enough, what is left for us to do?
 Cue: Live as His temple - holy, obedient, wholehearted
+Key: Paul - the church `collectively / ಒಟ್ಟಾಗಿ` is God's temple
+Key: "God's Spirit dwells in your midst" - God's temple is sacred
+Key: So live as people who `belong to God / ದೇವರವರು`
+Key: Progression - `Recognise / ಗುರುತಿಸಿ`, `deliberate decision / ಉದ್ದೇಶಪೂರ್ವಕ ನಿರ್ಧಾರ`, `Remove / ತೆಗೆದುಹಾಕಿ` and consecrate
+Key: Then restore `wholehearted worship / ಪೂರ್ಣಹೃದಯದ ಆರಾಧನೆ`, respond `willingly / ಇಷ್ಟದಿಂದ` and rejoice
+Key: Hezekiah - `temporary restoration / ತಾತ್ಕಾಲಿಕ ಪುನಃಸ್ಥಾಪನೆ`. Christ - `perfect and sufficient work of redemption / ಪರಿಪೂರ್ಣವೂ ಸಾಕಾಗುವಂಥ ವಿಮೋಚನಾ ಕಾರ್ಯ`
 
 **Text:** 1 Corinthians 3:16–17
 
@@ -577,6 +652,11 @@ Note: It ends with "`Come to Christ / ಕ್ರಿಸ್ತನ ಬಳಿಗೆ �
 Tag: Close
 Ask: We began with shut doors and dark lamps. Where does the sermon end?
 Cue: Not "be like Hezekiah" but "come to Christ", then live as His temple
+Key: Opening image - doors `shut / ಮುಚ್ಚಿದ್ದವು`, lamps `out / ಆರಿದ್ದವು`, altars on `every corner / ಪ್ರತಿ ಮೂಲೆಯಲ್ಲಿ`
+Key: Hezekiah did not pretend the temple was fine
+Key: He `opened / ತೆರೆದ`, `cleansed / ಶುದ್ಧೀಕರಿಸಿದ`, `sacrificed / ಅರ್ಪಿಸಿದ` - the people `worshipped and rejoiced / ಆರಾಧಿಸಿ ಸಂತೋಷಿಸಿದರು`
+Key: Question is not an `outward appearance of spirituality / ಆಧ್ಯಾತ್ಮಿಕತೆಯ ಹೊರರೂಪ`
+Key: But lives that `genuinely reflect / ನಿಜವಾಗಿ ಪ್ರತಿಬಿಂಬಿಸುತ್ತವೆಯೇ` our relationship with God `through Jesus Christ / ಯೇಸು ಕ್ರಿಸ್ತನ ಮೂಲಕ`
 
 Note: Return to the `opening image / ಆರಂಭದ ಚಿತ್ರ`.
 

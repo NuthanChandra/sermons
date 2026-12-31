@@ -35,7 +35,7 @@
     <a class="home" href="../" title="All sermons" aria-label="All sermons"><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></a>
     <div class="modes" role="tablist" aria-label="Mode">
       <button type="button" role="tab" data-mode="prepare" title="Learn the sermon: question, explain, reveal">Prepare</button>
-      <button type="button" role="tab" data-mode="cards" title="Preach one point at a time">Cards</button>
+      <button type="button" role="tab" data-mode="cards" title="Preach from one column of points, nothing hidden">Cards</button>
       <button type="button" role="tab" data-mode="glance" title="The whole outline, tap a line for its text">Glance</button>
     </div>
     <button type="button" class="aa-btn" id="b-aa" aria-expanded="false" aria-controls="aa" title="Text, Kannada and colours">Aa</button>
@@ -54,12 +54,8 @@
 
   <section class="mode m-cards" id="m-cards" aria-label="Cards">
     <div class="deck-top">
-      <div class="prog" id="prog" aria-hidden="true"></div>
-      <div class="deck-meta">
-        <span class="sec-lbl" id="sec-lbl"></span>
-        <span class="dots" id="dots" aria-hidden="true"></span>
-        <button type="button" class="timer" id="timer" title="Start or pause the timer"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span id="t-el">0:00</span><span class="pace" id="t-pace"></span></button>
-      </div>
+      <nav class="secs" id="secs" aria-label="Sections"></nav>
+      <button type="button" class="timer" id="timer" title="Start or pause the timer"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span id="t-el">0:00</span><span class="pace" id="t-pace"></span></button>
     </div>
     <div class="deck" id="deck">{{cards}}</div>
     <div class="deck-foot">

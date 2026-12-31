@@ -30,6 +30,9 @@ Cue: The story that raises the central question
 ## 💬 Story: A Real Story
 
 Cue: The detail people will remember from it
+Key: Who, where and when - the names and the date
+Key: What happened, step by step
+Key: The turn, and the line that lands it
 
 Tell a real, checkable story that is clearly about the central question.
 

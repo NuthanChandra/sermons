@@ -48,8 +48,8 @@ from sermon import (
     is_kannada,
     is_ref_line,
     is_refrain,
-    says_refrain,
     notes_of,
+    split_notes,
     plain,
     refs_of,
     shared_accents,
@@ -238,6 +238,13 @@ def notes_html(card: Card, cls: str, tag: str = "p") -> str:
     return "".join(f'<{tag} class="{cls}">{inline(note)}</{tag}>' for note in notes_of(card)[:3])
 
 
+def keys_html(card: Card, cls: str) -> str:
+    """The card's key points: what to glance at and preach from."""
+    if not card.keys:
+        return ""
+    return f'<ul class="{cls}">' + "".join(f"<li>{inline(key)}</li>" for key in card.keys) + "</ul>"
+
+
 def card_refs(sermon: Sermon, card: Card) -> str:
     return refs_html(refs_of(card, chapter_of(sermon, card)))
 
@@ -352,7 +359,7 @@ def render_prepare(sermon: Sermon) -> str:
                     + subtitle_html(card, "p-sub")
                     + f'<p class="p-ask">{inline(card.ask)}</p>'
                     '<button type="button" class="btn reveal">Reveal</button>'
-                    f'<div class="p-ans" hidden><p class="p-cue">{inline(card.cue)}</p>{card_refs(sermon, card)}'
+                    f'<div class="p-ans" hidden><p class="p-cue">{inline(card.cue)}</p>{keys_html(card, "p-keys")}{card_refs(sermon, card)}'
                     '<div class="p-acts">'
                     f'<button type="button" class="btn ft-btn" data-ft="{card.id}" aria-expanded="false">Full text</button>'
                     '<span class="sp"></span>'
@@ -368,6 +375,7 @@ def render_prepare(sermon: Sermon) -> str:
                     + (f'<p class="p-ttl">{title}</p>' if title else "")
                     + subtitle_html(card, "p-sub")
                     + (f'<p class="p-cue">{cue}</p>' if cue else "")
+                    + keys_html(card, "p-keys")
                     + f'<button type="button" class="btn ft-btn" data-ft="{card.id}" aria-expanded="false">Full text</button>'
                     '<div class="ft" hidden></div></div>'
                 )
@@ -384,6 +392,7 @@ def render_prepare(sermon: Sermon) -> str:
 
 
 def render_cards(sermon: Sermon) -> str:
+    """One column of cards with nothing hidden: the question, the cue, the key points, then the text."""
     cards = sermon.cards
     out = []
     for card in cards:
@@ -393,38 +402,32 @@ def render_cards(sermon: Sermon) -> str:
             question = next((c for c in cards if c.kind == "question"), None)
             out.append(
                 f'<article class="cd k-cover" data-i="{card.index}" data-id="{card.id}">'
-                f'<div class="cd-body">{render_cover(sermon)}'
+                f"{render_cover(sermon)}"
                 + (f'<blockquote class="cd-truth">{truth_of(question)}</blockquote>' if question and truth_of(question) else "")
                 + '<button type="button" class="btn start" data-act="start">Start the timer</button>'
-                '<p class="cd-tip">Tap the right side of the screen to go forward and the left side to go back. '
-                "The screen stays on while you preach.</p></div>"
+                '<p class="cd-tip">Scroll, or tap <b>Next</b> to bring the next point to the top. '
+                "Tap a section name above to jump to it. The screen stays on while you preach.</p>"
                 f'<p class="cd-next" hidden>{next_html(nxt)}</p></article>'
             )
             continue
-        truth = truth_of(card)
-        refrain = is_refrain(sermon.refrain, bold_line(card) or "")
-        if not truth and says_refrain(card, sermon.refrain):
-            truth, refrain = inline(sermon.refrain), True
-        cue = inline(card.cue) if card.cue else ""
+        section = sermon.sections[card.section]
+        head = card.kind in SECTION_KINDS
+        minutes = section.minutes if head else card.minutes
+        classes = f"cd k-{card.kind}" + (" cd-sec" if head else "") + (" has-keys" if card.keys else "")
+        lead, text = split_notes(card)
         out.append(
-            f'<article class="cd k-{card.kind}" data-i="{card.index}" data-id="{card.id}">'
-            f'<div class="cd-body"><p class="cd-k"><span class="dot"></span>{esc(label)}</p>'
+            f'<article class="{classes}" data-i="{card.index}" data-id="{card.id}">'
+            + (f'<p class="cd-ask">{inline(card.ask)}</p>' if card.ask else "")
+            + f'<p class="cd-k"><span class="dot"></span>{esc(label)}'
+            + (f'<span class="cd-min">{fmt_minutes(minutes)}</span>' if minutes >= 0.75 else "")
+            + "</p>"
             + (f'<h2 class="cd-h">{shown_title(card)}</h2>' if shown_title(card) else "")
             + subtitle_html(card, "cd-sub")
-            + (f'<p class="cd-cue">{cue}</p>' if cue else "")
-            + (
-                f'<blockquote class="cd-truth{"" if cue else " big"}{" refrain" if refrain else ""}">{truth}</blockquote>'
-                if truth
-                else ""
-            )
-            + notes_html(card, "cd-note")
+            + (f'<p class="cd-cue">{inline(card.cue)}</p>' if card.cue else "")
+            + "".join(f'<p class="cd-note">{inline(note)}</p>' for note in lead)
+            + keys_html(card, "cd-keys")
             + card_refs(sermon, card)
-            + (
-                f'<button type="button" class="btn ft-btn" data-ft="{card.id}" aria-expanded="false">Full text</button><div class="ft" hidden></div>'
-                if has_content(card.body)
-                else ""
-            )
-            + "</div>"
+            + (f'<div class="cd-text ft">{render_body(text, sermon.refrain)}</div>' if has_content(text) else "")
             + f'<p class="cd-next" hidden>{next_html(nxt)}</p>'
             + "</article>"
         )
@@ -432,12 +435,13 @@ def render_cards(sermon: Sermon) -> str:
 
 
 def next_html(card: Card | None) -> str:
+    """One plain line about the card that follows, for the foot of the screen."""
     if card is None:
         return "<b>End</b> This is the last card"
     if card.ask:
-        return f"<b>Next</b> {inline(card.ask)}"
-    what = inline(card.cue) if card.cue else (shown_title(card) or truth_of(card))
-    return f"<b>Next · {esc(KIND_LABELS[card.kind])}</b> {what}"
+        return f"<b>Next</b> {esc(plain(card.ask))}"
+    what = plain(card.cue or bold_line(card) or strip_emoji(card.title))
+    return f"<b>Next · {esc(KIND_LABELS[card.kind])}</b> {esc(what)}"
 
 
 def render_glance(sermon: Sermon) -> str:

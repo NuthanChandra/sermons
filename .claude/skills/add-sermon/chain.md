@@ -5,8 +5,10 @@ The format itself (front matter, headings, marker lines) is in the README next t
 
 The page serves one preacher in two situations.
 Before Sunday, Prepare shows each forcing question with its answer hidden, so the preacher can work out the sermon in their own words.
-In the pulpit, Cards and Glance show the cues on a phone lying flat about 45 cm away, so they never lose their place.
+In the pulpit, Cards and Glance show the cues and the key points on a phone lying flat about 45 cm away, so they never lose their place.
 They have panicked in the pulpit before, skipped points and been unable to read dense text quickly.
+On 25 December 2026 they preached from cues alone: a one-line cue was about ten seconds of speech, every story that needed names and dates was dropped, and a 45 minute sermon ended in 29.
+A cue names a point, but it is the key points under it that let the preacher explain it.
 Every rule below serves those two situations.
 
 ## Shape
@@ -84,17 +86,40 @@ What a cue says depends on the card:
 | Invitation, prayer | Who is being spoken to, or what happens in order |
 | Sermon map | The ladder: "Hidden · Tested · Personal · Final" |
 
+### Key: the points to preach from
+
+A cue is too little to preach from and the full text is too much to read while preaching, so a card with real content gets `Key:` lines between the two.
+They sit right under the `Cue:` line, one key point per line, and show on the card as a short list above the text.
+`python3 build.py check` warns when a card with 80 or more words of text has fewer than two.
+Short cards need none, and neither do cards that are read out as they are: the central question, the refrain, a main truth, a memorable statement and a scripture.
+
+- Each line is what the preacher glances at to speak the next 20 to 40 seconds: a name, a date, a number, a place, the turn of the story, the reason, the punch line.
+- Fragments, not sentences, of 12 words or fewer. A glossed phrase counts as its English words.
+- 3 to 7 lines to a card, never more than 8. Together they cover the card from start to end in order, so someone who knows the sermon could preach the card from them alone.
+- Use only what the text under that heading says. Never add a fact, an interpretation or an application. Keep every proper name, date and number the text gives, because those are what get forgotten.
+- Do not repeat the cue, and do not copy the bold main line or a verse: those are shown in full below. A verse gets at most a pointer: `Luke 2:37 - never left the temple, fasting and praying`.
+- When a key point uses a phrase that has Kannada under it in that card's text, copy the gloss exactly: `` Bethlehem: `six miles / ಆರು ಮೈಲಿ` away, a two-hour walk ``. Never write Kannada of your own.
+- A moment the preacher must not miss can be a key point of its own: `Ask: what happened on December 26? Wait`, `Say the refrain`.
+- Plain dashes only.
+
+For a story the lines are its beats: who and when, what happened in order, the turn, the line that lands it.
+For a point they are the steps of the argument and the proof from the text.
+For an example they are the two sides of the contrast and the line that names it.
+For a prayer or an invitation they are the things said, in order.
+
 ### Tag: the section's short name
 
-Every section gets a `Tag:` of one word, two at most, shown on the progress bar and in Glance.
+Every section gets a `Tag:` of one word, two at most, shown on the strip of sections in Cards and in Glance.
 If the sermon has a ladder (Hidden, Tested, Personal, Final), the movement tags are the ladder's words.
 The ladder the sermon states wins over a heading's wording; if a heading does not fit its rung, keep both and list the mismatch in step 7.
 
 ### Delivery notes on the right card
 
 The preacher's notes often say what to do at one moment: "say 'six miles' slowly", "if you run long, shorten the Millerite story first", "read 'And the door was shut' slowly, then pause".
-Put each one as a `Note:` line in the card it is about: under the marker lines, or right after the line it refers to.
-They show on the card's face, so they are seen at that moment.
+Put each one as a `Note:` line in the card it is about, and choose the place on purpose.
+A note about the whole card ("say 'six miles' slowly", "running long? shorten this story first") goes under the marker lines, above the first spoken line: Cards shows it at the top of the card, above the key points, so it is seen before the point starts.
+A note about one line ("Wait a few seconds.", "Last sentence:") goes right after or right before that line: Cards keeps it there in the text.
+A card is preached from its key points, so a note in the text can be missed: when the moment matters, also name it in a Key line ("Ask: what happened on December 26? Wait").
 Leave the preacher's notes themselves unchanged.
 If the sermon asks for something to be repeated at every transition (a ladder, a refrain), add a `Note:` to each transition saying exactly what to say there.
 
@@ -105,7 +130,8 @@ When the sermon already has its chain and its text has changed:
 1. Find what changed. Use `git diff -- NAME/NAME.md` if it is in git; otherwise ask what changed.
 2. Lines the preacher wrote or rewrote are theirs. Keep them exactly, even when you would phrase them differently.
 3. Draft markers only for new sections and points, and check the links on either side of a change still follow.
-4. Where an existing cue no longer matches the changed text, do not rewrite it. List it in step 7 with a suggested replacement.
+4. Where an existing cue or key point no longer matches the changed text, do not rewrite it. List it in step 7 with a suggested replacement.
+5. A card that has grown past 80 words and has no key points gets them drafted, like a new card.
 
 ## Good and weak, side by side
 
@@ -115,3 +141,5 @@ When the sermon already has its chain and its text has changed:
 | Cue: Hezekiah acknowledges the spiritual problem in verses 4–9 and confesses | Cue: Name the sin - "this is what we have become" | Shorter, in the sermon's own words, and something to say. |
 | Cue: Story about Harry Truman | Cue: Harry Truman heard every warning and was sure it would not happen to him | Says why the story is in the sermon. |
 | Ask: What is the application? | (no Ask) Cue: Which habits, attitudes or compromises are still inside? | Applications carry a cue, not a question in the chain. |
+| Key: He was a preacher who studied prophecy and became convinced about the date | Key: William Miller, American farmer and Baptist preacher, 1830s - studied Daniel | The better one holds the name, the decade and the book: the things that vanish under pressure. |
+| Key: Readiness is hidden and cannot be seen from outside | Key: At 8 o'clock you could not tell them apart | The weak one repeats the cue. The better one is the next thing to say. |

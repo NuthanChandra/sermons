@@ -341,7 +341,7 @@ class Opening(unittest.TestCase):
         page = build.render_page(self.sermon, "")
         story = self.cards["Story: The Great Disappointment"]
         self.assertIn('class="truth refrain"', build.render_body(story.body, self.sermon.refrain))
-        self.assertIn('cd-truth big refrain', page)
+        self.assertIn('<div class="cd-text ft"><blockquote class="truth refrain">', page)
 
     def test_a_heading_with_only_markers_is_still_a_point(self):
         mistake = self.cards["Mistake 1: Setting a date"]
@@ -463,7 +463,7 @@ class TestRunFixes(unittest.TestCase):
         )
         part = sermon.cards[-1]
         self.assertIn('<blockquote class="truth refrain"><p><strong>Remember', build.render_body(part.body, sermon.refrain))
-        self.assertIn('<blockquote class="cd-truth refrain">Remember what God has done.</blockquote>', build.render_cards(sermon))
+        self.assertIn('<blockquote class="truth refrain"><p><strong>Remember what God has done.', build.render_cards(sermon))
         self.assertNotIn("refrain", build.render_body(["**Something else.**"], sermon.refrain))
 
     def test_the_last_card_does_not_assume_a_prayer(self):
@@ -475,6 +475,101 @@ class TestRunFixes(unittest.TestCase):
         self.assertIn("has no Cue", written.warnings[0])
         point = sermon_from("# 🔑 A\n\nAsk: a?\nCue: b\n\n## 📌 A point\n\nAsk: why?\nNote: Pause.\n")
         self.assertTrue(any("has no Cue" in w for w in point.warnings))
+
+
+LONG_TEXT = " ".join(["word"] * reader.NEEDS_KEYS_WORDS)
+
+KEYED = f"""
+# 🔑 Movement 1 - Hidden
+
+Tag: Hidden
+Ask: Can you tell who is ready?
+Cue: No
+
+## 💬 Story: Six Miles
+
+Cue: They would not walk two hours
+Key: The `wise men / ಜ್ಞಾನಿಗಳು` follow a star
+Key: Bethlehem: six miles away
+
+Note: Say "six miles" slowly.
+
+{LONG_TEXT}
+
+> **They had the lamp. They had no oil.**
+
+## ↪️ Transition
+
+Cue: Hidden things do not stay hidden
+
+The delay tests them.
+"""
+
+
+class Keys(unittest.TestCase):
+    """Key points: the lines a card is preached from, shown with its text always open."""
+
+    def setUp(self):
+        self.sermon = sermon_from(KEYED)
+        self.story = self.sermon.cards[2]
+
+    def test_key_lines_come_off_the_body_in_order(self):
+        self.assertEqual(self.story.keys, ["The `wise men / ಜ್ಞಾನಿಗಳು` follow a star", "Bethlehem: six miles away"])
+        self.assertFalse(any(line.startswith("Key:") for line in self.story.body))
+        self.assertEqual(self.sermon.warnings, [])
+
+    def test_a_card_shows_its_question_key_points_and_text_with_nothing_to_tap(self):
+        cards = build.render_cards(self.sermon)
+        self.assertIn('<p class="cd-ask">Can you tell who is ready?</p>', cards)
+        self.assertIn('<ul class="cd-keys"><li>The <span class="gl">', cards)
+        self.assertIn("<li>Bethlehem: six miles away</li></ul>", cards)
+        self.assertIn('class="cd k-story has-keys"', cards)
+        self.assertIn('<blockquote class="truth"><p><strong>They had the lamp. They had no oil.</strong></p></blockquote>', cards)
+        self.assertIn('<div class="cd-text ft"><div class="para"><p>The delay tests them.</p></div></div>', cards)
+        self.assertNotIn("ft-btn", cards)
+        self.assertNotIn("hidden></div>", cards)
+
+    def test_a_note_above_the_text_leads_the_card_and_a_note_after_a_line_stays_there(self):
+        cards = build.render_cards(sermon_from(KEYED.replace("The delay tests them.", "The delay tests them.\n\nNote: Then ask:\n\nWho is ready?")))
+        self.assertIn('<p class="cd-note">Say &quot;six miles&quot; slowly.</p><ul class="cd-keys">', cards)
+        self.assertEqual(cards.count("slowly."), 1)
+        self.assertNotIn('<p class="cd-note">Then ask:</p>', cards)
+        self.assertIn('<p>The delay tests them.</p></div><p class="note">Then ask:</p><div class="para"><p>Who is ready?</p>', cards)
+
+    def test_prepare_reveals_the_key_points_with_the_cue(self):
+        self.assertIn('<ul class="p-keys"><li>The <span class="gl">', build.render_prepare(self.sermon))
+
+    def test_the_chain_lists_the_key_points(self):
+        self.assertIn("- The wise men follow a star", reader.chain_text(self.sermon))
+
+    def test_the_next_line_is_plain_text(self):
+        gloss = sermon_from("# 🔑 A\n\nTag: A\nAsk: Is it `hidden / ಕಣ್ಣಿಗೆ ಕಾಣುವುದಿಲ್ಲ`?\nCue: b\n")
+        self.assertEqual(build.next_html(gloss.cards[1]), "<b>Next</b> Is it hidden?")
+        self.assertEqual(build.next_html(self.story), "<b>Next · Story</b> They would not walk two hours")
+
+    def test_a_long_card_without_key_points_warns(self):
+        bare = sermon_from(KEYED.replace("Key: The `wise men / ಜ್ಞಾನಿಗಳು` follow a star\nKey: Bethlehem: six miles away\n", ""))
+        self.assertEqual(len(bare.warnings), 1)
+        self.assertIn("no Key: lines", bare.warnings[0])
+        one = sermon_from(KEYED.replace("Key: Bethlehem: six miles away\n", ""))
+        self.assertIn("1 Key: line;", one.warnings[0])
+
+    def test_a_short_card_or_a_scripture_needs_no_key_points(self):
+        self.assertEqual(self.sermon.cards[-1].keys, [])
+        verse = sermon_from(f"# 🔑 A\n\nTag: A\nAsk: a?\nCue: b\n\n## 📌 Scripture\n\nCue: The verse\n\n> {LONG_TEXT}\n")
+        self.assertEqual(verse.warnings, [])
+
+    def test_key_points_stay_short_and_few(self):
+        wordy = sermon_from(KEYED.replace("Key: Bethlehem: six miles away", "Key: " + " ".join(["word"] * 13)))
+        self.assertTrue(any("is 13 words" in w for w in wordy.warnings))
+        many = sermon_from(KEYED.replace("Key: Bethlehem: six miles away\n", "Key: Bethlehem\n" * 8))
+        self.assertTrue(any("has 9 Key: lines" in w for w in many.warnings))
+        dash = sermon_from(KEYED.replace("Bethlehem: six miles away", "Bethlehem — six miles away"))
+        self.assertTrue(any("em dash" in w for w in dash.warnings))
+
+    def test_a_key_line_below_the_text_warns(self):
+        late = sermon_from(KEYED.replace("The delay tests them.", "The delay tests them.\nKey: Too late"))
+        self.assertTrue(any("must sit right under its heading" in w for w in late.warnings))
 
 
 class Chain(unittest.TestCase):

@@ -15,6 +15,13 @@ Cue: Endurance - the key that keeps us from giving up and letting go
 ## 💬 Flight Pilot Endurance Story
 
 Cue: Henry held the ladder till landing - a picture of endurance
+Key: Flight from Portland to Boston
+Key: Pilot Henry - unusual noise near the rear, goes to check
+Key: Sucked out of the jet
+Key: Copilot requests a helicopter to search that area of the ocean
+Key: Plane lands - Henry holding onto the outdoor ladder
+Key: Several airport personnel, more than a few minutes to pry his fingers
+Key: Many blessed with attributes - endurance jumps to the forefront for success
 
 - Flight from Portland to Boston
 - Pilot Henry unusual noise near rear of aircraft
@@ -76,6 +83,13 @@ Cue: God holds our lives - so we can accept what we cannot change
 
 Ask: If God is in charge, why does He let the irritants in?
 Cue: To grow character - the pearl is born of irritation; welcome trials as friends
+Key: Oyster and its pearl - a positive response to life's irritants
+Key: The pearl is a product of pain
+Key: Alien substance slips inside - grain of sand, food particle, other creature
+Key: Oyster's resources rush to the spot, release dormant healing fluids
+Key: Irritant covered, wound healed by a pearl
+Key: No other gem so fascinating - no wounding, no pearl
+Key: James 1:2-4 - trials test endurance; "let the process go on"
 
 The oyster and its pearl provide a beautiful picture of a positive response to life's irritants
 
@@ -204,6 +218,10 @@ We must always remember that God is with us
 
 Ask: God is with us. But how is He with us in the struggle?
 Cue: Teacher · Fellow-worker · Spectator - and He never grows weary
+Key: Teacher instructing us, fellow-worker challenging us, spectator encouraging us
+Key: Isaiah 40:28-31 - everlasting God gives strength to the weary, the powerless
+Key: Youths faint; those who trust the LORD "soar on wings like eagles"
+Key: Ex. 33:14 - "My presence will go with you" - rest
 
 - Teacher: Instructing us
 - Fellow-worker: Challenging us
@@ -225,6 +243,13 @@ Ex. 33:14
 ## 💬 Poland's famous concert pianist
 
 Cue: "Don't quit, keep playing" - the Master plays around our little tune
+Key: Mother and son - seats at the front of the concert hall
+Key: Mother spots a friend; boy goes to door marked "No Admittance"
+Key: Lights dimmed, concert about to begin - mother returns to her seat
+Key: Curtains open, spotlight on the boy - mother: "Oh My God"
+Key: Boy plays Twinkle Twinkle Little Star - everyone laughs
+Key: Piano Master arrives, whispers - leans over, plays around the boy
+Key: Beautiful music, the crowd mesmerised
 
 - Mother and Son
 - Seats front of the concert hall
@@ -245,6 +270,11 @@ Cue: "Don't quit, keep playing" - the Master plays around our little tune
 
 Ask: We are the little boy at the piano. What is our part, and what is His?
 Cue: We keep playing, He makes the masterpiece - and the crown of life waits
+Key: When he supports, an amazing beauty is created
+Key: On our own - hardly noteworthy
+Key: We try our best - results not exactly graceful flowing music
+Key: With the Master's hand, our character can truly be beautiful
+Key: James 1:12 - "Blessed is a man who endures trials"
 
 - Keep playing, don’t quit
 - And when he supports, an amazing beauty is created
@@ -264,6 +294,13 @@ James 1:12 "Blessed is a man who endures trials, because when he passes the test
 Tag: Close
 Ask: The Master plays beside us. What do we hold on to as we go home?
 Cue: Accept · Adjust · Abide · Affirm - don't quit, keep playing
+Key: Accept the unchangeable - injustice, pain, suffering, sickness; learn from the Oyster
+Key: James 1:2-4 - welcome trials as friends, they test your endurance
+Key: Adjust to the obstacles - Prov. 22:3, see danger and take cover
+Key: Detours reveal God's marvelous handiwork; do not adjust to the world
+Key: Abide with patience - the Farmer and Job, Chinese Bamboo story
+Key: Affirm the presence - God always with us, like the Piano Master
+Key: We shouldn't give up - James 1:12, the crown of life
 
 I. Accept the unchangeable
 

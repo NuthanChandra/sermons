@@ -53,6 +53,14 @@ Cue: What changes on December 26 - and are we ready for Him to come again?
 *ಕಥೆ: 1914ರ ಕ್ರಿಸ್ಮಸ್ ಯುದ್ಧವಿರಾಮ*
 
 Cue: Enemies sang "Silent Night" together, and on December 26 went back to war
+Key: Christmas Eve 1914, Belgium, Western Front - war five months old
+Key: British and German trenches across "no-man's-land", close enough to hear
+Key: Candles and little Christmas trees on the German side
+Key: "Stille Nacht" - `Silent night, holy night / ಶಾಂತ ರಾತ್ರಿ, ಪರಿಶುದ್ಧ ರಾತ್ರಿ` - carol answers carol
+Key: Christmas morning: no rifles, handshakes, swapped chocolate and photos, buried dead, football
+Key: Ask: what `happened / ಏನಾಯಿತು` on December 26? Wait
+Key: Shooting again within days - almost four more years, millions died
+Key: Sang of the `Prince of Peace / ಸಮಾಧಾನದ ಪ್ರಭು` - `nothing changed / ಏನೂ ಬದಲಾಗಲಿಲ್ಲ`
 
 It is Christmas Eve, 1914.
 Belgium, the Western Front.
@@ -108,6 +116,11 @@ Christmas came, and `nothing changed / ಏನೂ ಬದಲಾಗಲಿಲ್ಲ`
 
 Ask: Is that only a 1914 problem? What happened at the first Christmas?
 Cue: Most missed Him - not because they never heard, but because they weren't watching
+Key: `Son of God / ದೇವರ ಮಗ` born in a town six miles from the capital
+Key: Luke 2:7 - `no guest room available / ಛತ್ರದಲ್ಲಿ ಸ್ಥಳವಿರಲಿಲ್ಲ`
+Key: Matthew 2:16 - a king tried to kill Him
+Key: The `religious experts / ಧರ್ಮಪಂಡಿತರು` knew where - we will come back to them
+Key: Only a handful ready: shepherds, Simeon, Anna, later foreigners from the east
 
 When Jesus came the first time, the `Son of God / ದೇವರ ಮಗ` was born in a small town six miles from the capital city.
 Most people `missed it / ಗಮನಿಸಲೇ ಇಲ್ಲ`.
@@ -128,6 +141,14 @@ Because they were `not watching / ಎಚ್ಚರವಾಗಿರಲಿಲ್ಲ`
 
 Ask: If He came once, what is still ahead of us?
 Cue: He came, and He is coming again - Christmas is only the first half
+Key: "Jesus came" - true, but only the `first half of the promise / ವಾಗ್ದಾನದ ಮೊದಲ ಅರ್ಧ`
+Key: Bible never gives His birth date - December 25 chosen centuries later
+Key: Neither date matters - both facts are certain
+Key: Hebrews 9:28 "a second time" - Acts 1:11 "will come back"
+Key: The `first coming / ಮೊದಲ ಬರೋಣ` is done: baby born, cross carried, tomb empty
+Key: Not only a manger - look up at a sky. Refrain
+Key: The question: `Are you ready for Him to come again? / ಆತನು ಮತ್ತೆ ಬರುವುದಕ್ಕೆ ನೀವು ಸಿದ್ಧರಾಗಿದ್ದೀರಾ?`
+Key: Matthew 24:44 "be ready" - then the story of `ten young women / ಹತ್ತು ಮಂದಿ ಕನ್ಯೆಯರು`
 
 We often talk about Christmas as if it is the whole story.
 "Jesus came."
@@ -189,6 +210,12 @@ Note: Read Matthew 25:1–13.
 Tag: Wedding
 Ask: Jesus answers with a wedding story. What did His listeners know about weddings that we don't?
 Cue: Price paid, groom goes away, unknown hour, the cry, the procession, the shut door
+Key: Two stages. First the `betrothal / ನಿಶ್ಚಿತಾರ್ಥ` - binding, often a year before
+Key: The `bridegroom / ಮದಲಿಂಗ` paid a `bride price / ವಧುವಿನ ಬೆಲೆ`, went to `prepare a home / ಮನೆಯನ್ನು ಸಿದ್ಧಮಾಡಲು`
+Key: Wedding day: he fetches his `bride / ಮದಲಗಿತ್ತಿ` for the `wedding feast / ಮದುವೆಯ ಔತಣ`
+Key: Nobody knew the `exact hour / ಸರಿಯಾದ ಗಳಿಗೆ` - often at night
+Key: Friends wait; "He's coming!" - lamps lit, join the `procession / ಮೆರವಣಿಗೆ`
+Key: No `burning lamp / ಉರಿಯುವ ದೀಪ`, no procession. Then `the door was shut / ಬಾಗಿಲು ಮುಚ್ಚಲಾಯಿತು`
 
 To feel this story the way Jesus' listeners felt it, we need to know how a wedding worked in their world.
 
@@ -227,6 +254,11 @@ Cue: No - readiness is hidden, and the difference is in the jar
 
 Ask: What do the ten have in common, and what is the one difference?
 Cue: All ten invited, waiting, with lamps - only five with oil
+Key: All ten `in common / ಎಲ್ಲರಿಗೂ ಒಂದೇ`: `invited / ಕರೆಯಲ್ಪಟ್ಟವರು`, `virgins / ಕನ್ಯೆಯರು`, right place, `lamps / ದೀಪಗಳು`
+Key: All expecting him - and all ten `fell asleep / ನಿದ್ರೆ ಹೋದರು`
+Key: At 8 o'clock you could not tell them apart
+Key: Matthew 25:3–4 - foolish took no oil, wise took oil in jars
+Key: A small `jar / ಪಾತ್ರೆ`, hidden: nothing at 8 o'clock, everything at `midnight / ಮಧ್ಯರಾತ್ರಿ`
 
 Look carefully at what the ten have **`in common / ಎಲ್ಲರಿಗೂ ಒಂದೇ`**.
 
@@ -260,6 +292,11 @@ It made all the difference at `midnight / ಮಧ್ಯರಾತ್ರಿ`.
 
 Ask: If the difference is the oil, what is the oil?
 Cue: The lamp is what people see; the oil is a living relationship with Jesus
+Key: Jesus does not say exactly what the oil stands for
+Key: The end tells us what was missing: "`I don't know you / ನಿಮ್ಮನ್ನು ಅರಿಯೆನು`"
+Key: The `lamp / ದೀಪ`: church, songs, a Christian name, baptism certificate, right words
+Key: The `oil / ಎಣ್ಣೆ`: only God sees - life `His Spirit / ಆತನ ಆತ್ಮ` puts inside
+Key: Lamp without oil = `religion without life / ಜೀವವಿಲ್ಲದ ಧರ್ಮ`
 
 Jesus does not tell us exactly what the oil stands for.
 But the end of the story tells us what was missing.
@@ -277,6 +314,14 @@ A lamp without oil is a `religion without life / ಜೀವವಿಲ್ಲದ ಧ
 *ಕಥೆ: ಬೇತ್ಲೆಹೇಮಿನಿಂದ ಆರು ಮೈಲಿ*
 
 Cue: The experts knew the address and would not walk two hours
+Key: The `wise men / ಜ್ಞಾನಿಗಳು` reach Jerusalem - weeks or months following a star
+Key: "Where is the one born `king of the Jews / ಯೆಹೂದ್ಯರ ಅರಸ`?"
+Key: Herod disturbed, "all Jerusalem with him" - Matthew 2:3
+Key: He asks the `chief priests / ಪ್ರಧಾನಯಾಜಕರು`: where is the `Messiah / ಕ್ರಿಸ್ತ` born?
+Key: "Bethlehem in Judea" - they quote Micah 5:2
+Key: Bethlehem: `six miles / ಆರು ಮೈಲಿ` away, a two-hour walk
+Key: Foreigners came far - of the experts `not one of them went / ಅವರಲ್ಲಿ ಒಬ್ಬರೂ ಹೋಗಲಿಲ್ಲ`
+Key: `Scriptures / ಶಾಸ್ತ್ರ`, knowledge, the `lamp / ದೀಪ` - `no oil / ಎಣ್ಣೆ ಇರಲಿಲ್ಲ`
 
 Note: Say "six miles" slowly. It is the detail people will remember.
 
@@ -327,6 +372,11 @@ Paul warned about people who keep the `outward shape of faith / ನಂಬಿಕ�
 *ದಿನನಿತ್ಯದ ಉದಾಹರಣೆ*
 
 Cue: Two men in the same pew - the difference shows on Monday
+Key: Six years in church, every song, same WhatsApp group
+Key: Monday, man one: padded timesheet, dirty jokes, Bible shut since Christmas
+Key: Man two: up fifteen minutes early to pray, returns extra change
+Key: Sunday you cannot tell them apart - at midnight you will
+Key: `Ready living / ಸಿದ್ಧರಾಗಿ ಬದುಕುವುದು` starts `where nobody is watching / ಯಾರೂ ನೋಡದಿರುವಲ್ಲಿ`
 
 Imagine two men sitting next to each other in church.
 Both have come for six years.
@@ -394,6 +444,12 @@ Cue: The delay - the bridegroom takes longer than anyone expected
 
 Ask: All ten fell asleep. So what is the real problem in the delay?
 Cue: Not the sleep - the empty jars, and a plan only for a quick bridegroom
+Key: Jesus built a `delay / ತಡ` into the story - almost two thousand years
+Key: All ten slept - `the wise / ಬುದ್ಧಿವಂತೆಯರು` and `the foolish / ಬುದ್ಧಿಹೀನರು`
+Key: `Sleeping is not the sin / ನಿದ್ರೆ ಮಾಡಿದ್ದು ಪಾಪವಲ್ಲ`
+Key: Wise slept in peace, jars full - foolish slept with `empty jars / ಖಾಲಿ ಪಾತ್ರೆಗಳು`
+Key: Their plan: good for a quick bridegroom, terrible for a delay
+Key: A delay pushes people into one of two mistakes
 
 Jesus builds a **`delay / ತಡ`** into His own story.
 He knew His followers would wait a long time.
@@ -420,6 +476,14 @@ Cue: Setting a date - pinning faith to a calculation
 *ಕಥೆ: ದೊಡ್ಡ ನಿರಾಶೆ*
 
 Cue: October 22, 1844 - a faith built on a date broke when the date failed
+Key: William Miller, American farmer and Baptist preacher, 1830s - studied Daniel
+Key: Sure he had worked out the return - many thousands believed
+Key: They settled on `one exact date / ನಿಖರ ತಾರೀಖು`: October 22, 1844
+Key: Crops left unharvested, property sold, debts settled, money given away
+Key: That day: prayed, sang, watched the sky till midnight - `Nothing happened / ಏನೂ ಆಗಲಿಲ್ಲ`
+Key: Hiram Edson: "We wept, and wept, till the day dawn"
+Key: Called `the Great Disappointment / ದೊಡ್ಡ ನಿರಾಶೆ` - it turned into `unbelief / ಅಪನಂಬಿಕೆ`
+Key: Matthew 24:36 - no one knows. Matthew 25:13 - keep watch
 
 Note: Running long? Shorten this story first.
 
@@ -473,6 +537,12 @@ And at the end of this parable:
 
 Ask: And the opposite mistake, the one more common in a church like ours?
 Cue: Stopping the watch - living as if He will not come in our lifetime
+Key: The opposite mistake - much more common in a church like ours
+Key: 2 Peter 3:4 - "Where is this 'coming' he promised?"
+Key: We'd never say it - it is in our creed
+Key: But we live as if not `in our lifetime / ನಮ್ಮ ಜೀವಮಾನದಲ್ಲಿ`: money, careers, weekends
+Key: We delay `repentance / ಪಶ್ಚಾತ್ತಾಪ` - "`there is still time / ಇನ್ನೂ ಸಮಯ ಇದೆ`"
+Key: "`I'll get serious about God later / ಆಮೇಲೆ ದೇವರ ವಿಷಯದಲ್ಲಿ ಗಂಭೀರವಾಗುತ್ತೇನೆ`" - the `foolish virgins' / ಬುದ್ಧಿಹೀನ ಕನ್ಯೆಯರ` plan
 
 The second mistake is the opposite, and it is much more common in a church like ours.
 
@@ -497,6 +567,12 @@ That is the `foolish virgins' / ಬುದ್ಧಿಹೀನ ಕನ್ಯೆಯ�
 *ಕಥೆ: ದಶಕಗಳ ಕಾಲ ಕಾದಿದ್ದ ಅನ್ನಳು*
 
 Cue: Decades of waiting, no dates - a full flask kept full, and she was ready
+Key: Someone who got the waiting right
+Key: Temple, forty days after His birth - old widow Anna, eighty-four
+Key: Luke 2:37 - never left the temple, fasting and praying
+Key: Messiah came - `she was ready / ಅವಳು ಸಿದ್ಧಳಾಗಿದ್ದಳು`, recognised Him at once
+Key: Told all awaiting the `redemption of Jerusalem / ಯೆರೂಸಲೇಮಿನ ವಿಮೋಚನೆ` - Luke 2:38
+Key: An old man was there too - we meet him later
 
 Now look at someone who got the waiting right.
 
@@ -537,6 +613,11 @@ It is one more day for someone in this room `to get oil / ಎಣ್ಣೆ ಪಡ
 *ದಿನನಿತ್ಯದ ಉದಾಹರಣೆ*
 
 Cue: Serious after a health scare, then drifting - faithfulness on ordinary days
+Key: After a health scare: a month of prayer, Bible, never missing church
+Key: Results clear - Bible back on the shelf, they `slowly drifted / ನಿಧಾನವಾಗಿ ದೂರಾದರು`
+Key: The other: prays when nothing is urgent, a chapter on ordinary Tuesdays
+Key: Keeps forgiving the same difficult relative, giving when nobody thanks
+Key: `Ready living / ಸಿದ್ಧರಾಗಿ ಬದುಕುವುದು` - not only in `emergencies / ಕಷ್ಟದ ಸಮಯ`
 
 Think of someone who got serious with God after a health scare.
 For a month, they prayed every day.
@@ -603,6 +684,12 @@ Cue: Each one finds out alone - nobody can be ready for you
 
 Ask: Why won't the wise just share their oil?
 Cue: Midnight, like a thief - and some things cannot be transferred
+Key: `Midnight / ಮಧ್ಯರಾತ್ರಿ` - not 7 p.m. when everyone was dressed and awake
+Key: The `day of the Lord / ಕರ್ತನ ದಿನ` - 1 Thessalonians 5:2, 2 Peter 3:10
+Key: A thief does not send a calendar invitation
+Key: All ten wake and `trim their lamps / ದೀಪ ಸರಿಪಡಿಸುತ್ತಾರೆ` - five flames shrinking
+Key: Matthew 25:8 "Give us some of your oil" - 25:9 "No"
+Key: Sounds unkind - why wouldn't the wise share?
 
 **`Midnight / ಮಧ್ಯರಾತ್ರಿ`.**
 Not at a convenient time.
@@ -635,6 +722,11 @@ Because Jesus is teaching us that **`some things cannot be transferred / ಕೆ�
 
 Ask: If it can't be shared, can it be borrowed from someone close to us?
 Cue: Not your mother's prayers, your spouse's faith or your pastor's walk
+Key: A friend's car, a neighbour's ladder - yes
+Key: Someone else's `relationship with God / ದೇವರೊಂದಿಗಿನ ಸಂಬಂಧ` - no
+Key: Nor the reputation of your church
+Key: Ezekiel 14:14 - Noah, Daniel and Job could save only themselves
+Key: Not even their own children - Ezekiel 14:20
 
 You can borrow your friend's car.
 You can borrow your neighbour's ladder.
@@ -675,6 +767,11 @@ But midnight is `the wrong time to start / ಶುರುಮಾಡಲು ತಪ್
 *ಕಥೆ: ನೋಹನ ದಿನಗಳು*
 
 Cue: Eating, drinking, marrying - ordinary life crowded out getting ready
+Key: Jesus' own picture, a few verses earlier - Matthew 24:38–39
+Key: Up to the day Noah entered the ark - they knew nothing
+Key: None of it `sins / ಪಾಪಗಳು` - `ordinary life / ಸಾಮಾನ್ಯ ಜೀವನ`: dinner, work, wedding, bills
+Key: The danger: so full of ordinary life they `never got ready / ಸಿದ್ಧರಾಗಲೇ ಇಲ್ಲ`
+Key: Midnight comes in an ordinary week: a meeting, cooking, scrolling a phone
 
 Jesus gave His own picture of this, just a few verses earlier:
 
@@ -710,6 +807,12 @@ Someone will be scrolling on their phone.
 *ದಿನನಿತ್ಯದ ಉದಾಹರಣೆ*
 
 Cue: The family that borrows the mother's oil
+Key: Mother is "`the spiritual one / ಆತ್ಮಿಕವಾದವಳು`" - she prays for everyone
+Key: Husband: "She covers us. That's her department"
+Key: Grown-up son: "My mother's prayers will see me through"
+Key: Grateful - but `borrowing her oil / ಅವಳ ಎಣ್ಣೆಯ ಸಾಲ`
+Key: Open `your own / ನಿಮ್ಮ ಸ್ವಂತ` Bible, pray your own prayers, say your own "yes"
+Key: Parents: help your children meet Jesus for themselves
 
 Think of a family where the mother is "`the spiritual one / ಆತ್ಮಿಕವಾದವಳು`."
 She prays for everyone.
@@ -773,6 +876,13 @@ Note: Read "And the door was shut" slowly, then pause in silence.
 
 Ask: They call him "Lord, Lord." Isn't that enough?
 Cue: Right title, right words, inside the wedding party - and still "I don't know you"
+Key: Five words: "`And the door was shut. / ತರುವಾಯ ಬಾಗಿಲು ಮುಚ್ಚಲಾಯಿತು.`"
+Key: The others arrive out of breath, lamps finally burning, and knock
+Key: Matthew 25:11–12 - "open the door for us!"
+Key: "`Lord, Lord / ಕರ್ತನೇ, ಕರ್ತನೇ`" - not outsiders, part of the `wedding party / ಮದುವೆಯ ದಿಬ್ಬಣ`
+Key: Not atheists - people `waiting with the church / ಸಭೆಯ ಜೊತೆ ಕಾಯುತ್ತಿದ್ದವರು`
+Key: Matthew 7:21, 23 - "I never knew you"
+Key: The `warning of Christmas / ಕ್ರಿಸ್ಮಸ್‌ನ ಎಚ್ಚರಿಕೆ`: every carol, every service, the name "Christian"
 
 Five words: "`And the door was shut. / ತರುವಾಯ ಬಾಗಿಲು ಮುಚ್ಚಲಾಯಿತು.`"
 
@@ -803,6 +913,14 @@ It is possible to sing every carol, attend every service, wear the name "Christi
 *ಕಥೆ: "ಆ ಬೆಟ್ಟ ನನಗೆ ಎಂದಿಗೂ ಹಾನಿ ಮಾಡುವುದಿಲ್ಲ"*
 
 Cue: Harry Truman heard every warning and was sure it would not happen to him
+Key: Spring 1980, Mount St. Helens, Washington State - earthquakes, steam, ash
+Key: Scientists warned, authorities ordered everyone to leave
+Key: Harry R. Truman, 83, Spirit Lake - fifty-year lodge, his cats
+Key: He `refused to leave / ಹೊರಡಲು ಒಪ್ಪಲಿಲ್ಲ` - famous on television
+Key: "`That mountain will never hurt me / ಆ ಬೆಟ್ಟ ನನಗೆ ಎಂದಿಗೂ ಹಾನಿ ಮಾಡುವುದಿಲ್ಲ`"
+Key: Officials, a helicopter offer, friends, schoolchildren's letters - `He did not go / ಅವನು ಹೋಗಲಿಲ್ಲ`
+Key: Frightened, slept in the basement - still would not leave
+Key: Sunday May 18, 1980, 8:32 a.m. - buried, body never found
 
 In the spring of 1980, a mountain in Washington State in the United States began to wake up.
 Mount St. Helens.
@@ -852,6 +970,11 @@ He was simply `sure it would not happen to him / ತನಗೆ ಹಾಗೆ ಆ�
 
 Ask: Is the shut door only bad news?
 Cue: The same door that kept Noah safe kept everyone else out
+Key: Genesis 7:16 - "Then the LORD shut him in"
+Key: Noah "`a preacher of righteousness / ನೀತಿಯನ್ನು ಸಾರುವವನು`" for years - 2 Peter 2:5
+Key: For years the door stood open. Then `God shut it / ದೇವರು ಮುಚ್ಚಿದನು`
+Key: Matthew 25, the ready: `safety, celebration, home / ಸುರಕ್ಷತೆ, ಸಂಭ್ರಮ, ಮನೆ`
+Key: The rest: `too late / ತುಂಬಾ ತಡ`
 
 Go back to Noah.
 When the ark was finished and the animals were inside, Genesis says:
@@ -889,6 +1012,12 @@ The question is whether we will be like Harry, comfortable and certain it won't 
 *ದಿನನಿತ್ಯದ ಉದಾಹರಣೆ*
 
 Cue: Promises to God with a date attached - "after..."
+Key: "After my daughter's wedding, I'll stop drinking"
+Key: "After this promotion" - my brother. "After this busy season" - baptised
+Key: Every year a new "after" - sure there will be time
+Key: Exactly what Harry thought
+Key: `Ready living / ಸಿದ್ಧರಾಗಿ ಬದುಕುವುದು`: `doing this week / ಈ ವಾರವೇ ಮಾಡುವುದು` what you promised "later"
+Key: Make the phone call. `Confess the sin / ಪಾಪವನ್ನು ಅರಿಕೆಮಾಡಿ`. Take the step
 
 Think of a man who keeps making promises to God `with a date attached / ಒಂದು ತಾರೀಖು ಸೇರಿಸಿ`.
 "After my daughter's wedding, I'll stop drinking."
@@ -938,6 +1067,14 @@ And the answer to where we get oil goes back to Christmas.
 Tag: Bridegroom
 Ask: So where do we get oil, and who is the bridegroom?
 Cue: Jesus - born to pay the bride price, and coming back for His bride
+Key: `Who is the bridegroom / ಮದಲಿಂಗನು ಯಾರು`? Jesus called Himself one - Mark 2:19–20
+Key: "`Taken from them / ತೆಗೆಯಲ್ಪಡುವನು`" - already pointing to the cross
+Key: First: He `paid the bride price / ವಧುವಿನ ಬೆಲೆಯನ್ನು ಕೊಟ್ಟನು` - Christmas and the cross
+Key: Not with money - 1 Peter 1:18–19, Ephesians 5:25
+Key: Second: He went to `prepare a place / ಸ್ಥಳವನ್ನು ಸಿದ್ಧಮಾಡಲು` - John 14:2–3
+Key: Third: He `comes back for his bride / ತನ್ನ ಮದಲಗಿತ್ತಿಗಾಗಿ ಹಿಂತಿರುಗಿ ಬರುತ್ತಾನೆ` - the `second coming / ಎರಡನೆಯ ಬರೋಣ`
+Key: `The cry at midnight / ಮಧ್ಯರಾತ್ರಿಯ ಕೂಗು`, the endless wedding feast - Revelation 19:9
+Key: Say the refrain
 
 `Who is the bridegroom / ಮದಲಿಂಗನು ಯಾರು` in this story?
 
@@ -984,6 +1121,13 @@ And the wedding feast that never ends.
 
 Ask: At midnight every shop was shut. What about tonight?
 Cue: Tonight the shop is open, and it is free, because the Bridegroom paid
+Key: At midnight: told to buy oil, every shop shut
+Key: Listen to what God says today - Isaiah 55:1
+Key: "without money and without cost"
+Key: Because `the price has already been paid / ಬೆಲೆಯನ್ನು ಈಗಾಗಲೇ ಕೊಡಲಾಗಿದೆ` - at the cross
+Key: Not trying harder - the `life of Christ / ಕ್ರಿಸ್ತನ ಜೀವ`, `given by His Spirit / ಆತನ ಆತ್ಮನಿಂದ ಕೊಡಲ್ಪಟ್ಟದ್ದು`
+Key: Romans 8:9 - no Spirit of Christ, not Christ's
+Key: Not borrowed, not bought at midnight - `receive it tonight, freely / ಇವತ್ತು ರಾತ್ರಿ ಉಚಿತವಾಗಿ ಪಡೆಯಬಹುದು`
 
 At midnight, the foolish virgins were told to go and buy oil, and every shop was shut.
 
@@ -1010,6 +1154,13 @@ But you can `receive it tonight, freely / ಇವತ್ತು ರಾತ್ರಿ 
 
 Ask: What does readiness look like at the end of a life?
 Cue: Harry died sure he was safe; Simeon died in peace, holding his Saviour
+Key: Harry Truman, 83: "That mountain will never hurt me" - buried
+Key: Simeon: the old man in the temple that day with Anna
+Key: Waiting for the `consolation of Israel / ಇಸ್ರಾಯೇಲ್ಯರ ಆದರಣೆ` - Luke 2:25
+Key: Promised: no death before he `saw the Messiah / ಕ್ರಿಸ್ತನನ್ನು ನೋಡುವ ತನಕ`
+Key: Baby in his arms - Luke 2:29–30 "in peace"
+Key: One `ended in disaster / ದುರಂತದಲ್ಲಿ ಮುಗಿಯಿತು`, one `ended in peace / ಸಮಾಧಾನದಲ್ಲಿ ಮುಗಿಯಿತು`
+Key: Not age, intelligence or religion - `The difference was readiness / ವ್ಯತ್ಯಾಸ ಇದ್ದದ್ದು ಸಿದ್ಧತೆಯಲ್ಲಿ`
 
 Let me end this section with two old men.
 
@@ -1041,6 +1192,13 @@ The difference was not age, intelligence or religion.
 Tag: Dec 26
 Ask: We began in the trenches of 1914. What is the real test of this Christmas?
 Cue: Not what we sing on December 25, but what is different on December 26
+Key: Back to the trenches, 1914: sang together, then picked up rifles
+Key: The `real test / ನಿಜ ಪರೀಕ್ಷೆ`: `What will be different on December 26? / ಡಿಸೆಂಬರ್ 26ರಂದು ಏನು ಬದಲಾಗಿರುತ್ತದೆ?`
+Key: First half kept, price paid - He will keep the second
+Key: Say the refrain
+Key: Four things: hidden, tested, personal, final - don't keep it for "later"
+Key: 2 Peter 3:11–12 - "holy and godly lives"
+Key: `Hope in His coming / ಆತನ ಬರೋಣದ ನಿರೀಕ್ಷೆ` `changes how you live / ಬದುಕನ್ನು ಬದಲಿಸುತ್ತದೆ` on December 26
 
 Go back to the trenches in 1914.
 
@@ -1082,6 +1240,13 @@ Note: Come back to the central question:
 *ಆಹ್ವಾನ*
 
 Cue: Three groups: a lamp but no oil · running low · ready
+Key: One: `a lamp but no oil / ದೀಪ ಇದೆ, ಆದರೆ ಎಣ್ಣೆ ಇಲ್ಲ` - years in church, songs, words
+Key: You don't know Jesus, `He doesn't really know you / ಆತನು ನಿಮ್ಮನ್ನು ನಿಜವಾಗಿ ಅರಿತಿಲ್ಲ`
+Key: Tonight `the shop is open / ಅಂಗಡಿ ತೆರೆದಿದೆ` - come. `The price is already paid / ಬೆಲೆ ಈಗಾಗಲೇ ಕೊಡಲಾಗಿದೆ`
+Key: Two: `running low / ಕಡಿಮೆಯಾಗುತ್ತಿದೆ` - delay `made you drowsy / ತೂಕಡಿಸುವಂತೆ ಮಾಡಿದೆ`, sin back, prayer dry
+Key: Tonight `come back / ಹಿಂತಿರುಗಿ ಬನ್ನಿ`, refill - He is patient
+Key: Three: `If you are ready / ನೀವು ಸಿದ್ಧರಾಗಿದ್ದರೆ` - `Keep watching / ಎಚ್ಚರವಾಗಿರಿ`, `Keep your flask full / ಪಾತ್ರೆ ತುಂಬಿರಲಿ`
+Key: Don't fear His coming - Luke 21:28, `lift up your heads / ನಿಮ್ಮ ತಲೆಗಳನ್ನು ಎತ್ತಿರಿ`
 
 Note: Speak quietly to three groups of people.
 
@@ -1111,6 +1276,13 @@ Jesus said, "When these things begin to take place, stand up and `lift up your h
 *ಕೊನೆಯ ಪ್ರಾರ್ಥನೆ*
 
 Cue: Pray, say "Come, Lord Jesus" together, then the last sentence
+Key: Thank You: first coming, a baby, paid `with Your own blood / ನಿನ್ನ ಸ್ವಂತ ರಕ್ತದಿಂದ`
+Key: Thank You that You are coming again
+Key: Forgive us - Christmas without being ready
+Key: Lamp but no oil: give `Your Spirit and Your life / ನಿನ್ನ ಆತ್ಮವನ್ನೂ ನಿನ್ನ ಜೀವವನ್ನೂ`
+Key: Sleepy: wake us. `holy and godly lives / ಪರಿಶುದ್ಧ, ಭಕ್ತಿಯ ಜೀವನ` while we wait
+Key: At the cry, may we be `found ready / ಸಿದ್ಧರಾಗಿರಲಿ`. Amen
+Key: Revelation 22:20 together - "Come, Lord Jesus"
 
 > "Lord Jesus, thank You for coming the first time, as a baby in Bethlehem, to pay for Your bride `with Your own blood / ನಿನ್ನ ಸ್ವಂತ ರಕ್ತದಿಂದ`.
 > Thank You that You are coming again.

@@ -307,7 +307,7 @@ main { overflow-x: clip; } /* the slide never makes the page scroll sideways */
 .p-notes h3, .p-notes h4 { margin: 1.1em 0 0.4em; font-size: 1.05em; }
 .p-notes .ft, .p-notes > :not(summary) { font-size: 0.95em; }
 
-/* ---- Cards ---- */
+/* ---- Cards: one column of points with nothing hidden ---- */
 .m-cards {
   position: fixed;
   inset: var(--bar-h) 0 0 0;
@@ -316,73 +316,115 @@ main { overflow-x: clip; } /* the slide never makes the page scroll sideways */
 }
 :root[data-mode="cards"] body { overflow: hidden; }
 .deck-top, .deck-foot { flex: none; width: 100%; max-width: 46rem; margin: 0 auto; padding-left: max(0.85rem, env(safe-area-inset-left)); padding-right: max(0.85rem, env(safe-area-inset-right)); }
-.deck-top { padding-top: 0.6rem; }
-.prog { display: flex; gap: 3px; height: 6px; }
-.prog i { position: relative; flex: 1; border-radius: 3px; background: var(--line); overflow: hidden; }
-.prog i b { position: absolute; inset: 0 auto 0 0; width: var(--fill, 0%); background: var(--acc); border-radius: 3px; }
-.prog i.on { background: color-mix(in oklab, var(--acc) 30%, var(--line)); }
-.prog i.skip::after { content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 6px; background: var(--k-memorable); border-radius: 3px; }
-.deck-meta { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }
-.sec-lbl { color: var(--acc); font-weight: 700; font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-.dots { display: flex; gap: 5px; flex: 1; min-width: 0; }
-.dots i { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--muted); flex: none; }
-.dots i.seen { background: var(--acc); border-color: var(--acc); }
-.dots i.skip { background: none; border: 2.5px solid var(--k-memorable); }
-.dots i.cur { border-color: var(--acc); box-shadow: 0 0 0 3px color-mix(in oklab, var(--acc) 30%, transparent); }
-.timer { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2.25rem; padding: 0 0.75rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-weight: 700; font-variant-numeric: tabular-nums; cursor: pointer; flex: none; }
+.deck-top { display: flex; align-items: center; gap: 0.5rem; padding-top: 0.5rem; padding-bottom: 0.5rem; }
+/* The sections, always in reach: one tap jumps to a movement. The strip scrolls sideways under a fading edge. */
+.secs {
+  display: flex;
+  flex: 1;
+  gap: 0.35rem;
+  min-width: 0;
+  padding-right: 1.5rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 1.5rem), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 1.5rem), transparent);
+}
+.secs::-webkit-scrollbar { display: none; }
+.sec {
+  position: relative;
+  flex: none;
+  min-height: 2.5rem;
+  padding: 0 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--muted);
+  font: 700 0.84rem var(--font-ui);
+  white-space: nowrap;
+  overflow: hidden;
+  cursor: pointer;
+}
+.sec i { position: absolute; inset: auto 0 0 0; height: 3px; }
+.sec i b { display: block; width: var(--fill, 0%); height: 100%; background: var(--acc); }
+.sec.on { border-color: var(--acc); background: var(--acc-soft); color: var(--acc); }
+:root[data-theme="dark"] .sec.on { color: var(--ink); }
+.sec.skip::after { content: ""; position: absolute; top: 0.3rem; right: 0.4rem; width: 0.4rem; height: 0.4rem; border-radius: 50%; background: var(--k-memorable); }
+.timer { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2.5rem; padding: 0 0.75rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-size: calc(1.0625rem * min(var(--scale), 1.15)); font-weight: 700; font-variant-numeric: tabular-nums; cursor: pointer; flex: none; }
 .timer.run { border-color: var(--acc); color: var(--acc); }
 .pace { font-size: 0.78rem; font-weight: 700; }
 .pace.late { color: var(--shaky); }
 .pace.very-late { color: var(--k-memorable); }
 .pace.early, .pace.ontime { color: var(--got); }
 
-.deck { flex: 1; min-height: 0; width: 100%; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
-.cd { display: none; max-width: 46rem; min-height: 100%; margin: 0 auto; padding: 0.4rem max(0.85rem, env(safe-area-inset-right)) 1.25rem max(0.85rem, env(safe-area-inset-left)); }
-.cd.on { display: flex; flex-direction: column; animation: cd-in 0.18s ease-out; }
-.cd.on.back { animation-name: cd-back; }
-@keyframes cd-in { from { opacity: 0; translate: 18px 0; } }
-@keyframes cd-back { from { opacity: 0; translate: -18px 0; } }
-@media (prefers-reduced-motion: reduce) { .cd.on { animation: none; } }
-.cd-body {
+.deck { position: relative; flex: 1; min-height: 0; width: 100%; padding-top: 0.25rem; border-top: 1px solid var(--line); overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+/* Room under the last card, so every card can come up to the top. */
+.deck::after { content: ""; display: block; height: 80vh; }
+.cd {
   position: relative;
-  flex: 1;
-  padding: 1.25rem 1.2rem 1.4rem;
-  border: 1px solid var(--line);
-  border-top: 5px solid var(--k);
-  border-radius: 18px;
-  background: var(--card);
-  box-shadow: var(--shadow);
+  width: calc(100% - 2 * max(0.6rem, env(safe-area-inset-left)));
+  max-width: 44.8rem;
+  margin: 0 auto 0.4rem;
+  padding: 0.9rem 1rem 1rem 0.95rem;
+  border: 1px solid transparent;
+  border-left: 4px solid color-mix(in oklab, var(--k) 35%, transparent);
+  border-radius: 14px;
 }
-.cd:is(.k-intro, .k-movement, .k-christ, .k-conclusion) .cd-body { background: linear-gradient(170deg, var(--acc-soft), var(--card) 70%); }
-.cd.k-christ .cd-body { background: linear-gradient(170deg, color-mix(in oklab, var(--k-christ) 14%, var(--card)), var(--card) 70%); }
-.cd-k { display: flex; align-items: center; margin: 0 0 0.6rem; color: var(--k); font-size: calc(0.8rem * var(--scale)); font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; }
-.cd-h { margin: 0 0 0.85rem; font: 700 calc(1.15rem * var(--scale))/1.45 var(--font-serif); color: var(--muted); }
-.cd:is(.k-intro, .k-movement, .k-christ, .k-conclusion) .cd-h { color: var(--ink); font-size: calc(1.35rem * var(--scale)); }
-.cd-sub { margin: -0.55rem 0 0.9rem; color: var(--muted); font: italic calc(0.98rem * var(--scale))/1.45 var(--font-serif); text-wrap: pretty; }
+/* The card you are on looks like a card; the ones around it stay readable but flat. */
+.cd.on { border-color: var(--line); border-left-color: var(--k); background: var(--card); box-shadow: var(--shadow); }
+.cd-sec { margin-top: 1.1rem; border-color: color-mix(in oklab, var(--k) 25%, var(--line)); border-left-color: var(--k); background: linear-gradient(170deg, var(--acc-soft), transparent 75%); }
+.cd-sec.k-christ { background: linear-gradient(170deg, color-mix(in oklab, var(--k-christ) 14%, var(--card)), transparent 75%); }
+.cd-sec.on { background: linear-gradient(170deg, var(--acc-soft), var(--card) 75%); }
+.cd-sec.k-christ.on { background: linear-gradient(170deg, color-mix(in oklab, var(--k-christ) 14%, var(--card)), var(--card) 75%); }
+.cd-ask { margin: 0 0 0.55rem; color: var(--acc); font: italic 600 calc(1.05rem * var(--scale))/1.4 var(--font-serif); text-wrap: pretty; }
+:root[data-theme="dark"] .cd-ask { color: color-mix(in oklab, var(--acc) 70%, var(--ink)); }
+.cd-k { display: flex; align-items: center; margin: 0 0 0.4rem; color: var(--k); font-size: calc(0.78rem * var(--scale)); font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; }
+.cd-min { margin-left: auto; padding-left: 0.75rem; color: var(--muted); font-weight: 600; letter-spacing: 0; text-transform: none; white-space: nowrap; }
+.cd-h { margin: 0 0 0.5rem; font: 700 calc(1.05rem * var(--scale))/1.4 var(--font-serif); color: var(--muted); }
+.cd-sec .cd-h { color: var(--ink); font-size: calc(1.35rem * var(--scale)); }
+.cd-sub { margin: -0.3rem 0 0.6rem; color: var(--muted); font: italic calc(0.95rem * var(--scale))/1.45 var(--font-serif); text-wrap: pretty; }
 .cd-sub.kn { font-style: normal; }
-.cd-cue { margin: 0 0 1rem; font-size: calc(1.7rem * var(--scale)); font-weight: 750; line-height: 1.28; letter-spacing: -0.01em; color: var(--ink); text-wrap: pretty; }
+.cd-cue { margin: 0 0 0.6rem; font-size: calc(1.4rem * var(--scale)); font-weight: 750; line-height: 1.28; letter-spacing: -0.01em; color: var(--ink); text-wrap: pretty; }
+/* The key points: what you glance at and preach from. */
+.cd-keys, .p-keys { margin: 0.7rem 0 0; padding: 0; list-style: none; }
+.cd-keys li, .p-keys li { position: relative; margin: 0 0 0.5rem; padding-left: 1em; font: 600 calc(1.15rem * var(--scale))/1.4 var(--font-ui); text-wrap: pretty; }
+.cd-keys li::before, .p-keys li::before { content: ""; position: absolute; left: 0.08em; top: 0.5em; width: 0.45em; height: 0.45em; border-radius: 2px; background: var(--k); }
+.p-keys li { font-size: 1em; font-weight: 500; }
+.p-say .p-keys { margin-top: 0.5rem; }
+.cd .refs { margin-top: 0.6rem; }
+.cd .refs span { font-size: calc(0.85rem * var(--scale)); }
+/* The sermon's own words, always open. Under key points they step back into a safety net,
+   but the lines said word for word, the main line and the verses, stay at full size. */
+.cd-text { margin-top: 0.7rem; padding-top: 0; border-top: 0; font-family: var(--font-serif); font-size: calc(1.08rem * var(--scale)); }
+.has-keys .cd-text { margin-top: 0.9rem; padding-top: 0.8rem; border-top: 1px dashed var(--line); color: var(--muted); font-size: calc(0.95rem * var(--scale)); line-height: 1.55; }
+.has-keys .cd-text strong { color: var(--ink); }
+.cd-text blockquote { color: var(--ink); font-size: calc(1.12rem * var(--scale)); line-height: 1.5; }
+.cd-text blockquote.truth { font-size: calc(1.25rem * var(--scale)); line-height: 1.4; }
+.cd-text > blockquote.truth:only-child { padding: 0.9rem 1.1rem; font-size: calc(1.45rem * var(--scale)); }
+/* A verse is read out in Kannada, so with Kannada on it leads and the English steps back. */
+:root:not([data-kn="off"]) .cd-text blockquote.verse:has(> .kn) > .kn { color: var(--ink); font-size: 1em; }
+:root:not([data-kn="off"]) .cd-text blockquote.verse:has(> .kn) > p:not(.kn) { color: var(--muted); font-size: 0.86em; }
+/* A note written after a line belongs to that line, so it stays there, as easy to spot as the notes on top. */
+.cd-text .note { margin: 0.6rem 0; padding: 0.45rem 0.75rem; border-radius: 10px; font: italic 600 calc(0.95rem * var(--scale))/1.45 var(--font-ui); }
+.cd-text .note::before { font-weight: 800; color: var(--k-apply); }
+.cd-next { display: none; }
 .cd-truth {
-  margin: 0 0 0.5rem;
+  margin: 1.1rem 0 0;
   padding: 0.75rem 1rem;
   border-left: 4px solid var(--k);
   border-radius: 0 12px 12px 0;
   background: var(--acc-soft);
   font: 600 calc(1.2rem * var(--scale))/1.5 var(--font-serif);
 }
-.cd-truth.big { padding: 0.9rem 1.1rem; font-size: calc(1.5rem * var(--scale)); line-height: 1.4; }
-.cd .refs span { font-size: calc(0.95rem * var(--scale)); }
-.cd .ft-btn { margin-top: 1.1rem; }
-.cd .ft { font-family: var(--font-serif); font-size: calc(1.05rem * var(--scale)); }
-.cd-next { display: none; }
-.k-cover .cd-body { display: flex; flex-direction: column; justify-content: center; text-align: left; border-top-width: 1px; }
-.k-cover .cv-t { font-size: calc(2.2rem * var(--scale)); }
-.k-cover .cd-truth { margin-top: 1.25rem; }
-.start { align-self: flex-start; margin-top: 1.5rem; min-height: 3.25rem; padding: 0 1.5rem; border: 0; background: var(--acc); color: var(--card); font-size: 1.05rem; }
+.k-cover { padding-top: 1.25rem; border-left-color: transparent; }
+.k-cover.on { border-left-color: var(--line); }
+.k-cover .cv-t { font-size: calc(2.1rem * var(--scale)); }
+.start { margin-top: 1.25rem; min-height: 3.25rem; padding: 0 1.5rem; border: 0; background: var(--acc); color: var(--card); font-size: 1.05rem; }
 :root[data-theme="dark"] .start { color: #111; }
-.cd-tip { margin: 1rem 0 0; color: var(--muted); font-size: 0.85rem; line-height: 1.5; }
+.cd-tip { margin: 0.9rem 0 0; color: var(--muted); font-size: 0.85rem; line-height: 1.5; }
 
 .deck-foot { padding-top: 0.5rem; padding-bottom: max(0.6rem, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); }
-.next { margin: 0 0 0.5rem; color: var(--muted); font-size: calc(0.95rem * var(--scale)); line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.next { margin: 0 0 0.5rem; color: var(--muted); font-size: calc(0.92rem * var(--scale)); line-height: 1.4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .next b { margin-right: 0.35em; color: var(--acc); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; }
 .nav { display: flex; gap: 0.6rem; }
 .nav-b { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; height: 3.25rem; padding: 0 1.25rem; border: 1px solid var(--line); border-radius: 14px; background: var(--card); font-weight: 700; font-size: 1.05rem; cursor: pointer; }
@@ -449,7 +491,6 @@ main { overflow-x: clip; } /* the slide never makes the page scroll sideways */
 
 @media (max-width: 30rem) {
   .modes button { font-size: 0.86rem; }
-  .cd-body { padding: 1.05rem 1rem 1.2rem; }
 }
 
 /* ---- paper: Prepare mode with every answer shown ---- */

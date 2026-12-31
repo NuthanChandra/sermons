@@ -22,7 +22,7 @@ KANNADA = re.compile(r"[\u0C80-\u0CFF]")
 LETTER = re.compile(r"[A-Za-z\u0C80-\u0CFF]")
 HEADING = re.compile(r"^(#{1,6})\s+(.*?)\s*#*\s*$")
 SUBTITLE = re.compile(r"^\*(?!\*)(.+?)(?<!\*)\*$")
-MARKER = re.compile(r"^(Ask|Cue|Tag|Time):\s*(.*?)\s*$")
+MARKER = re.compile(r"^(Ask|Cue|Key|Tag|Time):\s*(.*?)\s*$")
 NOTE = re.compile(r"^Note:\s*(.*)$")
 META_LINE = re.compile(r"^\*\*([^*]{1,30}):\*\*\s*(.*)$")
 MINUTES = re.compile(r"(\d+(?:\.\d+)?)\s*min", re.I)
@@ -38,6 +38,11 @@ RULE = re.compile(r"^\s*(?:-{3,}|\*{3,}|_{3,})\s*$")
 MAX_CUE_WORDS = 15
 MAX_ASK_WORDS = 30
 MAX_TAG_WORDS = 2
+# Key points are what you preach from: a name, a date, the turn of the story. Fragments, not sentences.
+MAX_KEY_WORDS = 12
+MAX_KEYS = 8
+# A card with this many words of text (about 45 seconds) is too long to preach from its cue alone.
+NEEDS_KEYS_WORDS = 80
 
 # The marker lines a card needs, by kind. Every card that is preached needs a Cue.
 # Sections and points also need an Ask, the forcing question of the necessity chain.
@@ -45,6 +50,8 @@ NEEDS_ASK = {"intro", "movement", "christ", "conclusion", "point"}
 SECTION_KINDS = {"intro", "movement", "christ", "conclusion", "cover"}
 # Cards whose bold line is meant to be said word for word: it is their cue.
 SAYS_ITSELF = {"question", "refrain", "truth", "memorable"}
+# Cards whose text is already what you read out or point at, however long it is: they need no key points.
+NO_KEYS = SAYS_ITSELF | {"cover", "map", "scripture"}
 KIND_LABELS = {
     "cover": "Start",
     "question": "Central question",
@@ -79,6 +86,7 @@ class Node:
     line: int
     subtitle: str = ""
     meta: dict[str, str] = field(default_factory=dict)
+    keys: list[str] = field(default_factory=list)
     body: list[str] = field(default_factory=list)
 
 
@@ -96,6 +104,7 @@ class Card:
     cue: str
     body: list[str]
     words: int
+    keys: list[str] = field(default_factory=list)
     minutes: float = 0.0
     start: float = 0.0
     letter: str = ""
@@ -219,7 +228,9 @@ def take_header(node: Node) -> None:
     while i < len(body):
         stripped = body[i].strip()
         marker = MARKER.match(stripped)
-        if marker:
+        if marker and marker.group(1) == "Key":
+            node.keys.append(marker.group(2))
+        elif marker:
             node.meta[marker.group(1).lower()] = marker.group(2)
         elif stripped:
             break
@@ -333,6 +344,7 @@ def load_sermon(path: Path) -> Sermon | None:
                 cue=meta.get("cue", ""),
                 body=body,
                 words=count_words(body),
+                keys=list(node.keys) if node else [],
             )
         )
 
@@ -363,7 +375,7 @@ def load_sermon(path: Path) -> Sermon | None:
             if minutes is not None:
                 section.minutes, section.timed = minutes, True
         else:
-            if not has_content(node.body) and not node.meta:
+            if not has_content(node.body) and not node.meta and not node.keys:
                 continue  # a heading that only groups the points under it
             add_card(sections[-1], node, kind, node.raw, node.body)
         card = sections[-1].cards[-1]
@@ -427,6 +439,21 @@ def marker_problems(node: Node, card: Card) -> list[str]:
     for key in ("ask", "cue", "tag"):
         if "—" in node.meta.get(key, ""):
             problems.append(f"the {key.title()}: of '{name}' has an em dash; use a plain dash")
+    for key in card.keys:
+        words = len(plain(key).split())
+        if not words:
+            problems.append(f"'{name}' has an empty Key: line")
+        elif words > MAX_KEY_WORDS:
+            problems.append(f"the Key: '{plain(key)[:30]}...' of '{name}' is {words} words; keep it to {MAX_KEY_WORDS} or fewer")
+        if "—" in key:
+            problems.append(f"the Key: '{plain(key)[:30]}...' of '{name}' has an em dash; use a plain dash")
+    if len(card.keys) > MAX_KEYS:
+        problems.append(f"'{name}' has {len(card.keys)} Key: lines; keep it to {MAX_KEYS} or split the point")
+    if card.kind not in NO_KEYS and card.words >= NEEDS_KEYS_WORDS and len(card.keys) < 2:
+        problems.append(
+            f"'{name}' has {card.words} words of text and {len(card.keys) or 'no'} Key: line{'' if len(card.keys) == 1 else 's'}; "
+            "add 3 to 7 key points to preach it from"
+        )
     return problems
 
 
@@ -441,6 +468,7 @@ def chain_text(sermon: Sermon) -> str:
             lines.append(f"{section.tag.upper()}  {plain(strip_emoji(head.title)).rstrip(':')}  ({round(section.minutes)} min)")
             if head.ask:
                 lines += [f"  ? {plain(head.ask)}", f"  = {plain(head.cue)}"]
+            lines += [f"    - {plain(key)}" for key in head.keys]
             lines += [f"    note: {plain(note)}" for note in notes_of(head)]
         for card in section.cards[1:]:
             label = card.letter or KIND_LABELS[card.kind]
@@ -449,6 +477,7 @@ def chain_text(sermon: Sermon) -> str:
                 lines += [f"    {label} ? {plain(card.ask)}", f"    {' ' * len(label)} = {answer}"]
             else:
                 lines.append(f"    {label}: {answer}")
+            lines += [f"    {' ' * len(label)}   - {plain(key)}" for key in card.keys]
             lines += [f"    {' ' * len(label)}   note: {plain(note)}" for note in notes_of(card)]
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"
@@ -510,6 +539,22 @@ def says_refrain(card: Card, refrain: str) -> bool:
 def notes_of(card: Card) -> list[str]:
     """Notes to yourself in the card, shown on its face so they are seen at the right moment."""
     return [NOTE.match(line.strip()).group(1) for line in card.body if NOTE.match(line.strip())]
+
+
+def split_notes(card: Card) -> tuple[list[str], list[str]]:
+    """The notes that open a card, and its text without them.
+
+    A note above the first spoken line is about the whole card, so it goes on the card's face.
+    A note written after a line belongs to that line ("Last sentence:"), so it stays in the text.
+    """
+    lead = []
+    for at, line in enumerate(card.body):
+        note = NOTE.match(line.strip())
+        if note:
+            lead.append(note.group(1))
+        elif count_words([line]):
+            return lead, [kept for kept in card.body[:at] if not NOTE.match(kept.strip())] + card.body[at:]
+    return lead, [line for line in card.body if not NOTE.match(line.strip())]
 
 
 def unwritten(card: Card) -> bool:

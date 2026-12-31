@@ -214,17 +214,22 @@
   });
   $$('.p-stats button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.filter === (state.filter || 'all'))); });
 
-  // ---- Cards
+  // ---- Cards: one column of cards. The card at the top of the screen is the current one.
+  // Next brings the following card to the top; scrolling past cards moves the place just the same.
   var deck = $('#deck');
   var cardEls = $$('.cd', deck);
-  var prog = $('#prog');
-  DATA.sections.forEach(function (s) {
-    var seg = document.createElement('i');
-    seg.style.flexGrow = String(Math.max(s.count, 1));
-    seg.appendChild(document.createElement('b'));
-    prog.appendChild(seg);
+  var secs = $('#secs');
+  DATA.sections.forEach(function (s, n) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'sec';
+    b.dataset.s = n;
+    b.appendChild(document.createElement('span')).textContent = s.kind === 'cover' ? 'Start' : s.tag;
+    b.appendChild(document.createElement('i')).appendChild(document.createElement('b'));
+    secs.appendChild(b);
   });
-  var segs = $$('i', prog);
+  var secEls = $$('.sec', secs);
+  var calm = matchMedia('(prefers-reduced-motion: reduce)');
 
   // Points count as seen, and passed-over points as skipped, only once the timer has started:
   // browsing the deck before preaching marks nothing.
@@ -232,64 +237,105 @@
   function seen(i) { return state.seen.indexOf(i) !== -1; }
   function furthest() { return preaching() && state.seen.length ? Math.max.apply(null, state.seen) : -1; }
 
-  function show(i, back) {
-    cur = Math.min(Math.max(i, 0), N - 1);
-    if (cur > 0 && preaching() && !seen(cur)) state.seen.push(cur);
-    cardEls.forEach(function (el, k) {
-      var on = k === cur;
-      el.classList.toggle('on', on);
-      el.classList.toggle('back', on && !!back);
-    });
-    deck.scrollTop = 0;
-    var card = CARDS[cur];
-    var sec = DATA.sections[card.s];
-    var far = furthest();
-    $('#sec-lbl').textContent = sec.kind === 'cover' ? 'Start' : sec.tag;
-    var dots = $('#dots');
-    dots.textContent = '';
-    for (var k = sec.first; k < sec.first + sec.count; k++) {
-      var d = document.createElement('i');
-      if (k === cur) d.className = 'cur';
-      else if (seen(k)) d.className = 'seen';
-      else if (k < far && k > 0) d.className = 'skip';
-      dots.appendChild(d);
+  // A card counts as seen once its start has stayed on screen for a moment: the card at the top
+  // and the ones in view under it. Cards that only fly past, on a jump or a fast scroll, do not.
+  var inView = {};
+  function watch() {
+    if (root.dataset.mode !== 'cards' || !preaching()) { inView = {}; return; }
+    var from = deck.scrollTop - 4, to = deck.scrollTop + deck.clientHeight * 0.75;
+    var now = {}, changed = false;
+    for (var k = 1; k < N; k++) {
+      var top = cardEls[k].offsetTop;
+      if (top > to) break;
+      if (k !== cur && top < from) continue;
+      now[k] = (inView[k] || 0) + 1;
+      if (now[k] >= 2 && !seen(k)) { state.seen.push(k); changed = true; }
     }
+    inView = now;
+    if (changed) { save(); paintSections(); }
+  }
+  setInterval(watch, 700);
+
+  function paintSections() {
+    var far = furthest();
+    var on = CARDS[cur].s;
     DATA.sections.forEach(function (s, n) {
       var done = 0, skipped = false;
       for (var k = s.first; k < s.first + s.count; k++) {
-        if (seen(k) || k === cur) done++;
-        else if (k < far && k > 0) skipped = true;
+        if (seen(k) || k === cur || (k === 0 && far > 0)) done++;
+        else if (k < far && k > 0 && CARDS[k].min > 0) skipped = true; // a bare heading has nothing to skip
       }
-      segs[n].style.setProperty('--fill', (100 * done / s.count) + '%');
-      segs[n].classList.toggle('on', n === card.s);
-      segs[n].classList.toggle('skip', skipped);
+      secEls[n].style.setProperty('--fill', (100 * done / s.count) + '%');
+      secEls[n].classList.toggle('on', n === on);
+      secEls[n].classList.toggle('skip', skipped);
+      if (n === on) secEls[n].setAttribute('aria-current', 'true'); else secEls[n].removeAttribute('aria-current');
     });
+    // Keep the current section at the start of the strip, so the ones that follow are in reach.
+    var left = Math.max(0, secEls[on].offsetLeft - secEls[0].offsetLeft);
+    if (Math.abs(secs.scrollLeft - left) > 1) secs.scrollTo({ left: left, behavior: calm.matches ? 'auto' : 'smooth' });
+  }
+
+  function paint() {
+    cardEls.forEach(function (el, k) { el.classList.toggle('on', k === cur); });
+    paintSections();
     var nextEl = $('.cd-next', cardEls[cur]);
     $('#next').innerHTML = nextEl ? nextEl.innerHTML : '';
     $('#b-prev').disabled = cur === 0;
     $('#b-next').disabled = cur === N - 1;
     tick();
+  }
+
+  function setCur(i) {
+    cur = Math.min(Math.max(i, 0), N - 1);
+    paint();
     save();
+  }
+
+  // The card whose top has reached the top of the deck.
+  var TOP_GAP = 6;
+  function atTop() {
+    var line = deck.scrollTop + TOP_GAP + 24;
+    var at = 0;
+    for (var k = 1; k < N && cardEls[k].offsetTop <= line; k++) at = k;
+    return at;
+  }
+
+  // While the deck is moving to a card on its own, the cards it passes do not become the current one.
+  var moving = 0;
+  function show(i, smooth) {
+    setCur(i);
+    clearTimeout(moving);
+    moving = setTimeout(function () { moving = 0; }, smooth ? 900 : 120);
+    deck.scrollTo({ top: cur === 0 ? 0 : cardEls[cur].offsetTop - TOP_GAP, behavior: smooth && !calm.matches ? 'smooth' : 'auto' });
   }
   function go(step) {
     if (cur + step < 0 || cur + step >= N) return;
-    show(cur + step, step < 0);
+    show(cur + step, true);
   }
+  var framed = false;
+  deck.addEventListener('scroll', function () {
+    if (framed) return;
+    framed = true;
+    requestAnimationFrame(function () {
+      framed = false;
+      if (root.dataset.mode !== 'cards') return;
+      var at = atTop();
+      if (moving) {
+        if (at === cur) { clearTimeout(moving); moving = 0; }
+        return;
+      }
+      if (at !== cur) setCur(at);
+    });
+  }, { passive: true });
+
   $('#b-prev').addEventListener('click', function () { go(-1); });
   $('#b-next').addEventListener('click', function () { go(1); });
-
-  // Tap the card: left third goes back, the rest goes forward.
-  // Not while its full text is open, so reading and scrolling never turns the page.
-  // Swiping sideways moves to the next mode, not the next card.
+  secs.addEventListener('click', function (e) {
+    var b = e.target.closest('.sec');
+    if (b) show(DATA.sections[+b.dataset.s].first);
+  });
   deck.addEventListener('click', function (e) {
-    var ft = e.target.closest('.ft-btn');
-    if (ft) { toggleText($('.ft', ft.closest('.cd-body')), ft.dataset.ft, ft); return; }
-    if (e.target.closest('[data-act="start"]')) { startTimer(true); go(1); return; }
-    if (e.target.closest('a, button, .ft')) return;
-    var open = $('.ft:not([hidden])', cardEls[cur]);
-    if (open) return;
-    var rect = deck.getBoundingClientRect();
-    go(e.clientX - rect.left < rect.width / 3 ? -1 : 1);
+    if (e.target.closest('[data-act="start"]')) { startTimer(true); go(1); }
   });
   document.addEventListener('keydown', function (e) {
     if (root.dataset.mode !== 'cards' || e.altKey || e.metaKey || e.ctrlKey) return;
@@ -324,9 +370,8 @@
   function startTimer(fresh) {
     if (fresh) { state.timer = { acc: 0, start: Date.now() }; state.seen = []; }
     else if (!state.timer.start) state.timer.start = Date.now();
-    if (cur > 0 && !seen(cur)) state.seen.push(cur);
     save();
-    if (root.dataset.mode === 'cards') show(cur); else tick();
+    if (root.dataset.mode === 'cards') paint(); else tick();
   }
   function pauseTimer() {
     if (state.timer.start) { state.timer.acc = elapsed(); state.timer.start = null; }
@@ -340,7 +385,7 @@
     state.timer = { acc: 0, start: null };
     state.seen = [];
     save();
-    if (root.dataset.mode === 'cards') show(cur); else tick();
+    if (root.dataset.mode === 'cards') paint(); else tick();
   });
   setInterval(function () { if (state.timer.start && root.dataset.mode === 'cards') tick(); }, 1000);
 
@@ -376,6 +421,7 @@
     state.scale = SCALES[Math.min(Math.max(i + dir, 0), SCALES.length - 1)];
     paintScale();
     save();
+    if (root.dataset.mode === 'cards') show(cur);
   }
   $('#b-smaller').addEventListener('click', function () { stepScale(-1); });
   $('#b-larger').addEventListener('click', function () { stepScale(1); });
@@ -390,6 +436,7 @@
     state.kn = root.dataset.kn === 'on';
     paintSwitches();
     save();
+    if (root.dataset.mode === 'cards') show(cur);
   });
   $('#b-theme').addEventListener('click', function () {
     root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
